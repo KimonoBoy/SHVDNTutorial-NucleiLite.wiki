@@ -21,7 +21,8 @@
 * [Creating a new **.cs** file](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script#creating-a-new-script-file-vscode)  
 * [Creating a **Hello GTA V** Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script#creating-a-hello-gta-v-notification-script)  
 
-[Learning C# and ScriptHookVDotNet]()  
+## Learning C# and ScriptHookVDotNet
+* [Introduction]()  
 * [Fix Player Script]()  
   * [The Code]()  
     * [Breakdown]()  
@@ -48,6 +49,8 @@
   * [The Code]()  
     * [Breakdown]()  
   * [Conclusion]()  
+
+## NucleiLite - Mod Menu
 
 [Creating a Mod Menu using LemonUI]()  
 * [Introduction to LemonUI]()  
