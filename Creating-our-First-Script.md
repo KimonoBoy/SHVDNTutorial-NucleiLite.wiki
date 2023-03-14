@@ -3,7 +3,7 @@ Welcome to the exciting world of Grand Theft Auto V scripting! In this section, 
 ## Creating a new Script File (VSCode)
 1. **Open** your **Visual Studio Code**  
 
-**Note**: _Feel free to follow the **Getting Started** section and return to this guide afterwards, else just close the page._  
+**Note**: _Feel free to follow the **Getting Started** section introduced in **VSCode** and return to this guide afterwards, else just close the page._  
 
 2. Goto **File** -> **New File...** (or hit **CTRL + ALT + Windows + N**)  
 
