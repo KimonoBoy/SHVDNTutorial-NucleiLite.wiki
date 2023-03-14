@@ -1,6 +1,6 @@
 When writing code, it is essential to have a reliable and efficient text editor. While the built-in Windows Notepad by Microsoft can technically fulfill this purpose, it is not the best option due to its lack of features and cluttered interface. Instead, it is advisable to use third-party text editors that offer advanced features such as syntax highlighting, which can greatly enhance the coding experience by providing better code structure and readability. Some popular options include Notepad++, Sublime, and Visual Studio Code (VSCode). These text editors provide a more user-friendly interface, advanced editing tools, and improved code organization, making them a better choice for code development.
 
-For this **Tutorial** we'll be using **VSCode**
+For this **Tutorial** we'll be using **VSCode**, but you can use whatever **Text Editor** you like.
 
 ## Download
 
