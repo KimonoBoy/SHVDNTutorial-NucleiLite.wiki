@@ -20,6 +20,7 @@
 [Our First Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script)  
 * [Creating a new **.cs** file](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script#creating-a-new-script-file-vscode)  
 * [Creating a **Hello GTA V** Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script#creating-a-hello-gta-v-notification-script)  
+
 [Restore Health and Armor Script]()  
 * [The Code]()  
   * [Breakdown]()  
