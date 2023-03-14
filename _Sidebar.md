@@ -22,6 +22,7 @@
 * [Creating a **Hello GTA V** Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script#creating-a-hello-gta-v-notification-script)  
 
 [Learning C# and ScriptHookVDotNet]()  
+### Player and Character Related Scripts
 * [Fix Player Script]()  
   * [The Code]()  
     * [Breakdown]()  
@@ -31,6 +32,10 @@
     * [Breakdown]()  
   * [Conclusion]()  
 * [Wanted Level Script]()  
+  * [The Code]()  
+    * [Breakdown]()  
+  * [Conclusion]()  
+* [Super Jump Script]()  
   * [The Code]()  
     * [Breakdown]()  
   * [Conclusion]()  
