@@ -14,6 +14,6 @@
 * [Test](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-ScriptHookVDotNet#test)  
 * [Note](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-ScriptHookVDotNet#note)  
 
-[Text Editor](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-a-Code-Editor)  
+[Text Editor](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-a-Text-Editor)  
 
 
