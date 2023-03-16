@@ -10,5 +10,5 @@ For this **Tutorial** we'll be using **VSCode**, but you can use whatever **Text
 [Sublime](https://www.sublimetext.com/)  
 [Visual Studio Code (VSCode)](https://code.visualstudio.com/)  
 
-The above **Editors** are my favorites, but you can use w.e. editor you'd like.
+The above **Editors** are my favorites (**VSCode** is superior), but you can use w.e. editor you'd like.
 
