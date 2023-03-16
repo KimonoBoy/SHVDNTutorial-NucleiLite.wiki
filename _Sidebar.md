@@ -23,7 +23,7 @@
 * [Creating a **Hello GTA V** Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script#creating-a-hello-gta-v-notification-script)  
 
 ## Learning C# and ScriptHookVDotNet
-* [Introduction]()  
+* [Introduction](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Learning-C%23-and-ScriptHookVDotNet)  
 * [Fix Player Script]()  
   * [The Code]()  
     * [Breakdown]()  
