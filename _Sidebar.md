@@ -25,6 +25,7 @@
 ## Learning C# and ScriptHookVDotNet
 * [Introduction](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Learning-C%23-and-ScriptHookVDotNet)  
 * [Fix Player Script]()  
+  * [Introduction](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Fix-Player-Script#introduction)  
   * [The Code]()  
     * [Breakdown]()  
   * [Conclusion]()  
