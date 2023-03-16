@@ -69,7 +69,19 @@ Just like we did before we need to reload our **Scripts**
 
 Also notice how your **Health** and **Armor** is restored.
 
+## Code Breakdown
+This is a simple script, yet if you're a newcomer, this might seem overwhelming, not to worry - we'll break it down.
 
+```C#
+using System;
+using System.Windows.Forms;
+using GTA;
+using GTA.UI;
+```
+
+**C#** is a **Object-Oriented-Programming** language, meaning that each piece of software is composed of a lot of smaller objects that together combine the full software experience, our **FixPlayer.cs** and **HelloGTAV.cs** are both considered objects. Objects can be dependent on other **Libraries** or **Frameworks** and work together by adding **references** to these **Libraries** - **ScriptHookVDotNet** is one such **Framework** and we tell our **FixPlayer.cs** object to be dependent on e.g. the **GTA** part of **ScriptHookVDotNet** by the **using** statement. 
+
+So ```using``` allows us to reference other **Libraries** and use their functionality in our own code.
 
 
 
