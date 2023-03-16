@@ -20,6 +20,53 @@ Just like we did in our **Hello GTA V** **Script** from the previous section, we
 
 ![image](https://user-images.githubusercontent.com/126190439/225763604-41591305-4ef3-4e72-bae9-a139091bc4f2.png)  
 
+## The Code
+I'll provide you with the code, we'll break down the code in the **Code Breakdown** section - but for now, let's just make the **FixPlayer** script work
+
+1. **Copy** and **Paste** the following code to your newly created file  
+
+**FixPlayer.cs**
+```C#
+using System;
+using System.Windows.Forms;
+using GTA;
+using GTA.UI;
+
+public class FixPlayer : Script
+{
+    public FixPlayer()
+    {
+        KeyDown += OnKeyDown;
+    }
+
+    public void OnKeyDown(object sender, KeyEventArgs e)
+    {
+        if (e.KeyCode == Keys.F && e.Control)
+        {
+            Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+            Game.Player.Character.Armor = Game.Player.MaxArmor;
+            Notification.Show("Health and Armor Restored!");
+        }
+    }
+}
+```
+
+2. **Save** the file
+
+## Test
+Just like we did before we need to reload our **Scripts**  
+
+1. **Tap** back into your **Grand Theft Auto V**-environment and bring up the **Console** (**F4** by default)  
+
+2. **Type** the exact _Reload()_ and hit **Enter**  
+
+![image](https://user-images.githubusercontent.com/126190439/225765123-93b43424-12c1-4542-b2f7-c319010d3359.png)  
+
+3. Once **Reloaded** hold down **CTRL** and press **F** and you should see the following  
+
+![image](https://user-images.githubusercontent.com/126190439/225764656-4be060f1-c118-4710-9437-66549356e43a.png)  
+
+Also notice how your **Health** and **Armor** is restored.
 
 
 
