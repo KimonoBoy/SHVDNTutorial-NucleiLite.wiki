@@ -173,3 +173,6 @@ You can learn more about **Inheritance** at [Inheritance](https://learn.microsof
         KeyDown += OnKeyDown;
     }
 ```
+
+## Conclusion
+In this section, we have created a **script** called **FixPlayer** that allows the player to restore their **health** and **armor** by **pressing** a **button**. We have gone through the **setup** and **testing** process, and also provided a **breakdown** of the **code** for those who are new to **C#** or wish to understand the concepts in more depth. This simple **script** demonstrates the power of **object-oriented programming** and the ability to leverage existing **libraries** and **frameworks** to enhance software applications. With this knowledge, you can create even more **complex** and **robust** **scripts** for **Grand Theft Auto V**.
