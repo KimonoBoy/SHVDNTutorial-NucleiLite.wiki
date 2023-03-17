@@ -81,7 +81,7 @@ using GTA.UI;
 
 **C#** is a popular **Object-Oriented Programming** language that is used to develop a wide range of **software applications**. The essence of **Object-Oriented Programming** is that software applications are composed of various smaller **objects** that work together to create a cohesive software experience. 
 
-For instance, in **C#**, you can create **objects** such as **FixPlayer.cs** and **HelloGTAV.cs** that can work together to form a larger software application. These **objects** are usually created using **classes**, which define their **properties** and **behaviors**.  
+For instance, in **C#**, you can create **objects** by creating new instances of e.g. the class **FixPlayer.cs** and **HelloGTAV.cs**, **objects** can work together to form a larger software application. These **objects** are usually created using **classes**, which define their **properties** and **behaviors**.  
 
 You can learn more about **Object-Oriented Programming** at [Object Oriented Programming](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop)  
 
@@ -89,7 +89,7 @@ You can learn more about **Object-Oriented Programming** at [Object Oriented Pro
 
 By adding a reference to **ScriptHookVDotNet**, your **FixPlayer.cs** **object** can access the **GTA** functionality provided by the **framework**. The **using** statement is, therefore, a powerful feature in **C#** that allows you to leverage the functionality of other **libraries** and **frameworks** to create more robust and efficient software applications.
 
-**Note**: _The directive after the **using** statement is called a **namespace**, by referencing the **namespace** of which the **class/object** resides we gain access to the functionality of those **objects/classes**_  
+**Note**: _The directive after the **using** statement is called a **namespace**, by referencing the **namespace** of which the **class** resides we gain access to the functionality of those **classes**_  
 
 You can learn more about **namespaces** and **using** statements here  [namespaces & using directives](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/using-directive)  
 
@@ -98,6 +98,8 @@ public class FixPlayer : Script
 ```  
 
 In **C#**, a class is a **blueprint** or a **template** that defines the **properties** and **behaviors** of an **object**. It is a fundamental concept of **object-oriented programming** (**OOP**) and is used to create **objects** that can contain **data** and **functionality**.
+
+You can learn more about classes at [Classes](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes) and [Classes, Structs and Records](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/)  
 
 The keyword **public** in **C#** is an **access modifier** that specifies that the **class** is accessible from any code in the application. Other common **access modifiers** include **private** and **protected**, which restrict the accessibility of the class to only certain parts of the code.
 
