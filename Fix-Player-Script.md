@@ -79,7 +79,7 @@ using GTA;
 using GTA.UI;
 ```
 
-**C#** is a popular **Object-Oriented Programming** language that is used to develop a wide range of **software applications**. The essence of **Object-Oriented Programming** is that software applications are composed of various smaller **objects** that work together to create a cohesive software experience.
+**C#** is a popular **Object-Oriented Programming** language that is used to develop a wide range of **software applications**. The essence of **Object-Oriented Programming** is that software applications are composed of various smaller **objects** that work together to create a cohesive software experience. You can learn more about **Object-Oriented Programming** at [Object Oriented Programming](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop)  
 
 For instance, in **C#**, you can create **objects** such as **FixPlayer.cs** and **HelloGTAV.cs** that can work together to form a larger software application. These **objects** are usually created using **classes**, which define their **properties** and **behaviors**.
 
