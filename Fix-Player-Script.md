@@ -99,8 +99,19 @@ public class FixPlayer : Script
 
 In **C#**, a class is a **blueprint** or a **template** that defines the **properties** and **behaviors** of an **object**. It is a fundamental concept of **object-oriented programming** (**OOP**) and is used to create **objects** that can contain **data** and **functionality**.
 
-The keyword **public** in **C#** is an **access modifier** that specifies that the **class** is accessible from any code in the application. Other **access modifiers** include **private** and **protected**, which restrict the accessibility of the class to only certain parts of the code.
+The keyword **public** in **C#** is an **access modifier** that specifies that the **class** is accessible from any code in the application. Other common **access modifiers** include **private** and **protected**, which restrict the accessibility of the class to only certain parts of the code.
+
+In short: _Access modifiers defines what each class can access. The **private** only allows access from within the **class** of which the **method** or **property** is defined. The protected keyword allows access for all classes inherting from this class and the class itself. Public allows access from everywhere._  
+
+You can learn more about access modifiers at [Access Modifiers](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)  
 
 The **:** in the code is used to indicate **inheritance**. In this case, the class **FixPlayer** is inheriting from the base class **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script** class, in addition to any **properties** or **methods** that it defines itself.
 
 **Script** is a **class** in the **ScriptHookVDotNet** library, which provides scripting capabilities for the **Grand Theft Auto V** game. By inheriting from the **Script class**, the **FixPlayer** class can use the functionality provided by the **ScriptHookVDotNet** library to modify the behavior of the **game**.
+
+```C#
+    public FixPlayer()
+    {
+        KeyDown += OnKeyDown;
+    }
+```
