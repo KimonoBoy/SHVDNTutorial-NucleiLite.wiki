@@ -87,5 +87,18 @@ For instance, in **C#**, you can create **objects** such as **FixPlayer.cs** and
 
 By adding a reference to **ScriptHookVDotNet**, your **FixPlayer.cs** **object** can access the **GTA** functionality provided by the **framework**. The **using** statement is, therefore, a powerful feature in **C#** that allows you to leverage the functionality of other **libraries** and **frameworks** to create more robust and efficient software applications.
 
+**Note**: _The directive after the **using** statement is called a **namespace**, by referencing the **namespace** of which the **class/object** resides we gain access to the functionality of those **objects/classes**_  
 
+You can learn more about **namespaces** and **using** statements here  [namespaces & using directives](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/using-directive)  
 
+```C#
+public class FixPlayer : Script
+```  
+
+In **C#**, a class is a **blueprint** or a **template** that defines the **properties** and **behaviors** of an **object**. It is a fundamental concept of **object-oriented programming** (**OOP**) and is used to create **objects** that can contain **data** and **functionality**.
+
+The keyword **public** in **C#** is an **access modifier** that specifies that the **class** is accessible from any code in the application. Other **access modifiers** include **private** and **protected**, which restrict the accessibility of the class to only certain parts of the code.
+
+The **:** in the code is used to indicate **inheritance**. In this case, the class **FixPlayer** is inheriting from the base class **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script** class, in addition to any **properties** or **methods** that it defines itself.
+
+**Script** is a **class** in the **ScriptHookVDotNet** library, which provides scripting capabilities for the **Grand Theft Auto V** game. By inheriting from the **Script class**, the **FixPlayer** class can use the functionality provided by the **ScriptHookVDotNet** library to modify the behavior of the **game**.
