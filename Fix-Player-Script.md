@@ -79,9 +79,13 @@ using GTA;
 using GTA.UI;
 ```
 
-**C#** is a **Object-Oriented-Programming** language, meaning that each piece of software is composed of a lot of smaller objects that together combine the full software experience, our **FixPlayer.cs** and **HelloGTAV.cs** are both considered objects. Objects can be dependent on other **Libraries** or **Frameworks** and work together by adding **references** to these **Libraries** - **ScriptHookVDotNet** is one such **Framework** and we tell our **FixPlayer.cs** object to be dependent on and gain access to e.g. the **GTA** part of **ScriptHookVDotNet** by the **using** statement. 
+**C#** is a popular **Object-Oriented Programming** language that is used to develop a wide range of **software applications**. The essence of **Object-Oriented Programming** is that software applications are composed of various smaller **objects** that work together to create a cohesive software experience.
 
-So ```using``` allows us to reference other **Libraries** and use their functionality in our own code.
+For instance, in **C#**, you can create **objects** such as **FixPlayer.cs** and **HelloGTAV.cs** that can work together to form a larger software application. These **objects** are usually created using **classes**, which define their **properties** and **behaviors**.
+
+**Objects** can also rely on other **libraries** or **frameworks** to perform specific functions. For example, the **ScriptHookVDotNet** is a **framework** that provides access to the **Grand Theft Auto V** (**GTA V**) game engine in **C#**. To use this **framework**, you need to add a reference to it in your code using the **using** statement.
+
+By adding a reference to **ScriptHookVDotNet**, your **FixPlayer.cs** **object** can access the **GTA** functionality provided by the **framework**. The **using** statement is, therefore, a powerful feature in **C#** that allows you to leverage the functionality of other **libraries** and **frameworks** to create more robust and efficient software applications.
 
 
 
