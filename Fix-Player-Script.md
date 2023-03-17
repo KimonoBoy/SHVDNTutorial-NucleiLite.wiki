@@ -79,7 +79,7 @@ using GTA;
 using GTA.UI;
 ```
 
-**C#** is a **Object-Oriented-Programming** language, meaning that each piece of software is composed of a lot of smaller objects that together combine the full software experience, our **FixPlayer.cs** and **HelloGTAV.cs** are both considered objects. Objects can be dependent on other **Libraries** or **Frameworks** and work together by adding **references** to these **Libraries** - **ScriptHookVDotNet** is one such **Framework** and we tell our **FixPlayer.cs** object to be dependent on e.g. the **GTA** part of **ScriptHookVDotNet** by the **using** statement. 
+**C#** is a **Object-Oriented-Programming** language, meaning that each piece of software is composed of a lot of smaller objects that together combine the full software experience, our **FixPlayer.cs** and **HelloGTAV.cs** are both considered objects. Objects can be dependent on other **Libraries** or **Frameworks** and work together by adding **references** to these **Libraries** - **ScriptHookVDotNet** is one such **Framework** and we tell our **FixPlayer.cs** object to be dependent on and gain access to e.g. the **GTA** part of **ScriptHookVDotNet** by the **using** statement. 
 
 So ```using``` allows us to reference other **Libraries** and use their functionality in our own code.
 
