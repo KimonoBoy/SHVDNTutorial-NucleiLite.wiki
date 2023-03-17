@@ -172,7 +172,39 @@ You can learn more about **Inheritance** at [Inheritance](https://learn.microsof
     {
         KeyDown += OnKeyDown;
     }
-```
+```  
+
+This is the **constructor method** of the **FixPlayer class**. A **constructor** is a special **method** in a **class** that is called when an **instance** of the **class** is created.  
+
+You can read more about **constructors** at [Constructors](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors)  
+
+In this case, the **constructor method** is adding an **event handler** called **OnKeyDown** to the **KeyDown event**. The **KeyDown event** is **triggered** when a keyboard **key** is **pressed down** in the game.
+
+The **+=** operator is used to **add** the **OnKeyDown method** as a **listener** to this **event**. This means that when the **KeyDown event** is **triggered**, the **OnKeyDown method** will be called.  
+
+You can learn more about **events** and **event listeners** at [Events](https://learn.microsoft.com/en-us/dotnet/csharp/events-overview)  
+
+```C#
+  public void OnKeyDown(object sender, KeyEventArgs e)
+    {
+        if (e.KeyCode == Keys.F && e.Control)
+        {
+            Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+            Game.Player.Character.Armor = Game.Player.MaxArmor;
+            Notification.Show("Health and Armor Restored!");
+        }
+    }
+```  
+
+The **OnKeyDown method** is an **event handler** that is called when the **KeyDown event** is **triggered**. It takes two arguments: an **object** called **sender** and a **KeyEventArgs** **object** called **e**.
+
+Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and the **Control key** were **pressed simultaneously**. **If** this condition is **true**, the player's character's **health** and **armor** are restored to their maximum values.
+
+The **Game.Player.Character.Health** and **Game.Player.Character.Armor** statements are setting the player's character's **health** and **armor** to their **maximum values**, which are **retrieved** from the **Game.Player.Character.MaxHealth** and **Game.Player.MaxArmor properties**, respectively.
+
+Finally, the **Notification.Show()** method is used to display a **message** on the **screen**, letting the player know that their **health** and **armor** have been **restored**.
+
+In summary, the **FixPlayer** **class** is designed to **modify** the behavior of the **Grand Theft Auto V** game by **restoring** the player's character's **health** and **armor** when a certain **key combination** is **pressed**. It does this by using the **ScriptHookVDotNet** **library** and the **KeyDown event** to trigger the **OnKeyDown method**, which in turn **restores** the character's **health** and **armor** and **displays** a **notification** on the screen.
 
 ## Conclusion
 In this section, we have created a **script** called **FixPlayer** that allows the player to restore their **health** and **armor** by **pressing** a **button**. We have gone through the **setup** and **testing** process, and also provided a **breakdown** of the **code** for those who are new to **C#** or wish to understand the concepts in more depth. This simple **script** demonstrates the power of **object-oriented programming** and the ability to leverage existing **libraries** and **frameworks** to enhance software applications. With this knowledge, you can create even more **complex** and **robust** **scripts** for **Grand Theft Auto V**.
