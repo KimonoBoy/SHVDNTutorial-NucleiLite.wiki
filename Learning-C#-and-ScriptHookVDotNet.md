@@ -27,4 +27,4 @@ Each feature will have it's own **Code Breakdown** section. This section is divi
 This version is for absolute beginners who just want to have some success on creating a few of their own scripts and hopefully be encouraged to further improve their development skills.  
 
 * **Code Breakdown - Advanced**  
-This version is for people ready to improve on their overall knowledge of **C#** and programming in general. It's recommended to have some knowledge of the things covered in these sections before continuing to the [Nuclei (None-Lite edition)](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei)  
+This version is for people ready to improve on their overall knowledge of **C#** and programming in general. It's recommended to have some knowledge of the topics covered in these sections before continuing to the [Nuclei (None-Lite edition)](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei)  
