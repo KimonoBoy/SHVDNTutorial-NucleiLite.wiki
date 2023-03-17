@@ -67,10 +67,64 @@ Just like we did before we need to reload our **Scripts**
 
 ![image](https://user-images.githubusercontent.com/126190439/225764656-4be060f1-c118-4710-9437-66549356e43a.png)  
 
-Also notice how your **Health** and **Armor** is restored.
+Also notice how your **Health** and **Armor** is restored.  
 
-## Code Breakdown
+## Code Breakdown - Simplified
 This is a simple script, yet if you're a newcomer, this might seem overwhelming, not to worry - we'll break it down.
+
+```C#
+using System;
+using System.Windows.Forms;
+using GTA;
+using GTA.UI;
+```  
+
+These first few lines of code are importing **libraries** that allow the code to interact with the game and the user interface.
+
+```C#
+public class FixPlayer : Script
+```  
+
+Next, a **class** called **FixPlayer** is created. This **class** inherits from a class called **Script**, which is part of the **ScriptHookVDotNet GTA** library. This means that the **FixPlayer class** can access and use features from the **Script class** to manipulate the **game**.
+
+```C#
+public FixPlayer()
+{
+    KeyDown += OnKeyDown;
+}
+```
+
+The **FixPlayer class** has a **constructor** method called **FixPlayer**, which is called when an instance of the **class** is created (when a new **FixPlayer** object is created). Inside this **constructor** method, there is an **event handler** called **KeyDown**.
+
+An **event** is something that happens - e.g. the user presses a **button**.
+
+```C#
+KeyDown += OnKeyDown;
+```
+
+The **KeyDown event** is triggered when a keyboard **key** is **pressed down**. The **+=** operator is used to **add** the **OnKeyDown method** as a **listener** to this **event**. This means that when the **KeyDown** event is triggered, the **OnKeyDown method** will be called.  
+
+```C#
+public void OnKeyDown(object sender, KeyEventArgs e)
+```  
+
+The **OnKeyDown method** takes two arguments (accepts two inputs): an **object** called **sender** and a **KeyEventArgs object** called **e**. The **sender object** is used to **identify** the **source** of the **event**. The **KeyEventArgs object** contains information about the keyboard **key** that was **pressed**.  
+
+```C#
+if (e.KeyCode == Keys.F && e.Control)
+{
+    Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+    Game.Player.Character.Armor = Game.Player.MaxArmor;
+    Notification.Show("Health and Armor Restored!");
+}
+```
+
+Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and the **Control key** were **pressed simultaneously**. **If** this condition is **true**, the player's character's **Health** and **Armor** are restored to their maximum values.
+
+The **Notification.Show()** method is used to display a **message** on the **screen**, letting the player know that their health and armor have been restored.
+
+## Code Breakdown - Advanced
+For those of you who wish to learn more about **C#** in general and understand some of the core concepts.
 
 ```C#
 using System;
