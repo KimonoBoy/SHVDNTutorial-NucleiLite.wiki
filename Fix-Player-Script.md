@@ -105,7 +105,9 @@ In short: _Access modifiers defines what each class can access. The **private** 
 
 You can learn more about access modifiers at [Access Modifiers](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)  
 
-The **:** in the code is used to indicate **inheritance**. In this case, the class **FixPlayer** is inheriting from the base class **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script** class, in addition to any **properties** or **methods** that it defines itself.
+The **:** in the code is used to indicate **inheritance**. In this case, the class **FixPlayer** is inheriting from the base class **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script** class, in addition to any **properties** or **methods** that it defines itself. 
+
+You can learn more about **Inheritance** at [Inheritance](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/inheritance)  
 
 **Script** is a **class** in the **ScriptHookVDotNet** library, which provides scripting capabilities for the **Grand Theft Auto V** game. By inheriting from the **Script class**, the **FixPlayer** class can use the functionality provided by the **ScriptHookVDotNet** library to modify the behavior of the **game**.
 
