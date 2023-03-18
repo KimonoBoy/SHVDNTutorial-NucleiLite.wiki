@@ -25,7 +25,7 @@ public class WantedLevel : Script
         if (e.KeyCode == Keys.Add || e.KeyCode == Keys.Oemplus)
         {
             AddOneStar();
-        } else if (e.KeyCode == Keys.Subtract|| e.KeyCode == Keys.OemMinus)
+        } else if (e.KeyCode == Keys.Subtract || e.KeyCode == Keys.OemMinus)
         {
             RemoveOneStar();
         }
