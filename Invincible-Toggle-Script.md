@@ -102,3 +102,44 @@ In this case we set our **character's** **invincible**-state to **on** and **Dis
 
 **Summarize**: _We **press** **CTRL + I** and **if** our **character** is arleady **invincible** turn it **off**, **if** our **character** is not **invincible** turn it **on** and **Display** a **Notification** to the **Player** that corresponds to the **invincible**-state._  
 
+## Code Breakdown - Advanced
+We'll quickly introduce the concept of **Data Types** and **keywords**, have a look at the below code  
+
+```C#
+using System;
+using System.Windows.Forms;
+using GTA;
+using GTA.UI;
+
+public class PlayerInvincible : Script
+{
+    public PlayerInvincible()
+    {
+        KeyDown += OnKeyDown;
+    }
+
+    public void OnKeyDown(object sender, KeyEventArgs e)
+    {
+        if (e.KeyCode == Keys.I && e.Control)
+        {
+            if (Game.Player.Character.IsInvincible)
+            {
+                Game.Player.Character.IsInvincible = false;
+                Notification.Show("You're no longer invincible.");
+            } else
+            {
+                Game.Player.Character.IsInvincible = true;
+                Notification.Show("You're now invincible.");
+            }
+        }
+    }
+}
+```  
+
+The **using**, **if**, **else**, **public**, **false/true** and **void** are all considered **keywords** - **keywords** are built-in and are reserved, meaning that you cannot use them as e.g. **method names**, each **keyword** serves a specific purpose.  
+
+You can learn more about **Keywords** and their purpose at [Keywords](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/)  
+
+
+
+## Conclusion
