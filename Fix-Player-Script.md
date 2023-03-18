@@ -161,7 +161,7 @@ In short: _Access modifiers defines what each class can access. The **private** 
 
 You can learn more about access modifiers at [Access Modifiers](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)  
 
-The **:** in the code is used to indicate **inheritance**. In this case, the class **FixPlayer** is inheriting from the base class **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script** class, in addition to any **properties** or **methods** that it defines itself. 
+The **:** operator in the code is used to indicate **inheritance**. In this case, the class **FixPlayer** is inheriting from the base class **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script** class, in addition to any **properties** or **methods** that it defines itself. 
 
 You can learn more about **Inheritance** at [Inheritance](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/inheritance)  
 
@@ -180,7 +180,9 @@ You can read more about **constructors** at [Constructors](https://learn.microso
 
 In this case, the **constructor method** is adding an **event handler** called **OnKeyDown** to the **KeyDown event**. The **KeyDown event** is **triggered** when a keyboard **key** is **pressed down** in the game.
 
-The **+=** operator is used to **add** the **OnKeyDown method** as a **listener** to this **event**. This means that when the **KeyDown event** is **triggered**, the **OnKeyDown method** will be called.  
+The **+=** operator is used to **add** the **OnKeyDown method** as a **listener** to this **event**. [Operators](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
+
+This means that when the **KeyDown event** is **triggered**, the **OnKeyDown method** will be called.  
 
 You can learn more about **events** and **event listeners** at [Events](https://learn.microsoft.com/en-us/dotnet/csharp/events-overview)  
 
