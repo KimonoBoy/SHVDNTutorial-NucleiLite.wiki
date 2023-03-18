@@ -61,6 +61,8 @@ if (e.KeyCode == Keys.I && e.Control)
 
 We make a **conditional** statement (if-statement) that asks if the **Key** **pressed** corresponds to the **Key** **I** and **if** the **Control** is **pressed** simoultaneously, if it is perform the following task  
 
+***
+
 ```C#
             if (Game.Player.Character.IsInvincible)
             {
@@ -75,11 +77,15 @@ We make a **conditional** statement (if-statement) that asks if the **Key** **pr
 
 We can have **if**-statements inside **if**-statements, adding an extra layer of **logic** to the conditions  
 
+***
+
 ```C#
 if (Game.Player.Character.IsInvincible)
 ```
 
 Since we want a **Toggle** that can **toggle** our **Invincibility**-state **on/off**, we ask **if** the **Player Character** is already **Invincible**, **if** it is run the following  
+
+***
 
 ```C#
                 Game.Player.Character.IsInvincible = false;
@@ -87,6 +93,8 @@ Since we want a **Toggle** that can **toggle** our **Invincibility**-state **on/
 ```
 
 Turning the **invincible**-state **off** by setting it to **false** and **Display** a **Notification** that informs the **Player** that we are no longer **invincible**  
+
+***
 
 ```C#
 else
