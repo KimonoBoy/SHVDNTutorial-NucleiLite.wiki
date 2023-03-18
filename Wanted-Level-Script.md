@@ -42,6 +42,7 @@ public class WantedLevel : Script
     }
 }
 ```  
+**Note**: _Yes, **Oemplus** and **OemMinus** are intended to be differently called, for some weird reason the **Keys** are using different naming conventions...._
 
 3. **Save** the file and **Reload()**  
 
