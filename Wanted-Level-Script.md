@@ -104,3 +104,6 @@ You can learn more about **methods** at [Methods](https://learn.microsoft.com/en
 The **+=** **operator** is an operator that **adds** whatever **value** at the right-hand side of the **equal** sign to the left-hand side of the **equal** sign - for instance  ```1 += 5``` would result to **6**  
 
 You can learn more about **Operators** and their functionality at [Operators & Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
+
+## Conclusion
+In this section we've shortly been introduced to **Methods** and the **or** operator **||**, we've also learned how to **add** values to existing values by the use of the **+=** operator.
