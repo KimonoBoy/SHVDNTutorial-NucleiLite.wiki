@@ -15,8 +15,6 @@ using GTA.UI;
 
 public class WantedLevel : Script
 {
-    int wantedLevel = 0;
-
     public WantedLevel()
     {
         KeyDown += OnKeyDown;
@@ -27,7 +25,7 @@ public class WantedLevel : Script
         if (e.KeyCode == Keys.Add || e.KeyCode == Keys.Oemplus)
         {
             AddOneStar();
-        } else if (e.KeyCode == Keys.Subtract || e.KeyCode == Keys.OemMinus)
+        } else if (e.KeyCode == Keys.Subtract|| e.KeyCode == Keys.OemMinus)
         {
             RemoveOneStar();
         }
@@ -43,4 +41,13 @@ public class WantedLevel : Script
         Game.Player.WantedLevel -= 1;
     }
 }
-```
+```  
+
+3. **Save** the file and **Reload()**  
+
+4. **Press** either the **+** or **-** **key** or **press** the **NumPad +** or **NumPad -** **key**  
+
+Your **Wanted Level** should now increase or decrease depending on your **Key** input.
+
+**Note**: _A full list of keys can be found at [System.Windows.Forms.Keys](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?redirectedfrom=MSDN&view=windowsdesktop-7.0)_ 
+
