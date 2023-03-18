@@ -48,7 +48,7 @@ public class WantedLevel : Script
 
 4. **Press** either the **+** or **-** **key** or **press** the **NumPad +** or **NumPad -** **key**  
 
-Your **Wanted Level** should now increase or decrease depending on your **Key** input.
+Your **Wanted Level** should now **increase** or **decrease** depending on your **Key** input.
 
 **Note**: _A full list of keys can be found at [System.Windows.Forms.Keys](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?redirectedfrom=MSDN&view=windowsdesktop-7.0)_ 
 
