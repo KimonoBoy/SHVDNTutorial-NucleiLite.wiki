@@ -146,7 +146,9 @@ You can learn more about **Keywords** and their purpose at [Keywords](https://le
 ```  
 
 The **true** and the **"You're now invincible."** are considered **Simple Data Types**.  
+
 **true**: _This **Data Type** is of type **boolean**, a **boolean** returns either **true** or **false**._  
+
 **"You're now invincible."**: _This **Data Type** is of type **string** a **string** represents a sequence of **characters**_  
 
 We'll elaborate on the concept of **Data Types** when we get to the concept of **variables**, we'll also explain how a **class** is like a **Complex Data Type**
