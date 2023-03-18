@@ -98,5 +98,7 @@ else
 
 The **else** keyword runs the **code** inside the new **block** **if** the **Character** is not already **invincible**  
 
+In this case we set our **character's** **invincible**-state to **on** and **Display** a **Notification** to the **Player** that the **character** is now **invincible**   
+
 **Summarize**: _We **press** **CTRL + I** and **if** our **character** is arleady **invincible** turn it **off**, **if** our **character** is not **invincible** turn it **on**_  
 
