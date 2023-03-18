@@ -36,7 +36,7 @@
   * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Invincible-Toggle-Script#code-breakdown---simplified)  
   * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Invincible-Toggle-Script#code-breakdown---advanced)  
   * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Invincible-Toggle-Script#conclusion)  
-* [Wanted Level Script]()  
+* [Wanted Level Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script)  
   * [The Code](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Invincible-Toggle-Script#the-code)  
   * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Invincible-Toggle-Script#code-breakdown---simplified)  
   * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Invincible-Toggle-Script#code-breakdown---advanced)  
