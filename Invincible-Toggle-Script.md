@@ -151,7 +151,9 @@ The **true** and the **"You're now invincible."** are considered **Simple Data T
 
 **"You're now invincible."**: _This **Data Type** is of type **string**, a **string** represents a sequence of **characters**._  
 
-We'll elaborate on the concept of **Data Types** when we get to the concept of **variables**, we'll also explain how a **class** is like a **Complex Data Type**
+We'll elaborate on the concept of **Data Types** when we get to the concept of **variables**, we'll also explain how a **class** is like a **Complex Data Type**  
+
+I'll link to the following [Data Types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types) at a later time as well.  
 
 ## Conclusion
 In conclusion, we have created a **script** that **toggles** the **invincibility** state of the player **character** in the game. The **script** **listens** for a specific **key combination** (**Ctrl + I**) and **if pressed**, **toggles** the player **character's** **invincibility** state. The **script** also **displays** a **notification** to the **Player** to **inform** them **if** their **invincibility** state has been turned **on** or **off**. We have also discussed the **code** breakdown, including the use of **keywords**, **data types**, and **if**-statements.
