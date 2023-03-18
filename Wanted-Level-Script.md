@@ -74,7 +74,7 @@ Which performs the following task
     }
 ```  
 
-Takes the current **Wanted Level** of the **Player** and **adds** **one** to it. The **+=** does the following _Take whatever the current value is and add the following amount to it_  
+Takes the current **Wanted Level** of the **Player** and **adds** **one** to it. The **+=** takes whatever the current value is and add the amount to the **right** to it.  
 
 ```C#
 else if (e.KeyCode == Keys.Subtract || e.KeyCode == Keys.OemMinus)
