@@ -37,6 +37,6 @@ public class PlayerInvincible : Script
 }
 ```  
 
-3. **Test** it in game by hitting **CTRL + I**. (Remember to Reload())  
+3. **Test** it in game by hitting **CTRL + I**. (Remember to **Reload()**)  
 
 ![image](https://user-images.githubusercontent.com/126190439/226104499-c426a864-6559-47cc-8dae-b9267d6012f3.png)  
