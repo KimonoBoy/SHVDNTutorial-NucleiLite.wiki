@@ -79,13 +79,17 @@ using GTA;
 using GTA.UI;
 ```  
 
-These first few lines of code are importing **libraries** that allow the code to interact with the game and the user interface.
+These first few lines of code are importing **libraries** that allow the code to interact with the game and the user interface.  
+
+***
 
 ```C#
 public class FixPlayer : Script
 ```  
 
-Next, a **class** called **FixPlayer** is created. This **class** inherits from a class called **Script**, which is part of the **ScriptHookVDotNet GTA** library. This means that the **FixPlayer class** can access and use features from the **Script class** to manipulate the **game**.
+Next, a **class** called **FixPlayer** is created. This **class** inherits from a class called **Script**, which is part of the **ScriptHookVDotNet GTA** library. This means that the **FixPlayer class** can access and use features from the **Script class** to manipulate the **game**.  
+
+***
 
 ```C#
 public FixPlayer()
@@ -96,7 +100,9 @@ public FixPlayer()
 
 The **FixPlayer class** has a **constructor** method called **FixPlayer**, which is called when an instance of the **class** is created (when a new **FixPlayer** object is created). Inside this **constructor** method, there is an **event handler** called **KeyDown**.
 
-An **event** is something that happens - e.g. the user presses a **button**.
+An **event** is something that happens - e.g. the user presses a **button**.  
+
+***
 
 ```C#
 KeyDown += OnKeyDown;
@@ -104,11 +110,15 @@ KeyDown += OnKeyDown;
 
 The **KeyDown event** is triggered when a keyboard **key** is **pressed down**. The **+=** operator is used to **add** the **OnKeyDown method** as a **listener** to this **event**. This means that when the **KeyDown** event is triggered, the **OnKeyDown method** will be called.  
 
+***
+
 ```C#
 public void OnKeyDown(object sender, KeyEventArgs e)
 ```  
 
 The **OnKeyDown method** takes two arguments (accepts two inputs): an **object** called **sender** and a **KeyEventArgs object** called **e**. The **sender object** is used to **identify** the **source** of the **event**. The **KeyEventArgs object** contains information about the keyboard **key** that was **pressed**.  
+
+***
 
 ```C#
 if (e.KeyCode == Keys.F && e.Control)
