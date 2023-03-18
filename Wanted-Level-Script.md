@@ -100,3 +100,5 @@ The **AddOneStar()** and the **RemoveOneStar()** is a **method** that accepts ze
 You can learn more about **methods** at [Methods](https://learn.microsoft.com/en-us/dotnet/csharp/methods)  
 
 The **+=** **operator** is an operator that **adds** whatever **value** at the right-hand side of the **equal** sign to the left-hand side of the **equal** sign - for instance  ```1 += 5``` would result to **6**  
+
+You can learn more about **Operators** and their functionality at [Operators & Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
