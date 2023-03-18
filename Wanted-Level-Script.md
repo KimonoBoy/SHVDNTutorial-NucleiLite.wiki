@@ -24,10 +24,10 @@ public class WantedLevel : Script
 
     public void OnKeyDown(object sender, KeyEventArgs e)
     {
-        if (e.KeyCode == Keys.Add)
+        if (e.KeyCode == Keys.Add || e.KeyCode == Keys.OemPlus)
         {
             AddOneStar();
-        } else if (e.KeyCode == Keys.Subtract)
+        } else if (e.KeyCode == Keys.Subtract || e.KeyCode == Keys.OemMinus)
         {
             RemoveOneStar();
         }
