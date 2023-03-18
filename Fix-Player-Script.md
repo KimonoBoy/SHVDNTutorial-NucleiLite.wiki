@@ -198,7 +198,9 @@ You can learn more about **events** and **event listeners** at [Events](https://
 
 The **OnKeyDown method** is an **event handler** that is called when the **KeyDown event** is **triggered**. It takes two arguments: an **object** called **sender** and a **KeyEventArgs** **object** called **e**.
 
-Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and the **Control key** were **pressed simultaneously**. **If** this condition is **true**, the player's character's **health** and **armor** are restored to their maximum values.
+Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and the **Control key** were **pressed simultaneously**. **If** this condition is **true**, the player's character's **health** and **armor** are **restored** to their **maximum values**.
+
+You can learn more about the if-statement at [If statement](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/statements#1282-the-if-statement)  
 
 The **Game.Player.Character.Health** and **Game.Player.Character.Armor** statements are setting the player's character's **health** and **armor** to their **maximum values**, which are **retrieved** from the **Game.Player.Character.MaxHealth** and **Game.Player.MaxArmor properties**, respectively.
 
