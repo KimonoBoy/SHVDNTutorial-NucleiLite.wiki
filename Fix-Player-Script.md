@@ -159,6 +159,8 @@ By adding a reference to **ScriptHookVDotNet**, your **FixPlayer.cs** **object**
 
 You can learn more about **namespaces** and **using** statements here  [namespaces & using directives](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/using-directive)  
 
+***
+
 ```C#
 public class FixPlayer : Script
 ```  
@@ -177,7 +179,9 @@ The **:** operator in the code is used to indicate **inheritance**. In this case
 
 You can learn more about **Inheritance** at [Inheritance](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/inheritance)  
 
-**Script** is a **class** in the **ScriptHookVDotNet** library, which provides scripting capabilities for the **Grand Theft Auto V** game. By inheriting from the **Script class**, the **FixPlayer** class can use the functionality provided by the **ScriptHookVDotNet** library to modify the behavior of the **game**.
+**Script** is a **class** in the **ScriptHookVDotNet** library, which provides scripting capabilities for the **Grand Theft Auto V** game. By inheriting from the **Script class**, the **FixPlayer** class can use the functionality provided by the **ScriptHookVDotNet** library to modify the behavior of the **game**.  
+
+***
 
 ```C#
     public FixPlayer()
@@ -197,6 +201,8 @@ The **+=** operator is used to **add** the **OnKeyDown method** as a **listener*
 This means that when the **KeyDown event** is **triggered**, the **OnKeyDown method** will be called.  
 
 You can learn more about **events** and **event listeners** at [Events](https://learn.microsoft.com/en-us/dotnet/csharp/events-overview)  
+
+***
 
 ```C#
   public void OnKeyDown(object sender, KeyEventArgs e)
