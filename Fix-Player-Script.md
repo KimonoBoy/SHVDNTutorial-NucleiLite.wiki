@@ -121,7 +121,7 @@ if (e.KeyCode == Keys.F && e.Control)
 
 **Note**: _You can see a full list of valid **KeyCodes** at [System.Windows.Forms.Keys](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?redirectedfrom=MSDN&view=windowsdesktop-7.0)_  
 
-Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and the **Control key** were **pressed simultaneously**. **If** this condition is **true**, the player's character's **Health** and **Armor** are restored to their maximum values.
+Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and (**&&**) the **Control key** were **pressed simultaneously**. **If** this condition is **true**, the player's character's **Health** and **Armor** are restored to their maximum values.
 
 The **Notification.Show()** method is used to display a **message** on the **screen**, letting the player know that their health and armor have been restored.
 
