@@ -40,3 +40,63 @@ public class PlayerInvincible : Script
 3. **Test** it in game by hitting **CTRL + I**. (Remember to **Reload()**)  
 
 ![image](https://user-images.githubusercontent.com/126190439/226104499-c426a864-6559-47cc-8dae-b9267d6012f3.png)  
+
+## Code Breakdown - Simplified
+We've already covered the **using** statements, **KeyPresses** and the **class** section in the [Fix Player Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Fix-Player-Script) section, so let's focus solely on what's important for this specific **script**
+
+```C#
+if (e.KeyCode == Keys.I && e.Control)
+        {
+            if (Game.Player.Character.IsInvincible)
+            {
+                Game.Player.Character.IsInvincible = false;
+                Notification.Show("You're no longer invincible.");
+            } else
+            {
+                Game.Player.Character.IsInvincible = true;
+                Notification.Show("You're now invincible.");
+            }
+        }
+```
+
+We make a **conditional** statement (if-statement) that asks if the **Key** **pressed** corresponds to the **Key** **I** and **if** the **Control** is **pressed** simoultaneously, if it is perform the following task  
+
+```C#
+            if (Game.Player.Character.IsInvincible)
+            {
+                Game.Player.Character.IsInvincible = false;
+                Notification.Show("You're no longer invincible.");
+            } else
+            {
+                Game.Player.Character.IsInvincible = true;
+                Notification.Show("You're now invincible.");
+            }
+```
+
+We can have **if**-statements inside **if**-statements, adding an extra layer of **logic** to the conditions  
+
+```C#
+if (Game.Player.Character.IsInvincible)
+```
+
+Since we want a **Toggle** that can **toggle** our **Invincibility**-state **on/off**, we ask **if** the **Player Character** is already **Invincible**, **if** it is run the following  
+
+```C#
+                Game.Player.Character.IsInvincible = false;
+                Notification.Show("You're no longer invincible.");
+```
+
+Turning the **invincible**-state **off** by setting it to **false** and **Display** a **Notification** that informs the **Player** that we are no longer **invincible**  
+
+```C#
+else
+            {
+                Game.Player.Character.IsInvincible = true;
+                Notification.Show("You're now invincible.");
+            }
+```
+
+The **else** keyword runs the **code** inside the new **block** **if** the **Character** is not already **invincible**  
+
+**Summarize**: _We **press** **CTRL + I** and **if** our **character** is arleady **invincible** turn it **off**, **if** our **character** is not **invincible** turn it **on**_  
+
