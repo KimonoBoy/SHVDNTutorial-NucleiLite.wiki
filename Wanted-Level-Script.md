@@ -84,3 +84,19 @@ else if (e.KeyCode == Keys.Subtract || e.KeyCode == Keys.OemMinus)
 ```
 
 You can have as many **else if** in succession as you'd like - this code does the same as the one explained just earlier, but instead of adding a **Wanted Level** it removes one.  
+
+## Code Breakdown - Advanced
+Let's have a look at the new things going on here  
+
+```C#
+    public void AddOneStar()
+    {
+        Game.Player.WantedLevel += 1;
+    }
+```
+
+The **AddOneStar()** and the **RemoveOneStar()** is a **method** that accepts zero arguments (inputs) - the **method** performs any tasks inside its code block defined by the ```{ }```  
+
+You can learn more about **methods** at [Methods](https://learn.microsoft.com/en-us/dotnet/csharp/methods)  
+
+The **+=** **operator** is an operator that **adds** whatever **value** at the right-hand side of the **equal** sign to the left-hand side of the **equal** sign - for instance  ```1 += 5``` would result to **6**  
