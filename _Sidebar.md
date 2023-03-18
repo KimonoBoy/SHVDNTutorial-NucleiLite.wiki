@@ -30,7 +30,7 @@
   * [Test](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Fix-Player-Script#test)   
   * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Fix-Player-Script#code-breakdown---simplified)  
   * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Fix-Player-Script#code-breakdown---advanced)  
-  * [Conclusion]()  
+  * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Fix-Player-Script#conclusion)  
 * [Invincible Script]()  
   * [The Code]()  
     * [Code Breakdown]()  
