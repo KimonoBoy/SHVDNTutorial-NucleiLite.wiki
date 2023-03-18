@@ -136,10 +136,20 @@ public class PlayerInvincible : Script
 }
 ```  
 
-The **using**, **if**, **else**, **public**, **false/true** and **void** are all considered **keywords** - **keywords** are built-in and are reserved, meaning that you cannot use them as e.g. **method names**, each **keyword** serves a specific purpose.  
+The **using**, **if**, **else**, **public**, **class**, **false/true** and **void** are all considered **keywords** - **keywords** are built-in and are reserved, meaning that you cannot use them as e.g. **method names**, each **keyword** serves a specific purpose.  
 
 You can learn more about **Keywords** and their purpose at [Keywords](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/)  
 
+```C#
+                Game.Player.Character.IsInvincible = true;
+                Notification.Show("You're now invincible.");
+```  
 
+The **true** and the **"You're now invincible."** are considered **Simple Data Types**.  
+**true**: _This **Data Type** is of type **boolean**, a **boolean** returns either **true** or **false**._  
+**"You're now invincible."**: _This **Data Type** is of type **string** a **string** represents a sequence of **characters**_  
+
+We'll elaborate on the concept of **Data Types** when we get to the concept of **variables**, we'll also explain how a **class** is like a **Complex Data Type**
 
 ## Conclusion
+In conclusion, we have created a **script** that **toggles** the **invincibility** state of the player **character** in the game. The **script** **listens** for a specific **key combination** (**Ctrl + I**) and **if pressed**, **toggles** the player **character's** **invincibility** state. The **script** also **displays** a **notification** to the **Player** to **inform** them **if** their **invincibility** state has been turned **on** or **off**. We have also discussed the **code** breakdown, including the use of **keywords**, **data types**, and **if**-statements.
