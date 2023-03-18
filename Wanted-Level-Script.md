@@ -52,3 +52,35 @@ Your **Wanted Level** should now **increase** or **decrease** depending on your 
 
 **Note**: _A full list of keys can be found at [System.Windows.Forms.Keys](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?redirectedfrom=MSDN&view=windowsdesktop-7.0)_ 
 
+## Code Breakdown - Simplified
+This **code** is a bit different from the previous **scripts**, let's break the differences down  
+
+```C#
+if (e.KeyCode == Keys.Add || e.KeyCode == Keys.Oemplus)
+```
+
+We check **if** the **Add (+)** **Key** from the **NumPad** is pressed or (**||**) the **Oemplus (+)** **Key** from the regular **Keyboard** is pressed, **if** either is **pressed** we call this **method**  
+
+```C#
+AddOneStar();
+```
+
+Which performs the following task  
+
+```C#
+    public void AddOneStar()
+    {
+        Game.Player.WantedLevel += 1;
+    }
+```  
+
+Takes the current **Wanted Level** of the **Player** and **adds** **one** to it. The **+=** does the following _Take whatever the current value is and add the following amount to it_  
+
+```C#
+else if (e.KeyCode == Keys.Subtract || e.KeyCode == Keys.OemMinus)
+        {
+            RemoveOneStar();
+        }
+```
+
+You can have as many **else if** in succession as you'd like - this code does the same as the one explained just earlier, but instead of adding a **Wanted Level** it removes one.  
