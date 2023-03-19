@@ -70,6 +70,8 @@ using GTA.Math;
 
 These two new **using**-statements are required to work with **GTA-positions** (and other **math** related features) and **GTA-Hashes**  
 
+***  
+
 ```C#
     public void SpawnVehicle(VehicleHash vehicleHash)
     {
@@ -91,6 +93,8 @@ public void SpawnVehicle(VehicleHash vehicleHash)
 
 We've created a new **method** that accepts one argument (input), the input is of **Data Type** **VehicleHash** - the **VehicleHash** determines which **Vehicle** to be **spawned** - you can see a full list of all available **VehicleHashes** at [VehicleHashes SHVDN3](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/GTA.VehicleHash.html)  
 
+***  
+
 ```C#
         Model vehicleModel = new Model(vehicleHash);
         vehicleModel.Request();
@@ -98,17 +102,23 @@ We've created a new **method** that accepts one argument (input), the input is o
 
 The **Model**-class is part of the **ScriptHookVDotNet**-library and it's used to **create** new **models** of **game-assets** - the ```vehicleModel.Request()``` requests the **asset**  
 
+***  
+
 ```C#
 Vector3 spawnPosition = Game.Player.Character.Position + Game.Player.Character.ForwardVector * 3.0f;
 ```
 
 A **Vector3** is a position in game made of **x-coordinates**, **y-coordinates** and **z-coordinates** so we want our **variable** to hold our **characters** current position + an additional **ForwardVector** so that the **Vehicle** is not spawned directly on our **character**  
 
+***  
+
 ```C#
 float vehicleHeading = Game.Player.Character.Heading + 90.0f;
 ```
 
 A **heading** is the **rotation** - so we get our **Character's** current **heading** plus an additional **90**-degrees - this makes the **driver**-seat be right infront of the **Character**  
+
+***  
 
 ```C#
 GTA.Vehicle vehicle = World.CreateVehicle(vehicleModel, spawnPosition, vehicleHeading);
@@ -117,6 +127,8 @@ GTA.Vehicle vehicle = World.CreateVehicle(vehicleModel, spawnPosition, vehicleHe
 Finally, we create the actual **vehicle** with the above created **variables** 
 ```World.CreateVehicle()``` takes **three** arguments (inputs) - the **model** to spawn, where to spawn it and how to rotate the **vehicle**  
 
+***  
+
 ```C#
 vehicleModel.MarkAsNoLongerNeeded();
 ```  
@@ -124,3 +136,6 @@ vehicleModel.MarkAsNoLongerNeeded();
 Once the **vehicle** is spawned, we don't need the **model** in memory anymore, so we remove it with the **MarkAsNoLongerNeeded()** method.  
 
 ## Code Breakdown - Advanced
+
+## Conclusion
+We've created a **VehicleSpawner** **script** that can spawn any **Vehicle** in game, simply by passing in a **VehicleHash** to the **method** creating the **vehicle**  
