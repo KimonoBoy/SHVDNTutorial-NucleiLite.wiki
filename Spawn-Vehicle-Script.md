@@ -244,5 +244,39 @@ The resulting **float value** is **assigned** to the **vehicleHeading variable**
 
 Overall, this **calculates** the **orientation** of the new **vehicle** when it is **spawned**, **based** on the **current heading** of the **player's character**.
 
+***  
+
+```C#
+GTA.Vehicle vehicle = World.CreateVehicle(vehicleModel, spawnPosition, vehicleHeading);
+```  
+
+Creates a new Vehicle object and assigns it to the vehicle variable.
+
+The Vehicle class is part of the ScriptHookVDotNet library and represents a vehicle in the game world, such as a car, motorcycle, or plane.
+
+The World class is also part of the ScriptHookVDotNet library and provides access to various methods related to creating and managing game objects in the world. In this line of code, it is used to create a new Vehicle object.
+
+The CreateVehicle() method of the World class takes three arguments: the vehicleModel object that was created earlier, the spawnPosition vector that represents the position where the vehicle will be spawned, and the vehicleHeading float value that represents the orientation of the vehicle when it is spawned.
+
+When this method is called, the game engine creates a new Vehicle object based on the specified Model, position, and heading, and adds it to the game world. The resulting Vehicle object is assigned to the vehicle variable, which can be used to access and manipulate the vehicle in the game world.
+
+Overall, this line of code creates a new Vehicle object and adds it to the game world, based on the Model, position, and heading that were specified earlier in the method.  
+
+***  
+
+```C#
+vehicleModel.MarkAsNoLongerNeeded();
+```
+
+Marks the vehicleModel object as no longer needed, allowing the game engine to unload its associated 3D model data from memory and free up system resources.
+
+When a Model object is created, it loads the 3D model data for the associated game object into memory. This data can take up a significant amount of system resources, especially if many different types of game objects are being used in a single script or program.
+
+By calling the MarkAsNoLongerNeeded() method on the vehicleModel object, the game engine is notified that the 3D model data for the vehicle is no longer needed and can be unloaded from memory. This frees up system resources that can be used by other parts of the game or the operating system.
+
+It's important to note that the MarkAsNoLongerNeeded() method does not delete the Model object itself, only the associated 3D model data. The Model object can still be used to create new instances of the associated game object, as long as its Request() method is called again to reload the 3D model data into memory.
+
+Overall, this line of code allows the script to efficiently manage system resources by unloading 3D model data that is no longer needed, while still retaining the flexibility to create new instances of game objects as needed.
+
 ## Conclusion
 We've created a **VehicleSpawner** **script** that can spawn any **Vehicle** in game, simply by passing in a **VehicleHash** to the **method** creating the **vehicle**  
