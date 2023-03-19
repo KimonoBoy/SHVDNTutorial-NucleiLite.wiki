@@ -182,7 +182,7 @@ You can learn more about **enums** at [Enums](https://learn.microsoft.com/en-us/
 
 By specifying the **VehicleHash parameter** in the **method signature**, the **caller** of this **method** must pass in a **valid** **VehicleHash** value to spawn the desired type of **vehicle**. For example, if the caller wants to spawn a car, they can pass in the **VehicleHash.Comet** value, which represents the **Comet** car in the game.
 
-Overall, this **method** abstracts away the details of **creating** a new **Vehicle** object and setting its **properties**, such as its **position** and **heading**.
+Overall, this **method** abstracts away the details of **creating** a new **Vehicle** and setting its **properties**, such as its **position** and **heading**.
 
 ***
 
@@ -192,9 +192,9 @@ Model vehicleModel = new Model(vehicleHash);
 
 **Creates** a **new** instance of the **Model class** and **assigns** it to the **vehicleModel variable**. The **Model class** is a type in the **ScriptHookVDotNet** library that represents a **3D model** of an **object** in the game, such as a **vehicle** or a **weapon**.
 
-When a **new** **Model object** is **created**, it is **initialized** with the **3D model data** for the specified **vehicle** type, which is loaded from the game files. This allows the **game engine** to **create** and **manipulate** a **3D representation** of the **vehicle object** in **memory**.
+When a **new** **Model** is **created**, it is **initialized** with the **3D model data** for the specified **vehicle** type, which is loaded from the game files. This allows the **game engine** to **create** and **manipulate** a **3D representation** of the **vehicle** in **memory**.
 
-Overall, this line of code sets up the **vehicleModel object** to be used to **create** a **new Vehicle** object later in the **method**. It ensures that the **3D model** data for the **vehicle type** is loaded into **memory**, so that it can be used to render the **vehicle** when it is **spawned** in the **game** world.  
+Overall, this line of code sets up the **vehicleModel** to be used to **create** a **new Vehicle** later in the **method**. It ensures that the **3D model** data for the **vehicle type** is loaded into **memory**, so that it can be used to render the **vehicle** when it is **spawned** in the **game** world.  
 
 ***  
 
@@ -202,13 +202,13 @@ Overall, this line of code sets up the **vehicleModel object** to be used to **c
 vehicleModel.Request();
 ```  
 
-Requests that the game engine load the 3D model data for the vehicleModel object into memory. This is necessary because the game does not load all of the 3D models for objects in the game world into memory at once, in order to conserve system resources.
+Requests that the game engine load the 3D model data for the vehicleModel into memory. This is necessary because the game does not load all of the 3D models for objects in the game world into memory at once, in order to conserve system resources.
 
-When a Model object is created, it does not automatically load the 3D model data into memory. Instead, the Request method is called on the Model object to trigger the loading of the data. When the Request method is called, the game engine will begin loading the 3D model data for the object in the background, asynchronously.
+When a Model is created, it does not automatically load the 3D model data into memory. Instead, the Request method is called on the Model to trigger the loading of the data. When the Request method is called, the game engine will begin loading the 3D model data for the object in the background, asynchronously.
 
-Once the 3D model data has been loaded into memory, the vehicleModel object will be ready to be used to create a new Vehicle object.
+Once the 3D model data has been loaded into memory, the vehicleModel will be ready to be used to create a new Vehicle.
 
-**Note**: It's important to note that the Request method does not block the execution of the game code. Instead, it allows the game to continue running while the 3D model data is loaded in the background. Once the data has been loaded, the game engine will signal that it is ready to be used by the code, which can then proceed to create the Vehicle object.  
+**Note**: It's important to note that the Request method does not block the execution of the game code. Instead, it allows the game to continue running while the 3D model data is loaded in the background. Once the data has been loaded, the game engine will signal that it is ready to be used by the code, which can then proceed to create the Vehicle.  
 
 ***  
 
@@ -216,15 +216,15 @@ Once the 3D model data has been loaded into memory, the vehicleModel object will
 Vector3 spawnPosition = Game.Player.Character.Position + Game.Player.Character.ForwardVector * 3.0f;
 ```  
 
-**Calculates** the **position** where the new **Vehicle** object will be **spawned** in the **game** world.
+**Calculates** the **position** where the new **Vehicle** will be **spawned** in the **game** world.
 
 The **Game** **class** is part of the **ScriptHookVDotNet** library and provides **access** to various **game-related properties** and **methods**. Here it's used to **get** the **current position** and **facing direction** of the **player's character**.
 
-The **Game.Player.Character.Position** property **returns** a **Vector3** object that represents the **current position** of the **player's character** in the **game** world.
+The **Game.Player.Character.Position** property **returns** a **Vector3** that represents the **current position** of the **player's character** in the **game** world.
 
-The **Game.Player.Character.ForwardVector** property **returns** a **Vector3** object that represents the **direction** that the **player's character** is **facing**. **Multiplying** this **vector** by **3.0f** **creates** a new **vector** that is **three units** in **front** of the **player's character**.
+The **Game.Player.Character.ForwardVector** property **returns** a **Vector3** that represents the **direction** that the **player's character** is **facing**. **Multiplying** this **vector** by **3.0f** **creates** a new **vector** that is **three units** in **front** of the **player's character**.
 
-By **adding** these **two vectors** together using the **+** **operator**, the code **calculates** the **position** where the new **Vehicle** object will be **spawned**. The resulting **Vector3** object is assigned to the **spawnPosition variable**, which will be used when **creating** the new **Vehicle** object.
+By **adding** these **two vectors** together using the **+** **operator**, the code **calculates** the **position** where the new **Vehicle** will be **spawned**. The resulting **Vector3** is assigned to the **spawnPosition variable**, which will be used when **creating** the new **Vehicle**.
 
 Overall, this code **calculates** the **position** where the new **vehicle** will **spawn**, **based** on the **current position** and **facing direction** of the **player's character**.  
 
@@ -234,13 +234,13 @@ Overall, this code **calculates** the **position** where the new **vehicle** wil
 float vehicleHeading = Game.Player.Character.Heading + 90.0f;
 ```  
 
-**Calculates** the **heading* (or orientation) of the new **Vehicle** object when it is **spawned** in the **game** world.
+**Calculates** the **heading* (or orientation) of the new **Vehicle** when it is **spawned** in the **game** world.
 
 The **Game.Player.Character.Heading** property **returns** a **float value** that represents the **current heading** of the **player's character** in the **game** world. This **value** represents the **direction** that the **character is facing**, in **degrees**, with **0 degrees** pointing **north**, **90** degrees pointing **east**, **180** degrees pointing **south**, and **270** degrees pointing **west**.
 
-By **adding** **90 degrees** to the **player's character's heading**, the code **calculates** the **orientation** of the new **Vehicle** object. **Adding** **90 degrees** causes the **vehicle** to be **oriented perpendicular** to the **direction** that the **player's character** is **facing**, placing the **driver-seat** right infront of the **character**.
+By **adding** **90 degrees** to the **player's character's heading**, the code **calculates** the **orientation** of the new **Vehicle**. **Adding** **90 degrees** causes the **vehicle** to be **oriented perpendicular** to the **direction** that the **player's character** is **facing**, placing the **driver-seat** right infront of the **character**.
 
-The resulting **float value** is **assigned** to the **vehicleHeading variable**, which will be **used** when **creating** the new **Vehicle** object.
+The resulting **float value** is **assigned** to the **vehicleHeading variable**, which will be **used** when **creating** the new **Vehicle**.
 
 Overall, this **calculates** the **orientation** of the new **vehicle** when it is **spawned**, **based** on the **current heading** of the **player's character**.
 
@@ -250,17 +250,17 @@ Overall, this **calculates** the **orientation** of the new **vehicle** when it 
 GTA.Vehicle vehicle = World.CreateVehicle(vehicleModel, spawnPosition, vehicleHeading);
 ```  
 
-Creates a new Vehicle object and assigns it to the vehicle variable.
+Creates a new Vehicle and assigns it to the vehicle variable.
 
 The Vehicle class is part of the ScriptHookVDotNet library and represents a vehicle in the game world, such as a car, motorcycle, or plane.
 
-The World class is also part of the ScriptHookVDotNet library and provides access to various methods related to creating and managing game objects in the world. In this line of code, it is used to create a new Vehicle object.
+The World class is also part of the ScriptHookVDotNet library and provides access to various methods related to creating and managing game objects in the world. In this line of code, it is used to create a new Vehicle.
 
-The CreateVehicle() method of the World class takes three arguments: the vehicleModel object that was created earlier, the spawnPosition vector that represents the position where the vehicle will be spawned, and the vehicleHeading float value that represents the orientation of the vehicle when it is spawned.
+The CreateVehicle() method of the World class takes three arguments: the vehicleModel that was created earlier, the spawnPosition vector that represents the position where the vehicle will be spawned, and the vehicleHeading float value that represents the orientation of the vehicle when it is spawned.
 
-When this method is called, the game engine creates a new Vehicle object based on the specified Model, position, and heading, and adds it to the game world. The resulting Vehicle object is assigned to the vehicle variable, which can be used to access and manipulate the vehicle in the game world.
+When this method is called, the game engine creates a new Vehicle based on the specified Model, position, and heading, and adds it to the game world. The resulting Vehicle is assigned to the vehicle variable, which can be used to access and manipulate the vehicle in the game world.
 
-Overall, this line of code creates a new Vehicle object and adds it to the game world, based on the Model, position, and heading that were specified earlier in the method.  
+Overall, this line of code creates a new Vehicle and adds it to the game world, based on the Model, position, and heading that were specified earlier in the method.  
 
 ***  
 
@@ -268,13 +268,13 @@ Overall, this line of code creates a new Vehicle object and adds it to the game 
 vehicleModel.MarkAsNoLongerNeeded();
 ```
 
-Marks the vehicleModel object as no longer needed, allowing the game engine to unload its associated 3D model data from memory and free up system resources.
+Marks the vehicleModel as no longer needed, allowing the game engine to unload its associated 3D model data from memory and free up system resources.
 
-When a Model object is created, it loads the 3D model data for the associated game object into memory. This data can take up a significant amount of system resources, especially if many different types of game objects are being used in a single script or program.
+When a Model is created, it loads the 3D model data for the associated game into memory. This data can take up a significant amount of system resources, especially if many different types of game objects are being used in a single script or program.
 
-By calling the MarkAsNoLongerNeeded() method on the vehicleModel object, the game engine is notified that the 3D model data for the vehicle is no longer needed and can be unloaded from memory. This frees up system resources that can be used by other parts of the game or the operating system.
+By calling the MarkAsNoLongerNeeded() method on the vehicleModel, the game engine is notified that the 3D model data for the vehicle is no longer needed and can be unloaded from memory. This frees up system resources that can be used by other parts of the game or the operating system.
 
-It's important to note that the MarkAsNoLongerNeeded() method does not delete the Model object itself, only the associated 3D model data. The Model object can still be used to create new instances of the associated game object, as long as its Request() method is called again to reload the 3D model data into memory.
+It's important to note that the MarkAsNoLongerNeeded() method does not delete the Model itself, only the associated 3D model data. The Model can still be used to create new instances of the associated game, as long as its Request() method is called again to reload the 3D model data into memory.
 
 Overall, this line of code allows the script to efficiently manage system resources by unloading 3D model data that is no longer needed, while still retaining the flexibility to create new instances of game objects as needed.
 
