@@ -143,7 +143,7 @@ Later we'll cover more **Complex Data Types** like **classes**
 
 We've already covered the **KeyDown**-event, so let's focus solely on the **Tick**-event. In **ScriptHookVDotNet**, the **Tick** refers to a **method** that is called once per game tick (which occurs approximately every 16ms).
 
-The **Tick** **method** is a **method** defined in the **Script class** (from which we **inherit**), which is the **base class** for all **scripts** in **ScriptHookVDotNet**. It is **called** by the game engine **every tick** and is where developers can put code that they want to run continuously, such as checking for input from the player, updating the position of a character or object, or checking for collisions. This means that everything inside the code block below runs everything inside it roughly 60 times per second  
+The **Tick** **method** is a **method** defined in the **Script class** (from which we **inherit**), which is the **base class** for all **scripts** in **ScriptHookVDotNet**. It is **called** by the game engine **every tick** and is where developers can put code that they want to run continuously, such as checking for input from the player, updating the position of a character or object, or checking for collisions. This means that everything inside the **code block below** runs everything inside it roughly 60 times per second  
 
 ```C#
     public void OnTick(object sender, EventArgs e)
