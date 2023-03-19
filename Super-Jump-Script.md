@@ -24,7 +24,7 @@ public class SuperJump : Script
 
     public void OnKeyDown(object sender, KeyEventArgs e)
     {
-        if (e.KeyCode == Keys.J && e.Control)
+        if (e.KeyCode == Keys.H && e.Control)
         {
             canSuperJump = !canSuperJump;
             Notification.Show("Super Jump: " + canSuperJump.ToString());
@@ -40,6 +40,6 @@ public class SuperJump : Script
     }
 }
 ```  
-3. **Reload()** and hit **CTRL + J** and you should see the following  
+3. **Reload()** and hit **CTRL + H** and you should see the following  
 
 ![image](https://user-images.githubusercontent.com/126190439/226182964-eb135f1d-319b-4e51-917a-af6b678e11e5.png)
