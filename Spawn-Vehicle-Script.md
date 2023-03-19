@@ -101,4 +101,19 @@ A **Vector3** is a position in game made of **x-coordinates**, **y-coordinates**
 float vehicleHeading = Game.Player.Character.Heading + 90.0f;
 ```
 
-A **heading** is the **rotation** - so we get our **Character's** current **heading** plus an additional **90**-degrees - this makes the **driver** seat be right infront of the **Character**
+A **heading** is the **rotation** - so we get our **Character's** current **heading** plus an additional **90**-degrees - this makes the **driver**-seat be right infront of the **Character**  
+
+```C#
+GTA.Vehicle vehicle = World.CreateVehicle(vehicleModel, spawnPosition, vehicleHeading);
+```
+
+Finally, we create the actual **vehicle** with the above created **variables** 
+```World.CreateVehicle()``` takes **three** arguments (inputs) - the **model** to spawn, where to spawn it and how to rotate the **vehicle**  
+
+```C#
+vehicleModel.MarkAsNoLongerNeeded();
+```  
+
+Once the **vehicle** is spawned, we don't need the **model** in memory anymore, so we remove it with the **MarkAsNoLongerNeeded()** method.  
+
+## Code Breakdown - Advanced
