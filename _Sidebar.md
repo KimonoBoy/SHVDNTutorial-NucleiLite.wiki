@@ -1,5 +1,7 @@
 # Table of Content
 [Introduction](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki)  
+* [ScriptHookVDotNet Documentation](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki#scripthookvdotnet-documentation)  
+* [Note](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki#Note)  
 
 ## Setup
 [Installing ScriptHookV](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-ScriptHookV)  
