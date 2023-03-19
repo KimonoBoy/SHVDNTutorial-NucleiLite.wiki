@@ -76,4 +76,39 @@ Game.Player.Character.Weapons.Current.Ammo = Game.Player.Character.Weapons.Curre
 
 Since we say in our **Give()** **method** that we want to **equipNow** each **Weapon** is **equipped** as we **loop** through the **Array**, this way we can access the **current** weapon **equipped** and set the **ammo** to that of the **Maximum value** that **weapon** can have.  
 
+To summarize: _We've created a **loop** that goes through all valid **WeaponHashes**, we then **Give** the **Player** each **Weapon** we go through, we then give the **Weapon** the **Maximum** amount of **Ammo**_
+
+## Code Breakdown - Advanced
+```C#
+    public void GiveAllWeapons()
+    {
+        foreach (WeaponHash weaponHash in Enum.GetValues(typeof(WeaponHash)))
+        {
+            Game.Player.Character.Weapons.Give(weaponHash, 100, true, true);
+            Game.Player.Character.Weapons.Current.Ammo = Game.Player.Character.Weapons.Current.MaxAmmo;
+        }
+    }
+```  
+
+```C#
+public void GiveAllWeapons()
+```
+
+This declares a **public method** named **GiveAllWeapons**, which takes **no parameters** and **returns** **void** (nothing).
+
+```C#
+foreach (WeaponHash weaponHash in Enum.GetValues(typeof(WeaponHash)))
+```  
+
+Creates a foreach loop that iterates over each value in the WeaponHash enum, which represents all of the weapons that can be used in the game.
+
+WeaponHash is an enum type that is defined in the ScriptHookVDotNet library, and it contains values for all of the weapons in the game, such as pistols, rifles, shotguns, and rocket launchers.  
+
+You can learn more about **Enums** at [Enums](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum)  
+
+Enum.GetValues(typeof(WeaponHash)) returns an array of all the values in the WeaponHash enum, which are then iterated over by the foreach loop. The loop assigns each value to the weaponHash variable in turn, which will be used later to give the player's character each weapon.
+
+You can learn more about **Arrays and Collections** at [Arrays[]](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/arrays/single-dimensional-arrays) and [Arrays and Collections](https://learn.microsoft.com/en-us/dotnet/api/system.collections?view=net-7.0)  
+
+
 
