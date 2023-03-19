@@ -104,7 +104,7 @@ Let's have a look at the new things going on here
 
 The **AddOneStar()** and the **RemoveOneStar()** are **methods** that accepts zero arguments (inputs) - the **method** performs any tasks inside its code block defined by the ```{ }```  
 
-**Methods** also need some **access modifier** specified, this determines if the **method** should only be available to the **class** of which the **method** resides or if it should be accessible from somewhere else. In our case we specified our **method** as **public** 
+**Methods** also need some **access modifier** specified, this determines if the **method** should only be available to the **class** of which the **method** resides or if it should be accessible from somewhere else. In our case we specified our **method** as **public**, meaning the **access level** is **public** for everyone calling this **class**  
 
 The ```void``` **keyword** specifies that the **method** returns nothing. We'll learn more about return values later.  
 
