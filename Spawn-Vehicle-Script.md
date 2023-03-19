@@ -60,6 +60,8 @@ public class VehicleSpawner : Script
 
 ![image](https://user-images.githubusercontent.com/126190439/226195055-5b2d015d-5016-46e9-bea4-a8e08bf2646b.png)  
 
+In the **Mod Menu**-section we'll be creating loops that allows us to select and spawn any vehicle directly from our menu.
+
 ## Code Breakdown - Simplified
 A lot of new things are going on here - this is the hardest **script** we've made this far. Not to worry, I got you covered!  
 
