@@ -226,7 +226,23 @@ The **Game.Player.Character.ForwardVector** property **returns** a **Vector3** o
 
 By **adding** these **two vectors** together using the **+** **operator**, the code **calculates** the **position** where the new **Vehicle** object will be **spawned**. The resulting **Vector3** object is assigned to the **spawnPosition variable**, which will be used when **creating** the new **Vehicle** object.
 
-Overall, this code **calculates** the **position** where the new **vehicle** will **spawn**, **based** on the **current position** and **facing direction** of the **player's character**.
+Overall, this code **calculates** the **position** where the new **vehicle** will **spawn**, **based** on the **current position** and **facing direction** of the **player's character**.  
+
+***  
+
+```C#
+float vehicleHeading = Game.Player.Character.Heading + 90.0f;
+```  
+
+**Calculates** the **heading* (or orientation) of the new **Vehicle** object when it is **spawned** in the **game** world.
+
+The **Game.Player.Character.Heading** property **returns** a **float value** that represents the **current heading** of the **player's character** in the **game** world. This **value** represents the **direction** that the **character is facing**, in **degrees**, with **0 degrees** pointing **north**, **90** degrees pointing **east**, **180** degrees pointing **south**, and **270** degrees pointing **west**.
+
+By **adding** **90 degrees** to the **player's character's heading**, the code **calculates** the **orientation** of the new **Vehicle** object. **Adding** **90 degrees** causes the **vehicle** to be **oriented perpendicular** to the **direction** that the **player's character** is **facing**, placing the **driver-seat** right infront of the **character**.
+
+The resulting **float value** is **assigned** to the **vehicleHeading variable**, which will be **used** when **creating** the new **Vehicle** object.
+
+Overall, this **calculates** the **orientation** of the new **vehicle** when it is **spawned**, **based** on the **current heading** of the **player's character**.
 
 ## Conclusion
 We've created a **VehicleSpawner** **script** that can spawn any **Vehicle** in game, simply by passing in a **VehicleHash** to the **method** creating the **vehicle**  
