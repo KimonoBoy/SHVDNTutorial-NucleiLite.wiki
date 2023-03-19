@@ -58,6 +58,8 @@ We assign a **variable** that is of type **bool**
 
 So we **create** a **variable** that is of type **bool** and the **default** value of this **variable** is **false**  
 
+***  
+
 ```C#
     public SuperJump()
     {
@@ -67,6 +69,8 @@ So we **create** a **variable** that is of type **bool** and the **default** val
 ```
 
 Just like the **KeyDown** is an **event** that is triggered when a **Key** is **Pressed down** the **Tick** is an **event** that is called many times a second - always listening for changes.  
+
+***  
 
 ```C#
     public void OnKeyDown(object sender, KeyEventArgs e)
@@ -80,6 +84,8 @@ Just like the **KeyDown** is an **event** that is triggered when a **Key** is **
 ```
 
 When the **Player** **presses** the **H** **key** and the **Control** **key** simoultaniously we change the value of the **canSuperJump** **variable** we defined earlier - the **!** to the right-hand side of the equal sign says that we should set the **canSuperJump** variable to whatever **value** it is currently not. 
+
+***  
 
 ```C#
     public void OnKeyDown(object sender, KeyEventArgs e)
@@ -99,6 +105,8 @@ When the **Player** **presses** the **H** **key** and the **Control** **key** si
 ```
 
 The **Notification.Show()** takes the tekst **Super Jump:** and **appends** (**adds**) the **value** of the **canSuperJump**-variable to the sentence. The **.ToString()** is used to display the **value** of a **type** as a **string**  
+
+***  
 
 ```C#
     public void OnTick(object sender, EventArgs e)
@@ -121,7 +129,32 @@ bool canSuperJump = false;
 
 You can learn more about **variables** at [Variables](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/variables) and more about **Simple Data Types** at [Simple Data Types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/types#835-simple-types)  
 
-Later we'll cover more **Complex Data Types** like **classes**
+Later we'll cover more **Complex Data Types** like **classes**  
 
+***  
+
+```C#
+    public SuperJump()
+    {
+        KeyDown += OnKeyDown;
+        Tick += OnTick;
+    }
+```
+
+We've already covered the **KeyDown**-event, so let's focus solely on the **Tick**-event. In **ScriptHookVDotNet**, the **Tick** refers to a **method** that is called once per game tick (which occurs approximately every 16ms).
+
+The **Tick** **method** is a **method** defined in the **Script class** (from which we **inherit**), which is the **base class** for all **scripts** in **ScriptHookVDotNet**. It is **called** by the game engine **every tick** and is where developers can put code that they want to run continuously, such as checking for input from the player, updating the position of a character or object, or checking for collisions. This means that everything inside the code block below runs everything inside it roughly 60 times per second  
+
+```C#
+    public void OnTick(object sender, EventArgs e)
+    {
+        if (canSuperJump)
+        {
+            Game.Player.SetSuperJumpThisFrame();
+        }
+    }
+```
+
+***
 
 The **!** is called a **not** operator. So if it's **false** we should set it to **not false** (**true**) and if it's **true** we should set it to **not true** (**false**) the above code would be the same as  
