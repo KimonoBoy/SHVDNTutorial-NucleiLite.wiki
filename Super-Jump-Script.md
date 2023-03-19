@@ -1,4 +1,4 @@
-We've covered a few different **scripts** such as **Fix Player** and **Invincible** all of which are **scripts** that only needs to be called once. But the **GTA Game Engine** also allows us to call **scripts** every frame - which is roughly 60 times per second. We use something called **Ticks** to perform these kind of tasks. The **experienced** section of this **script** will elaborate on the use of **Ticks** and how they work.
+We've covered a few different **scripts** such as **Fix Player** and **Invincible** all of which are **scripts** that only needs to be called once. But the **GTA Game Engine** also allows us to call **scripts** every frame - which is roughly 60 times per second. We use something called **Ticks** to perform these kind of tasks. The **experienced** section of this **script** will elaborate on the use of **Ticks**, **variables** and **string**-manipulation  
 
 ## The Code
 
@@ -43,4 +43,6 @@ public class SuperJump : Script
 3. **Reload()** and hit **CTRL + H** and you should see the following  
 
 ![image](https://user-images.githubusercontent.com/126190439/226182964-eb135f1d-319b-4e51-917a-af6b678e11e5.png)  
+
+## Code Breakdown - Simplified
 
