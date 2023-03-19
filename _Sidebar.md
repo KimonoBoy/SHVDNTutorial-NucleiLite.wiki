@@ -56,9 +56,10 @@
   * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#conclusion)  
 
 * [Give all Weapons Script]()  
-  * [The Code]()  
-    * [Code Breakdown]()  
-  * [Conclusion]()  
+  * [The Code](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#the-code)  
+  * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---simplified)  
+  * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---advanced)  
+  * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#conclusion)  
 
 ## NucleiLite - Mod Menu
 
