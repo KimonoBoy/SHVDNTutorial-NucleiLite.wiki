@@ -49,9 +49,9 @@
 
 * [Spawn Vehicle Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script)  
   * [The Code](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#the-code)  
-  * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script#code-breakdown---simplified)  
-  * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#code-breakdown---advanced)  
-  * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#conclusion)  
+  * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---simplified)  
+  * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---advanced)  
+  * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#conclusion)  
 
 * [Give all Weapons Script]()  
   * [The Code]()  
