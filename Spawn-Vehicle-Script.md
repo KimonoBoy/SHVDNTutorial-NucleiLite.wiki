@@ -54,7 +54,7 @@ public class VehicleSpawner : Script
 
 3. **Reload()** and press one of the following key combinations  
 
-**CTRL + 1**: _Spawns **Adder**_
+**CTRL + 1**: _Spawns **Adder**_  
 **CTRL + 2**: _Spawns **Annihilator**_  
 **CTRL + 3**: _Spawns **Formula**_  
 
