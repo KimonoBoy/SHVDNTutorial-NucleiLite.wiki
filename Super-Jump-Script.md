@@ -120,7 +120,7 @@ The **Notification.Show()** takes the tekst **Super Jump:** and **appends** (**a
 
 Remember how our **Tick** checks the code inside it roughly 60 times a second? So this **method** is constantly updating - so many times a second we ask **if** **canSuperJump** is **true** and if it is we call the **Game.Player.SetSuperJumpThisFrame();** which allows the **Player** to **Super Jump** that one frame.  
 
-## Code Breakdown - Experienced
+## Code Breakdown - Advanced
 ```C#
 bool canSuperJump = false;
 ```  
