@@ -52,9 +52,9 @@ A few new things are going on here, let's break it down
 ```  
 We assign a **variable** that is of type **bool**  
 
-**Variable**: _A **variable** is a self-defined named storage in memory - a **variable** can store any value and be called for later use. A variable can be re-assigned and changed, unless we explicitly tell it not to (more on readonly and constants later)._  
+**Variable**: _A **variable** is a self-defined named storage in memory - a **variable** can store any **value** (even entire classes like **FixPlayer**) and be called for later use. A variable can be re-assigned and changed, unless we explicitly tell it not to (more on readonly and constants later)._  
 
-**bool**: _A bool is a type that defaults to either **true** or **false**_  
+**bool**: _A bool is a **Data Type** that defaults to either **true** or **false**_  
 
 So we **create** a **variable** that is of type **bool** and the **default** value of this **variable** is **false**  
 
