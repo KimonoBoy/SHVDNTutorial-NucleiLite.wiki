@@ -125,7 +125,7 @@ GTA.Vehicle vehicle = World.CreateVehicle(vehicleModel, spawnPosition, vehicleHe
 ```
 
 Finally, we create the actual **vehicle** with the above created **variables** 
-```World.CreateVehicle()``` takes **three** arguments (inputs) - the **model** to spawn, where to spawn it and how to rotate the **vehicle**  
+```World.CreateVehicle()``` takes **three** arguments (inputs) - the **model** to spawn, **where** to spawn it and its **rotation**  
 
 ***  
 
