@@ -42,4 +42,23 @@ public class GivePlayerAllWeapons : Script
 
 ![image](https://user-images.githubusercontent.com/126190439/226214033-628f5b77-aa77-476a-9af9-afafeedb7736.png)  
 
+## Code Breakdown - Simplified
+We've created a **method** that **loops** through a **collection** (in this case all **WeaponHashes**) and **gives** each **Weapon** to the **Player** - let's break it down  
 
+```C#
+        foreach (WeaponHash weaponHash in Enum.GetValues(typeof(WeaponHash)))
+        {
+            Game.Player.Character.Weapons.Give(weaponHash, 100, true, true);
+            Game.Player.Character.Weapons.Current.Ammo = Game.Player.Character.Weapons.Current.MaxAmmo;
+        }
+```  
+
+A **foreach-loop** is a **loop** in **C#** that goes through all **items** in a **collection** - e.g. an **Array[]** (**Enum.GetValues** returns an **Array**)
+
+```C#
+Game.Player.Character.Weapons.Give(weaponHash, 100, true, true);
+```
+
+The **method** **Give** is declared here [Weapons.Give](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v2/GTA.WeaponCollection.Give.html) it looks like the following ```public Weapon Give(WeaponHash hash, int ammoCount, bool equipNow, bool isAmmoLoaded)```  
+
+So we must pass in a **WeaponHash** hash (the **Weapon** to give), an **int** ammoCount (how much **ammo** the weapon has), **bool** equipNow (whether or not to equip the weapon immediately), **bool** isAmmoLoaded (whether or not the magazine is currently loaded)
