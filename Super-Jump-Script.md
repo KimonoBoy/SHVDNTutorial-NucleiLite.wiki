@@ -155,6 +155,34 @@ The **Tick** **method** is a **method** defined in the **Script class** (from wh
     }
 ```
 
-***
+***  
 
-The **!** is called a **not** operator. So if it's **false** we should set it to **not false** (**true**) and if it's **true** we should set it to **not true** (**false**) the above code would be the same as  
+```C#
+    public void OnKeyDown(object sender, KeyEventArgs e)
+    {
+        if (e.KeyCode == Keys.H && e.Control)
+        {
+            canSuperJump = !canSuperJump;
+            Notification.Show("Super Jump: " + canSuperJump.ToString());
+        }
+    }
+```  
+
+When the **Player** **presses** the **H** **key** and the **Control** **key** simoultaniously we change the value of the **canSuperJump** **variable** we defined earlier - the **!** to the right-hand side of the equal sign says that we should set the **canSuperJump** variable to whatever **value** it is currently not.  The **!** is called a **not** operator. So if it's **false** we should set it to **not false** (**true**) and if it's **true** we should set it to **not true** (**false**)  
+
+You can learn more about the **not operator (!)** and **operators** in general at [Operators](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
+
+***   
+
+```C#
+Notification.Show("Super Jump: " + canSuperJump.ToString());
+```
+
+When working with **strings** we can do something called **string concatenation** - the idea is simple: _Take one **string** and "**add**" another **string** to it._ Consider the following:   
+
+```"Super Jump: " + canSuperJump.ToString()```  
+
+We have one **string** with the following content **"Super Jump: "** and another **string** with the following content **canSuperJump.ToString()**, the **+** puts those two **strings** together (in order) and produces an entirely new **string** that results to the following  
+**"Super Jump: true"** if **canSuperJump** is **true** otherwise **"Super Jump: false"**  
+
+You can learn more about **string**-manipulation and **string**-concatenation at [String Concatenation](https://learn.microsoft.com/en-us/dotnet/csharp/how-to/concatenate-multiple-strings)  
