@@ -79,7 +79,7 @@ Just like the **KeyDown** is an **event** that is triggered when a **Key** is **
     }
 ```
 
-When the **Player** **presses** the **H** **key** and the **Control** **key** simoultaniously we change the value of the **canSuperJump** **variable** we defined earlier - the **!** to the right-hand side of the equal sign says that we should set the **canSuperJump** variable to whatever **value** it is currently not. The **!** is called a **not** operator. So if it's **false** we should set it to **not false** (**true**) and if it's **true** we should set it to **not true** (**false**) the above code would be the same as  
+When the **Player** **presses** the **H** **key** and the **Control** **key** simoultaniously we change the value of the **canSuperJump** **variable** we defined earlier - the **!** to the right-hand side of the equal sign says that we should set the **canSuperJump** variable to whatever **value** it is currently not. 
 
 ```C#
     public void OnKeyDown(object sender, KeyEventArgs e)
@@ -112,3 +112,16 @@ The **Notification.Show()** takes the tekst **Super Jump:** and **appends** (**a
 
 Remember how our **Tick** checks the code inside it roughly 60 times a second? So this **method** is constantly updating - so many times a second we ask **if** **canSuperJump** is **true** and if it is we call the **Game.Player.SetSuperJumpThisFrame();** which allows the **Player** to **Super Jump** that one frame.  
 
+## Code Breakdown - Experienced
+```C#
+bool canSuperJump = false;
+```  
+
+**Variables** are **core** concepts of almost any programming language. **Variables** allows us to **store** values in one part of our code and re-use them or change their **value** in other parts. To **create** a **variable** in **C#** we first specify the **Data Type**, then the **variable**-name and then we assign a **value** to it by the **=** operator - the **value** assigned must always **correspond** to the defined **Data Type**  
+
+You can learn more about **variables** at [Variables](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/variables) and more about **Simple Data Types** at [Simple Data Types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/types#835-simple-types)  
+
+Later we'll cover more **Complex Data Types** like **classes**
+
+
+The **!** is called a **not** operator. So if it's **false** we should set it to **not false** (**true**) and if it's **true** we should set it to **not true** (**false**) the above code would be the same as  
