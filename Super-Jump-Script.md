@@ -45,4 +45,36 @@ public class SuperJump : Script
 ![image](https://user-images.githubusercontent.com/126190439/226182964-eb135f1d-319b-4e51-917a-af6b678e11e5.png)  
 
 ## Code Breakdown - Simplified
+A few new things are going on here, let's break it down  
 
+```C#
+    bool canSuperJump = false;
+```  
+We assign a **variable** that is of type **bool**  
+**Variable**: _A **variable** is a self-defined named storage in memory - a **variable** can store any value and be called for later use. A variable can be re-assigned and changed, unless we explicitly tell it not to (more on readonly and constants later)._
+**bool**: _A bool is a type that defaults to either **true** or **false**_  
+
+So we **create** a **variable** that is of type **bool** and the **default** value of this **variable** is **false**  
+
+```C#
+    public SuperJump()
+    {
+        KeyDown += OnKeyDown;
+        Tick += OnTick;
+    }
+```
+
+Just like the **KeyDown** is an **event** that is triggered when a **Key** is **Pressed down** the **Tick** is an **event** that is called many times a second - always listening for changes.  
+
+```C#
+    public void OnKeyDown(object sender, KeyEventArgs e)
+    {
+        if (e.KeyCode == Keys.H && e.Control)
+        {
+            canSuperJump = !canSuperJump;
+            Notification.Show("Super Jump: " + canSuperJump.ToString());
+        }
+    }
+```
+
+When the **Player** **presses** the **H** **key** and the **Control** **key** simoultaniously we change the value of the **canSuperJump** **variable** we defined earlier - the **!** to the right-hand side of the equal sign says that we should set the **canSuperJump** variable to whatever **value** it is currently not. The **!** is called a **not** operator.
