@@ -1,4 +1,4 @@
-We've covered a few different **scripts** such as **Fix Player** and **Invincible** all of which are **scripts** that only needs to be called once. But the **GTA Game Engine** also allows us to call **scripts** every frame - which is roughly 60 times per second. We use something called **Ticks** to perform these kind of tasks. The **experienced** section of this **script** will elaborate on the use of **Ticks**, **variables** and **string**-manipulation  
+We've covered a few different **scripts** such as **Fix Player** and **Invincible** all of which are **scripts** that only needs to be called once. But the **GTA Game Engine** also allows us to call **scripts** every frame - which is roughly 60 times per second. We use something called **Ticks** to perform these kind of tasks. The **advanced** section of this **script** will elaborate on the use of **Ticks**, **variables** and **string**-manipulation  
 
 ## The Code
 
