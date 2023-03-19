@@ -64,6 +64,13 @@ public class VehicleSpawner : Script
 A lot of new things are going on here - this is the hardest **script** we've made this far. Not to worry, I got you covered!  
 
 ```C#
+using GTA.Native;
+using GTA.Math;
+```
+
+These two new **using**-statements are required to work with **GTA-positions** (and other **math** related features) and **GTA-Hashes**  
+
+```C#
     public void SpawnVehicle(VehicleHash vehicleHash)
     {
         Model vehicleModel = new Model(vehicleHash);
