@@ -186,3 +186,5 @@ We have one **string** with the following content **"Super Jump: "** and another
 **"Super Jump: true"** if **canSuperJump** is **true** otherwise **"Super Jump: false"**  
 
 You can learn more about **string**-manipulation and **string**-concatenation at [String Concatenation](https://learn.microsoft.com/en-us/dotnet/csharp/how-to/concatenate-multiple-strings)  
+
+**Note**: _There are a lot of better ways to manipulate **strings** and their output, this will be covered in the **Nuclei Complete Mod Menu** [Nuclei](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) for those of you who are interrested in further improving your development skills._
