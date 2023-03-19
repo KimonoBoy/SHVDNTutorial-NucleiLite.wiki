@@ -194,7 +194,7 @@ Model vehicleModel = new Model(vehicleHash);
 
 When a **new** **Model** is **created**, it is **initialized** with the **3D model data** for the specified **vehicle** type, which is loaded from the game files. This allows the **game engine** to **create** and **manipulate** a **3D representation** of the **vehicle** in **memory**.
 
-Overall, this line of code sets up the **vehicleModel** to be used to **create** a **new Vehicle** later in the **method**. It ensures that the **3D model** data for the **vehicle type** is loaded into **memory**, so that it can be used to render the **vehicle** when it is **spawned** in the **game** world.  
+To summarize: This sets up the **vehicleModel** to be used to **create** a **new Vehicle** later in the **method**. It ensures that the **3D model** data for the **vehicle type** is loaded into **memory**, so that it can be used to render the **vehicle** when it is **spawned** in the **game** world.  
 
 ***  
 
