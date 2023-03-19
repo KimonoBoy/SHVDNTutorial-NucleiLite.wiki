@@ -125,7 +125,7 @@ Remember how our **Tick** checks the code inside it roughly 60 times a second? S
 bool canSuperJump = false;
 ```  
 
-**Variables** are **core** concepts of almost any programming language. **Variables** allows us to **store** values in one part of our code and re-use them or change their **value** in other parts. To **create** a **variable** in **C#** we first specify the **Data Type**, then the **variable**-name and then we assign a **value** to it by the **=** operator - the **value** assigned must always **correspond** to the defined **Data Type**  
+**Variables** are **core** concepts of almost any programming language. **Variables** allows us to **store** values in one part of our code and re-use them or change their **value** in other parts. **Variables** are also great for helping the overall **code structure** and **readability**, and they make it easier to access **values** multiple times. To **create** a **variable** in **C#** we first specify the **Data Type**, then the **variable**-name and then we assign a **value** to it by the **=** operator - the **value** assigned must always **correspond** to the defined **Data Type**  
 
 You can learn more about **variables** at [Variables](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/variables) and more about **Simple Data Types** at [Simple Data Types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/types#835-simple-types)  
 
