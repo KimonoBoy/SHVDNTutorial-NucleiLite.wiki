@@ -272,7 +272,7 @@ Marks the vehicleModel as no longer needed, allowing the game engine to unload i
 
 When a Model is created, it loads the 3D model data for the associated game into memory. This data can take up a significant amount of system resources, especially if many different types of game objects are being used in a single script or program.
 
-By calling the MarkAsNoLongerNeeded() method on the vehicleModel, the game engine is notified that the 3D model data for the vehicle is no longer needed and can be unloaded from memory. This frees up system resources that can be used by other parts of the game or the operating system.
+By calling the MarkAsNoLongerNeeded() method on the vehicleModel, the game engine is notified that the 3D model data for the vehicle is no longer needed and can be unloaded from memory. This frees up system resources that can be used by other parts of the game.
 
 It's important to note that the MarkAsNoLongerNeeded() method does not delete the Model itself, only the associated 3D model data. The Model can still be used to create new instances of the associated game, as long as its Request() method is called again to reload the 3D model data into memory.
 
