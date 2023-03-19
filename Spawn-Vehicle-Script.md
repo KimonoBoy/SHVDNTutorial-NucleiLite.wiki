@@ -174,13 +174,15 @@ Let's have a look at the first line here
 public void SpawnVehicle(VehicleHash vehicleHash)
 ```
 
-Declares a **public method** named **SpawnVehicle**, which takes a single **parameter** of type **VehicleHash**. 
+Declares a **public method** named **SpawnVehicle**, which takes a single **parameter** of type **VehicleHash** and returns **void** (nothing). 
 
-**VehicleHash** is an **enum** type that represents the various types of **vehicles** that can be spawned in the game. This **enum** type is defined in the **ScriptHookVDotNet** library and contains values for all of the **vehicles** in the game, such as cars, motorcycles, planes, and boats.
+**VehicleHash** is an **enum** type that represents the various types of **vehicles** that can be spawned in the game. This **enum** type is defined in the **ScriptHookVDotNet** library and contains values for all of the **vehicles** in the game, such as cars, motorcycles, planes, and boats.  
 
-By specifying the **VehicleHash** parameter in the method signature, the caller of this method must pass in a valid **VehicleHash** value to spawn the desired type of vehicle. For example, if the caller wants to spawn a car, they can pass in the **VehicleHash.Comet** value, which represents the **Comet** car in the game.
+You can learn more about **enums** at [Enums](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum)  
 
-Overall, this method abstracts away the details of creating a new Vehicle object and setting its properties, such as its position and heading.
+By specifying the **VehicleHash parameter** in the **method signature**, the **caller** of this **method** must pass in a **valid** **VehicleHash** value to spawn the desired type of **vehicle**. For example, if the caller wants to spawn a car, they can pass in the **VehicleHash.Comet** value, which represents the **Comet** car in the game.
+
+Overall, this **method** abstracts away the details of **creating** a new **Vehicle** object and setting its **properties**, such as its **position** and **heading**.
 
 ***
 
@@ -192,7 +194,39 @@ Model vehicleModel = new Model(vehicleHash);
 
 When a **new** **Model object** is **created**, it is **initialized** with the **3D model data** for the specified **vehicle** type, which is loaded from the game files. This allows the **game engine** to **create** and **manipulate** a **3D representation** of the **vehicle object** in **memory**.
 
-Overall, this line of code sets up the **vehicleModel object** to be used to **create** a **new Vehicle** object later in the **method**. It ensures that the **3D model** data for the **vehicle type** is loaded into **memory**, so that it can be used to render the **vehicle** when it is **spawned** in the **game** world.
+Overall, this line of code sets up the **vehicleModel object** to be used to **create** a **new Vehicle** object later in the **method**. It ensures that the **3D model** data for the **vehicle type** is loaded into **memory**, so that it can be used to render the **vehicle** when it is **spawned** in the **game** world.  
+
+***  
+
+```C#
+vehicleModel.Request();
+```  
+
+Requests that the game engine load the 3D model data for the vehicleModel object into memory. This is necessary because the game does not load all of the 3D models for objects in the game world into memory at once, in order to conserve system resources.
+
+When a Model object is created, it does not automatically load the 3D model data into memory. Instead, the Request method is called on the Model object to trigger the loading of the data. When the Request method is called, the game engine will begin loading the 3D model data for the object in the background, asynchronously.
+
+Once the 3D model data has been loaded into memory, the vehicleModel object will be ready to be used to create a new Vehicle object.
+
+**Note**: It's important to note that the Request method does not block the execution of the game code. Instead, it allows the game to continue running while the 3D model data is loaded in the background. Once the data has been loaded, the game engine will signal that it is ready to be used by the code, which can then proceed to create the Vehicle object.  
+
+***  
+
+```C#
+Vector3 spawnPosition = Game.Player.Character.Position + Game.Player.Character.ForwardVector * 3.0f;
+```  
+
+**Calculates** the **position** where the new **Vehicle** object will be **spawned** in the **game** world.
+
+The **Game** **class** is part of the **ScriptHookVDotNet** library and provides **access** to various **game-related properties** and **methods**. Here it's used to **get** the **current position** and **facing direction** of the **player's character**.
+
+The **Game.Player.Character.Position** property **returns** a **Vector3** object that represents the **current position** of the **player's character** in the **game** world.
+
+The **Game.Player.Character.ForwardVector** property **returns** a **Vector3** object that represents the **direction** that the **player's character** is **facing**. **Multiplying** this **vector** by **3.0f** **creates** a new **vector** that is **three units** in **front** of the **player's character**.
+
+By **adding** these **two vectors** together using the **+** **operator**, the code **calculates** the **position** where the new **Vehicle** object will be **spawned**. The resulting **Vector3** object is assigned to the **spawnPosition variable**, which will be used when **creating** the new **Vehicle** object.
+
+Overall, this code **calculates** the **position** where the new **vehicle** will **spawn**, **based** on the **current position** and **facing direction** of the **player's character**.
 
 ## Conclusion
 We've created a **VehicleSpawner** **script** that can spawn any **Vehicle** in game, simply by passing in a **VehicleHash** to the **method** creating the **vehicle**  
