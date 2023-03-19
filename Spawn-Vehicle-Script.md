@@ -4,7 +4,7 @@ Let's start by a simple **Spawner** **script**
 
 ## The Code
 
-1. **Create** a new file called **SpawnVehicle.cs**  
+1. **Create** a new file called **VehicleSpawner.cs**  
 
 2. **Copy** and **Paste** the following code  
 
