@@ -190,4 +190,4 @@ You can learn more about **string**-manipulation and **string**-concatenation at
 **Note**: _There are a lot of better ways to manipulate **strings** and their output, this will be covered in the **Nuclei Complete Mod Menu** [Nuclei](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) for those of you who are interrested in further improving your development skills._  
 
 ## Conclusion
-In this section we've been shortly introduced to **variables**, **string concatenation** and **Ticks** - we'll elaborate on all concepts later!
+In this section we've been shortly introduced to **variables**, **string concatenation** and **Ticks** - we'll elaborate on all concepts later! We've created a **SuperJump** **script** that checks every **Tick** if the **canSuperJump** is **true** and if it is allows us to **SuperJump**  
