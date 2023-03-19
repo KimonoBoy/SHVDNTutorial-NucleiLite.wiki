@@ -59,6 +59,9 @@ A **foreach-loop** is a **loop** in **C#** that goes through all **items** in a 
 Game.Player.Character.Weapons.Give(weaponHash, 100, true, true);
 ```
 
-The **method** **Give** is declared here [Weapons.Give](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v2/GTA.WeaponCollection.Give.html) it looks like the following ```public Weapon Give(WeaponHash hash, int ammoCount, bool equipNow, bool isAmmoLoaded)```  
+The **method** **Give** is declared here [Weapons.Give](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v2/GTA.WeaponCollection.Give.html) it looks like the following  
+```C#
+public Weapon Give(WeaponHash hash, int ammoCount, bool equipNow, bool isAmmoLoaded)
+```  
 
 So we must pass in a **WeaponHash** hash (the **Weapon** to give), an **int** ammoCount (how much **ammo** the weapon has), **bool** equipNow (whether or not to equip the weapon immediately), **bool** isAmmoLoaded (whether or not the magazine is currently loaded)
