@@ -42,4 +42,4 @@ public class SuperJump : Script
 ```  
 3. **Reload()** and hit **CTRL + J** and you should see the following  
 
-![image](https://user-images.githubusercontent.com/126190439/226182706-4af66f0e-23e9-468a-a6b6-5fe7d5c25875.png)
+![image](https://user-images.githubusercontent.com/126190439/226182964-eb135f1d-319b-4e51-917a-af6b678e11e5.png)
