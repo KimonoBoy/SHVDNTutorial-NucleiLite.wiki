@@ -4,3 +4,6 @@ The NucleiLite mod is a simplified version of the [Nuclei](https://github.com/Ki
 [NucleiLite](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite).  
 
 To the right you can see the Table of Contents menu.
+
+## Note
+This is just a preliminary draft and the **Wiki** will be updated multiple times before a final release.
