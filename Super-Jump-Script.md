@@ -77,4 +77,36 @@ Just like the **KeyDown** is an **event** that is triggered when a **Key** is **
     }
 ```
 
-When the **Player** **presses** the **H** **key** and the **Control** **key** simoultaniously we change the value of the **canSuperJump** **variable** we defined earlier - the **!** to the right-hand side of the equal sign says that we should set the **canSuperJump** variable to whatever **value** it is currently not. The **!** is called a **not** operator.
+When the **Player** **presses** the **H** **key** and the **Control** **key** simoultaniously we change the value of the **canSuperJump** **variable** we defined earlier - the **!** to the right-hand side of the equal sign says that we should set the **canSuperJump** variable to whatever **value** it is currently not. The **!** is called a **not** operator. So if it's **false** we should set it to **not false** (**true**) and if it's **true** we should set it to **not true** (**false**) the above code would be the same as  
+
+```C#
+    public void OnKeyDown(object sender, KeyEventArgs e)
+    {
+        if (e.KeyCode == Keys.H && e.Control)
+        {
+            if (canSuperJump == false)
+            {
+                canSuperJump = true;
+            } else
+            {
+                canSuperJump = false;
+            }
+            Notification.Show("Super Jump: " + canSuperJump.ToString());
+        }
+    }
+```
+
+The **Notification.Show()** takes the tekst **Super Jump:** and **appends** (**adds**) the **value** of the **canSuperJump**-variable to the sentence. The **.ToString()** is used to display the **value** of a **type** as a **string**  
+
+```C#
+    public void OnTick(object sender, EventArgs e)
+    {
+        if (canSuperJump)
+        {
+            Game.Player.SetSuperJumpThisFrame();
+        }
+    }
+```
+
+Remember how our **Tick** checks the code inside it roughly 60 times a second? So this **method** is constantly updating - so many times a second we ask **if** **canSuperJump** is **true** and if it is we call the **Game.Player.SetSuperJumpThisFrame();** which allows the **Player** to **Super Jump** that one frame.  
+
