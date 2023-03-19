@@ -151,7 +151,7 @@ using GTA.Math;
 
 Remember earlier when we talked about the use of the **using-directives** and **namespaces**. This time around we use it to implement som new **libraries**, in our **VehicleSpawner** **script**, from the **ScriptHookVDotNet framework** (**GTA.Native** and **GTA.Math**)
 
-You can see a full list of all valid **namespaces**, **objects** and their functionality at [ScriptHookVDotNet Documentation](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v2/GTA.html)  
+You can see a full list of all valid **namespaces**, **objects** and their functionality at [ScriptHookVDotNet Documentation](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3)  
 
 ## Conclusion
 We've created a **VehicleSpawner** **script** that can spawn any **Vehicle** in game, simply by passing in a **VehicleHash** to the **method** creating the **vehicle**  
