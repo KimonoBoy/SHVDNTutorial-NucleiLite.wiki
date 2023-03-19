@@ -133,9 +133,25 @@ Finally, we create the actual **vehicle** with the above created **variables**
 vehicleModel.MarkAsNoLongerNeeded();
 ```  
 
-Once the **vehicle** is spawned, we don't need the **model** in memory anymore, so we remove it with the **MarkAsNoLongerNeeded()** method. This is always a good practice to perform on any **models** you **create** - for the three vehicle we've spawned it doesn't really matter, but if we're to create many more models, the **Game Engine** can quickly be overwhelmed if we don't remove the resources from memory when they are no longer needed.
+Once the **vehicle** is spawned, we don't need the **model** in memory anymore, so we remove it with the **MarkAsNoLongerNeeded()** method. This is always a good practice to perform on any **models** you **create** - for the three vehicle we've spawned it doesn't really matter, but if we're to create many more models, the **Game Engine** can quickly be overwhelmed if we don't remove the resources from memory when they are no longer needed.  
+
+You're probably wondering how you're supposed to know all the different features of **ScriptHookVDotNet**, but don't worry, there is an actual complete documentation found at [ScriptHookVDotNet Documentation](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/index.html) - here you can see a complete list of what's possible with **ScriptHookVDotNet** and which **libraries** to use.  
 
 ## Code Breakdown - Advanced
+Let's make a better understanding of what's actually going on here  
+
+```C#
+using System;
+using System.Windows.Forms;
+using GTA;
+using GTA.UI;
+using GTA.Native;
+using GTA.Math;
+```
+
+Remember earlier when we talked about the use of the **using-directives** and **namespaces**. This time around we use it to implement som new **libraries**, in our **VehicleSpawner** **script**, from the **ScriptHookVDotNet framework** (**GTA.Native** and **GTA.Math**)
+
+You can see a full list of all valid **namespaces**, **objects** and their functionality at [ScriptHookVDotNet Documentation](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v2/GTA.html)  
 
 ## Conclusion
 We've created a **VehicleSpawner** **script** that can spawn any **Vehicle** in game, simply by passing in a **VehicleHash** to the **method** creating the **vehicle**  
