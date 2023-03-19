@@ -133,7 +133,7 @@ Finally, we create the actual **vehicle** with the above created **variables**
 vehicleModel.MarkAsNoLongerNeeded();
 ```  
 
-Once the **vehicle** is spawned, we don't need the **model** in memory anymore, so we remove it with the **MarkAsNoLongerNeeded()** method.  
+Once the **vehicle** is spawned, we don't need the **model** in memory anymore, so we remove it with the **MarkAsNoLongerNeeded()** method. This is always a good practice to perform on any **models** you **create** - for the three vehicle we've spawned it doesn't really matter, but if we're to create many more models, the **Game Engine** can quickly be overwhelmed if we don't remove the resources from memory when they are no longer needed.
 
 ## Code Breakdown - Advanced
 
