@@ -63,4 +63,42 @@ public class VehicleSpawner : Script
 ## Code Breakdown - Simplified
 A lot of new things are going on here - this is the hardest **script** we've made this far. Not to worry, I got you covered!  
 
+```C#
+    public void SpawnVehicle(VehicleHash vehicleHash)
+    {
+        Model vehicleModel = new Model(vehicleHash);
+        vehicleModel.Request();
 
+        Vector3 spawnPosition = Game.Player.Character.Position + Game.Player.Character.ForwardVector * 3.0f;
+        float vehicleHeading = Game.Player.Character.Heading + 90.0f;
+
+        GTA.Vehicle vehicle = World.CreateVehicle(vehicleModel, spawnPosition, vehicleHeading);
+
+        vehicleModel.MarkAsNoLongerNeeded();
+    }
+```  
+
+```C#
+public void SpawnVehicle(VehicleHash vehicleHash)
+```
+
+We've created a new **method** that accepts one argument (input), the input is of **Data Type** **VehicleHash** - the **VehicleHash** determines which **Vehicle** to be **spawned** - you can see a full list of all available **VehicleHashes** at [VehicleHashes SHVDN3](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/GTA.VehicleHash.html)  
+
+```C#
+        Model vehicleModel = new Model(vehicleHash);
+        vehicleModel.Request();
+```
+
+The **Model**-class is part of the **ScriptHookVDotNet**-library and it's used to **create** new **models** of **game-assets** - the ```vehicleModel.Request()``` requests the **asset**  
+
+```C#
+Vector3 spawnPosition = Game.Player.Character.Position + Game.Player.Character.ForwardVector * 3.0f;
+```
+
+A **Vector3** is a position in game made of **x-coordinates**, **y-coordinates** and **z-coordinates** so we want our **variable** to hold our **characters** current position + an additional **ForwardVector** so that the **Vehicle** is not spawned directly on our **character**  
+
+```C#
+float vehicleHeading = Game.Player.Character.Heading + 90.0f;
+```
+
+A **heading** is the **rotation** - so we get our **Character's** current **heading** plus an additional **90**-degrees - this makes the **driver** seat be right infront of the **Character**
