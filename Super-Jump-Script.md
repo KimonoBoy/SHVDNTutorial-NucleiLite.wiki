@@ -187,4 +187,7 @@ We have one **string** with the following content **"Super Jump: "** and another
 
 You can learn more about **string**-manipulation and **string**-concatenation at [String Concatenation](https://learn.microsoft.com/en-us/dotnet/csharp/how-to/concatenate-multiple-strings)  
 
-**Note**: _There are a lot of better ways to manipulate **strings** and their output, this will be covered in the **Nuclei Complete Mod Menu** [Nuclei](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) for those of you who are interrested in further improving your development skills._
+**Note**: _There are a lot of better ways to manipulate **strings** and their output, this will be covered in the **Nuclei Complete Mod Menu** [Nuclei](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) for those of you who are interrested in further improving your development skills._  
+
+## Conclusion
+In this section we've been shortly introduced to **variables**, **string concatenation** and **Ticks** - we'll elaborate on all concepts later!
