@@ -83,7 +83,14 @@ else if (e.KeyCode == Keys.Subtract || e.KeyCode == Keys.OemMinus)
         }
 ```
 
-You can have as many **else if** in succession as you'd like - this code does the same as the one explained just earlier, but instead of adding a **Wanted Level** it removes one.  
+You can have as many **else if** in succession as you'd like - this code does the same as the one explained just earlier, but instead of adding a **Wanted Level** it removes one as seen by the code below  
+
+```C#
+    public void RemoveOneStar()
+    {
+        Game.Player.WantedLevel -= 1;
+    }
+```
 
 ## Code Breakdown - Advanced
 Let's have a look at the new things going on here  
