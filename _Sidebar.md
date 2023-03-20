@@ -61,6 +61,19 @@
   * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---advanced)  
   * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#conclusion)  
 
+## Introducing IDE
+
+[Integrated Development Environment]()  
+* [Introduction]()  
+* [Why?]()  
+
+[Setting Up Visual Studio]()  
+* [Installation]()  
+* [Creating a Project]()  
+* []()    
+* [ScriptHookVDotNet in Visual Studio]()  
+* [LemonUI in Visual Studio]()  
+
 ## NucleiLite - Mod Menu
 
 [Creating a Mod Menu using LemonUI]()  
