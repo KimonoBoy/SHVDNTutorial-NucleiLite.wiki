@@ -76,7 +76,7 @@ Game.Player.Character.Weapons.Current.Ammo = Game.Player.Character.Weapons.Curre
 
 Since we define in our **Give()** **method** that we want to **equipNow**, each **Weapon** is **equipped** as we **loop** through the **Array**, this way we can access the **current** weapon **equipped** and set the **ammo** to that of the **Maximum value** that **weapon** can have.  
 
-To summarize: _We've created a **loop** that goes through all valid **WeaponHashes**, we then **Give** the **Player** each **Weapon** we go through, we then give the **Weapon** the **Maximum** amount of **Ammo**_
+To summarize: _We've created a **loop** that goes through all valid **WeaponHashes**, we then **Give** the **Player** each **Weapon** we go through, at last we **add** the **maximum ammo** capacity to the **weapon**_
 
 ## Code Breakdown - Advanced
 ```C#
