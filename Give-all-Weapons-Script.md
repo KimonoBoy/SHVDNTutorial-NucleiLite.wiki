@@ -74,7 +74,7 @@ So we must pass in a **WeaponHash** hash (the **Weapon** to give), an **int** am
 Game.Player.Character.Weapons.Current.Ammo = Game.Player.Character.Weapons.Current.MaxAmmo;
 ```  
 
-Since we say in our **Give()** **method** that we want to **equipNow** each **Weapon** is **equipped** as we **loop** through the **Array**, this way we can access the **current** weapon **equipped** and set the **ammo** to that of the **Maximum value** that **weapon** can have.  
+Since we define in our **Give()** **method** that we want to **equipNow**, each **Weapon** is **equipped** as we **loop** through the **Array**, this way we can access the **current** weapon **equipped** and set the **ammo** to that of the **Maximum value** that **weapon** can have.  
 
 To summarize: _We've created a **loop** that goes through all valid **WeaponHashes**, we then **Give** the **Player** each **Weapon** we go through, we then give the **Weapon** the **Maximum** amount of **Ammo**_
 
