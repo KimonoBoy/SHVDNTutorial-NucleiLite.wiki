@@ -19,7 +19,7 @@
 [Text Editor](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-a-Text-Editor)  
 * [Download](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-a-Text-Editor#download)
 
-## Scripting
+## Introducing our First Script
 [Our First Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script)  
 * [Creating a new **.cs** file](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script#creating-a-new-script-file-vscode)  
 * [Creating a **Hello GTA V** Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script#creating-a-hello-gta-v-notification-script)  
