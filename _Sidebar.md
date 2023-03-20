@@ -65,12 +65,12 @@
 
 [Integrated Development Environment]()  
 * [Introduction]()  
-* [Why?]()  
+* [Advantages]()  
 
 [Setting Up Visual Studio]()  
 * [Installation]()  
 * [Creating a Project]()  
-* []()    
+* [Updating to C# 11]()  
 * [ScriptHookVDotNet in Visual Studio]()  
 * [LemonUI in Visual Studio]()  
 
