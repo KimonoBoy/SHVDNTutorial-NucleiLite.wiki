@@ -63,6 +63,18 @@
 
 ## NucleiLite - Mod Menu
 
+[Introduction]()  
+
+[Visual Studio Community Edition]()  
+* [Introduction]()  
+* [Download]()  
+* [Installation]()  
+* [Creating a new Project]()  
+* [NuGet - Package Manager]()  
+  * [Integrating ScriptHookVDotNet]()  
+  * [Integrating LemonUI]()  
+* [Our First **.dll**-script]()  
+
 [Creating a Mod Menu using LemonUI]()  
 * [Introduction to LemonUI]()  
 * [Installing LemonUI]()  
