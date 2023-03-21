@@ -76,7 +76,7 @@
     * [Integrating ScriptHookVDotNet]()  
     * [Integrating LemonUI]()  
   * [Our First **.dll**-script]()  
-#### Developing a Mod Menu
+#### Developing our Mod Menu
 * [Introduction to LemonUI]()  
 * [Creating a Menu using LemonUI]()  
   * [Implementing Fix Player Script]()
