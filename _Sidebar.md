@@ -64,7 +64,7 @@
 ## NucleiLite - Mod Menu
 
 [Introduction]()  
-[Creating a Mod Menu]()  
+
 #### Setting up our Environment
 * [Visual Studio Community Edition]()  
   * [Introduction]()  
