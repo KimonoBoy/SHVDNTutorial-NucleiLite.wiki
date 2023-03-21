@@ -61,19 +61,6 @@
   * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Give-all-Weapons-Script#code-breakdown---advanced)  
   * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Give-all-Weapons-Script#conclusion)  
 
-## Introducing IDE
-
-[Integrated Development Environment]()  
-* [Introduction]()  
-* [Advantages]()  
-
-[Setting Up Visual Studio]()  
-* [Installation]()  
-* [Creating a Project]()  
-* [Updating to C# 11]()  
-* [ScriptHookVDotNet in Visual Studio]()  
-* [LemonUI in Visual Studio]()  
-
 ## NucleiLite - Mod Menu
 
 [Creating a Mod Menu using LemonUI]()  
