@@ -70,6 +70,7 @@
 * [Download]()  
 * [Installation]()  
 * [Creating a new Project]()  
+* [Adding a Reference]()  
 * [NuGet - Package Manager]()  
   * [Integrating ScriptHookVDotNet]()  
   * [Integrating LemonUI]()  
@@ -77,7 +78,6 @@
 
 [Creating a Mod Menu using LemonUI]()  
 * [Introduction to LemonUI]()  
-* [Installing LemonUI]()  
 * [Creating a Menu using LemonUI]()  
   * [Implementing Fix Player Script]()
     * [The Code]()  
