@@ -63,7 +63,7 @@
 
 ## NucleiLite - Mod Menu
 
-[Introduction]()  
+[Introduction](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu)  
 
 #### Setting up our Environment
 * [Visual Studio Community Edition]()  
