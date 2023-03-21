@@ -64,8 +64,8 @@
 ## NucleiLite - Mod Menu
 
 [Introduction]()  
-
-[Creating a Mod Menu using LemonUI]()  
+[Creating a Mod Menu]()  
+#### Setting up our Environment
 * [Visual Studio Community Edition]()  
   * [Introduction]()  
   * [Download]()  
@@ -76,7 +76,7 @@
     * [Integrating ScriptHookVDotNet]()  
     * [Integrating LemonUI]()  
   * [Our First **.dll**-script]()  
-
+#### Developing a Mod Menu
 * [Introduction to LemonUI]()  
 * [Creating a Menu using LemonUI]()  
   * [Implementing Fix Player Script]()
