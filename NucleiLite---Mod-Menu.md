@@ -39,7 +39,7 @@ In **Visual Studio** we **create** **Projects** rather than singular **.cs** fil
 
 4. Give the Project a **name**, select a **location**(select a location that is easy for you to find), select the **.NET Framework** that was installed previously in the **Requirements** section (in my case **.NET Framework 4.8**) and hit **Create**  
 
-![Create Project](https://user-images.githubusercontent.com/126190439/222807412-63d54586-b5aa-43d1-8d12-fce3d1c8ff84.png)  
+![Create Project - NucleiLite](https://user-images.githubusercontent.com/126190439/227001323-1f5e82b3-23f8-471f-8c16-80dd9e213ce0.png)  
 
 5. Once created you should be taken to **Class1**  
 
