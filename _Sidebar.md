@@ -67,7 +67,6 @@
 
 #### Setting up our Environment
 * [Visual Studio Community Edition]()  
-  * [Introduction]()  
   * [Download]()  
   * [Installation]()  
   * [Creating a new Project]()  
