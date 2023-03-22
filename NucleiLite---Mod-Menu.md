@@ -22,21 +22,24 @@ You can **download** the **free** version of **Visual Studio** - **Visual Studio
 
 4. **IMPORTANT!**: While installing **Visual Studio**, go grab some **coffee** or some snacks.  
 
-5. Once installed, open **Visual Studio** and select **Create a new project**  
+Your **Visual Studio Community Edition** should now be installed correctly.  
 
-6. A huge list of different templates to base your project on is now available. To narrow it down select **C#** from the **Languages** dropdown, **Windows** from the **Platforms** dropdown and **Library** from the **Project Types** dropdown(see image in next step, you can also search for the library)  
+### Creating a new Project  
+In **Visual Studio** we **create** **Projects** rather than singular **.cs** files. These **Projects** contains information about our own **.cs** classes as well as any **Libraries** associated with them. Follow the procedure below to **create** a new **Project**  
 
-7. Select the template **Class Library (.NET Framework)** and hit **Next**  
+1. Once installed, open **Visual Studio** and select **Create a new project**  
+
+2. A huge list of different templates to base your project on is now available. To narrow it down select **C#** from the **Languages** dropdown, **Windows** from the **Platforms** dropdown and **Library** from the **Project Types** dropdown(see image in next step, you can also search for the library)  
+
+3. Select the template **Class Library (.NET Framework)** and hit **Next**  
 
 ![image](https://user-images.githubusercontent.com/126190439/222793366-9543e94c-3ade-493c-9bf0-b6775803dc06.png)  
 
-8. Give the Project a **name**, select a **location**(select a location that is easy for you to find), select the **.NET Framework** that was installed previously in the **Requirements** section (in my case **.NET Framework 4.8**) and hit **Create**  
+4. Give the Project a **name**, select a **location**(select a location that is easy for you to find), select the **.NET Framework** that was installed previously in the **Requirements** section (in my case **.NET Framework 4.8**) and hit **Create**  
 
 ![Create Project](https://user-images.githubusercontent.com/126190439/222807412-63d54586-b5aa-43d1-8d12-fce3d1c8ff84.png)  
 
-9. Once created you should be taken to **Class1**  
-
-### Creating a new Project
+5. Once created you should be taken to **Class1**  
 
 ### Adding a Reference (**System.Windows.Forms**)
 
