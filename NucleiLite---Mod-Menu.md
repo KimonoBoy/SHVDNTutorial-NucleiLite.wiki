@@ -4,8 +4,6 @@ In this section we'll cover the concepts of an **IDE** (**Integrated Development
 
 ## Visual Studio Community Edition
 
-### Introduction
-
 ### Download
 
 ### Installation
