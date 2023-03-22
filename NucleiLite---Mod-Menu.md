@@ -22,4 +22,4 @@ In this section we'll cover the concepts of an **IDE** (**Integrated Development
 
 ## Introducing LemonUI
 
-## Creating our First LemonUI Menu
+### Creating our First LemonUI Menu
