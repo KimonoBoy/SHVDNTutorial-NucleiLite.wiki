@@ -146,6 +146,30 @@ Every time we make changes to our **code** and we want to **update** the **game*
 
 ![image](https://user-images.githubusercontent.com/126190439/222813312-6f3de668-2f19-4083-b80e-9e3a0210b14c.png)   
 
+### Locating a Compiled Script  
+1. Right-Click your **Project (NucleiLite)** -> **Open Folder in File Explorer**  
+
+![image](https://user-images.githubusercontent.com/126190439/227009281-2fa898dc-b764-4912-8184-6b1687311d53.png)  
+
+2. Go to the **bin** -> **debug** and your path should look something like the following:  
+
+**C:\Users\username\Desktop\GTA V Mod Tutorials\NucleiLite\bin\Debug**  
+
+### Testing the Compiled Script
+1. **Copy** all the files from the **\bin\Debug**-folder  
+
+2. **Navigate** to your **scripts** folder inside your **Grand Theft Auto V** folder  
+
+**Note**: _if **scripts** does not already exist, create a new folder named **scripts**_
+
+3. **Paste** the **copied** files to your **scripts** folder  
+
+4. **Reload()** the **scripts** through the **Console**  
+
+5. Hit **T** and you should see the following  
+
+
+
 ## Introducing LemonUI
 
 ### Creating our First LemonUI Menu
