@@ -25,7 +25,7 @@ You can **download** the **free** version of **Visual Studio** - **Visual Studio
 Your **Visual Studio Community Edition** should now be installed correctly.  
 
 ### Creating a new Project  
-In **Visual Studio** we **create** **Projects** rather than singular **.cs** files. These **Projects** contains information about our own **.cs** classes as well as any **Libraries** associated with them (e.g. **ScriptHookVDotNet**, **System.Windows.Forms** and **LemonUI**. Follow the procedure below to **create** a new **Project**  
+In **Visual Studio** we **create** **Projects** rather than singular **.cs** files. These **Projects** contains information about our own **.cs** classes as well as any **Libraries** associated with them (e.g. **ScriptHookVDotNet**, **System.Windows.Forms** and **LemonUI**). Follow the procedure below to **create** a new **Project**  
 
 1. Once installed, open **Visual Studio** and select **Create a new project**  
 
