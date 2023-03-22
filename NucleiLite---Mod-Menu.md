@@ -43,6 +43,8 @@ In **Visual Studio** we **create** **Projects** rather than singular **.cs** fil
 
 5. Once created you should be taken to **Class1**  
 
+![image](https://user-images.githubusercontent.com/126190439/227001726-1653da7f-25d2-43a9-afaa-370ceb04170e.png)  
+
 ### Adding a Reference (**System.Windows.Forms**)
 
 ### NuGet - Package Manager
