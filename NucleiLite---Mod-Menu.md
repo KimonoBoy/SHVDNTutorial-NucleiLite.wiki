@@ -9,7 +9,7 @@ You can **download** the **free** version of **Visual Studio** - **Visual Studio
 
 **Note**: _Microsoft sometimes changes their **download**-page, if the **link** above is broken, **Google** the follwoing **'Visual Studio Community Download'** and find the correct **download**-url._  
 
-### Installing Visual Studio Community Edition  
+### Installation
 1. Run the Visual Studio Installer you've just downloaded.  
 
 2. In the **Available** tab find **Visual Studio Community** and select **Install**.  
