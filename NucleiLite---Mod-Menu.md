@@ -2,3 +2,26 @@ We have developed several functional **scripts**. However, it would be beneficia
 
 In this section we'll cover the concepts of an **IDE** (**Integrated Development Environment**) and how we can use the **free** and **open-source** **menu**-library, for **ScriptHookVDotNet**, named **LemonUI** to **create** **menus** for our **mod**
 
+## Visual Studio Community Edition
+
+### Introduction
+
+### Download
+
+### Installation
+
+### Creating a new Project
+
+### Adding a Reference (**System.Windows.Forms**)
+
+### NuGet - Package Manager
+
+#### Integrating ScriptHookVDotNet
+
+#### Integrating LemonUI
+
+### Our First **.dll**-compiled Script  
+
+## Introducing LemonUI
+
+## Creating our First LemonUI Menu
