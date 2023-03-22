@@ -66,9 +66,9 @@
 [Introduction](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu)  
 
 #### Setting up our Environment
-* [Visual Studio Community Edition]()  
-  * [Download]()  
-  * [Installation]()  
+* [Visual Studio Community Edition](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#visual-studio-community-edition)  
+  * [Download](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#download)  
+  * [Installation](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#installation)  
   * [Creating a new Project]()  
   * [Adding a Reference]()  
   * [NuGet - Package Manager]()  
