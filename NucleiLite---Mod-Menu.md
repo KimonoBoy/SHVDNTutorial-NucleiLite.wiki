@@ -4,12 +4,12 @@ In this section we'll cover the concepts of an **IDE** (**Integrated Development
 
 ## Visual Studio Community Edition
 
-### Download
+## Download
 You can **download** the **free** version of **Visual Studio** - **Visual Studio Community Edition** here [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)  
 
 **Note**: _Microsoft sometimes changes their **download**-page, if the **link** above is broken, **Google** the follwoing **'Visual Studio Community Download'** and find the correct **download**-url._  
 
-### Installation
+## Installation
 1. Run the Visual Studio Installer you've just downloaded.  
 
 2. In the **Available** tab find **Visual Studio Community** and select **Install**.  
@@ -24,7 +24,7 @@ You can **download** the **free** version of **Visual Studio** - **Visual Studio
 
 Your **Visual Studio Community Edition** should now be installed correctly.  
 
-### Creating a new Project  
+## Creating a new Project  
 In **Visual Studio** we **create** **Projects** rather than singular **.cs** files. These **Projects** contains information about our own **.cs** classes as well as any **Libraries** associated with them (e.g. **ScriptHookVDotNet**, **System.Windows.Forms** and **LemonUI**). Follow the procedure below to **create** a new **Project**  
 
 1. Once installed, open **Visual Studio** and select **Create a new project**  
@@ -45,7 +45,7 @@ In **Visual Studio** we **create** **Projects** rather than singular **.cs** fil
 
 ![image](https://user-images.githubusercontent.com/126190439/227001726-1653da7f-25d2-43a9-afaa-370ceb04170e.png)  
 
-### Adding a Reference (**System.Windows.Forms**)  
+## Adding a Reference (**System.Windows.Forms**)  
 1. **Right-Click** **References** in the **Solution Explorer** under your Project (**NucleiLite)  
 
 ![image](https://user-images.githubusercontent.com/126190439/227007616-7229a849-4c1f-4f05-b190-e8bc8705cc16.png)  
@@ -61,10 +61,10 @@ In **Visual Studio** we **create** **Projects** rather than singular **.cs** fil
 
 You've now successfully added **System.Windows.Forms** to your **References**  
 
-### NuGet - Package Manager
+## NuGet - Package Manager
 We can absolutely go ahead and download the different libraries required to work with **GTA V** directly from **GitHub** or w/e release page available, but **Visual Studio** has a **built-in** feature called **NuGet - Package Manager** this is an online collection of the latest release **libraries**, so we'll be using this instead, it's much easier to maintain and update. 
 
-#### Integrating ScriptHookVDotNet
+### Integrating ScriptHookVDotNet
 1. Select **Tools** -> **NuGet Package Manager** -> **Manage NuGet Packages for Solution...**  
 
 ![image](https://user-images.githubusercontent.com/126190439/222800028-537d104c-0b78-4e13-b91d-a7af33e49521.png)  
@@ -91,7 +91,7 @@ We can absolutely go ahead and download the different libraries required to work
 
 ![image](https://user-images.githubusercontent.com/126190439/222803740-186495e1-d9b3-40e4-8b25-be73f6337321.png)  
 
-#### Integrating LemonUI  
+### Integrating LemonUI  
 Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available through **NuGet** as well!  
 
 1. **Open** the **NuGet - Package Manager** again - **Tools** -> **NuGet Package Manager** -> **Manage NuGet Packages for Solution...**
@@ -110,7 +110,41 @@ Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available t
 
 ![image](https://user-images.githubusercontent.com/126190439/227005494-e1d76a8c-1e65-4079-bf66-ce43f05a61ba.png)
 
-### Our First **.dll**-compiled Script  
+## Our First **.dll**-compiled Script  
+Let's **create** a simple **compiled** **.dll** **script** that displays the following **Hello Compiled Script** 
+
+1. **Open** your **Class1.cs** file. (We don't care about the Class name for now)
+
+2. **Copy** and **Paste** the following  
+
+```C# 
+using System.Windows.Forms;
+using GTA;
+using GTA.UI;
+
+namespace Nuclei
+{
+    public class Class1 : Script
+    {
+        public Class1()
+        {
+            KeyDown += OnKeyDown;
+        }
+
+        private void OnKeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.T) Notification.Show("Hello Compiled Script!");
+        }
+    }
+}
+```
+
+### Compiling a Script by Building it
+Every time we make changes to our **code** and we want to **update** the **game** with the new **Script**, we'll have to **build** it.
+
+1. Click **Build** -> **Build Solution** (or hit **CTRL + SHIFT + B**)  
+
+![image](https://user-images.githubusercontent.com/126190439/222813312-6f3de668-2f19-4083-b80e-9e3a0210b14c.png)   
 
 ## Introducing LemonUI
 
