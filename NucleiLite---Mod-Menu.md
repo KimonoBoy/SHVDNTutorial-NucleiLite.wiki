@@ -91,7 +91,24 @@ We can absolutely go ahead and download the different libraries required to work
 
 ![image](https://user-images.githubusercontent.com/126190439/222803740-186495e1-d9b3-40e4-8b25-be73f6337321.png)  
 
-#### Integrating LemonUI
+#### Integrating LemonUI  
+Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available through **NuGet** as well!  
+
+1. **Open** the **NuGet - Package Manager** again - **Tools** -> **NuGet Package Manager** -> **Manage NuGet Packages for Solution...**
+
+![image](https://user-images.githubusercontent.com/126190439/222800028-537d104c-0b78-4e13-b91d-a7af33e49521.png)  
+
+2. Under the **Browse** tab **Search** for **LemonUI**  
+
+![image](https://user-images.githubusercontent.com/126190439/227005175-0e733d06-4441-4d79-8f41-54148d829f7b.png)  
+
+3. **Select** the **LemonUI.SHVDN3**-package and **Select** your **Project** and hit **Install** to the right  
+
+![image](https://user-images.githubusercontent.com/126190439/227005368-6d2eab14-6ba4-4732-aa7b-aa2fe3c95492.png)  
+
+4. **Ensure** that **LemonUI.SHVDN3** is added to your **References**  
+
+![image](https://user-images.githubusercontent.com/126190439/227005494-e1d76a8c-1e65-4079-bf66-ce43f05a61ba.png)
 
 ### Our First **.dll**-compiled Script  
 
