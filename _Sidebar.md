@@ -69,7 +69,7 @@
 * [Visual Studio Community Edition](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#visual-studio-community-edition)  
   * [Download](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#download)  
   * [Installation](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#installation)  
-  * [Creating a new Project]()  
+  * [Creating a new Project](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#creating-a-new-project)  
   * [Adding a Reference]()  
   * [NuGet - Package Manager]()  
     * [Integrating ScriptHookVDotNet]()  
