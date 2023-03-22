@@ -46,7 +46,7 @@ In **Visual Studio** we **create** **Projects** rather than singular **.cs** fil
 ![image](https://user-images.githubusercontent.com/126190439/227001726-1653da7f-25d2-43a9-afaa-370ceb04170e.png)  
 
 ### Adding a Reference (**System.Windows.Forms**)  
-1. **Right-Click** **References** in the **Solution Explorer** under your Project (Nuclei)  
+1. **Right-Click** **References** in the **Solution Explorer** under your Project (**NucleiLite)  
 
 ![image](https://user-images.githubusercontent.com/126190439/227007616-7229a849-4c1f-4f05-b190-e8bc8705cc16.png)  
 
