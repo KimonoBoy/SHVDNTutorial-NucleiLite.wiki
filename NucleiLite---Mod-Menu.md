@@ -5,6 +5,9 @@ In this section we'll cover the concepts of an **IDE** (**Integrated Development
 ## Visual Studio Community Edition
 
 ### Download
+You can **download** the **free** version of **Visual Studio** - **Visual Studio Community Edition** here [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)  
+
+**Note**: _Microsoft sometimes changes their **download**-page, if the **link** above is broken, **Google** the follwoing **'Visual Studio Community Download'** and find the correct **download**-url._  
 
 ### Installation
 
