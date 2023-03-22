@@ -83,9 +83,9 @@ We can absolutely go ahead and download the different libraries required to work
 
 ![Close NuGet](https://user-images.githubusercontent.com/126190439/222803177-10853858-0a11-482b-aeb7-c910e014e8fa.png)  
 
-5. In your **Solution Explorer** to the right, click **References** and make sure that **ScriptHookVDotNet3** is now part of your references  
+5. In your **Solution Explorer** under your **Project** (**NucleiLite** in my case) to the right, click **References** and make sure that **ScriptHookVDotNet3** is now part of your references  
 
-![image](https://user-images.githubusercontent.com/126190439/222803471-27d1cf9c-d449-4853-97df-9ccb71beb4ba.png)  
+![image](https://user-images.githubusercontent.com/126190439/227004383-d1093eac-b9f7-4bfe-83f6-4b1ee7b82924.png)
 
 **Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Exploderer**_  
 
