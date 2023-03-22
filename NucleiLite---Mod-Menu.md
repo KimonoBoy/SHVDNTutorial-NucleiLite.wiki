@@ -48,10 +48,10 @@ In **Visual Studio** we **create** **Projects** rather than singular **.cs** fil
 ### Adding a Reference (**System.Windows.Forms**)  
 1. **Right-Click** **References** in the **Solution Explorer** under your Project (Nuclei)  
 
+![image](https://user-images.githubusercontent.com/126190439/222812398-4be7762f-4a50-45e8-92e9-d2f3a6a16b38.png)  
+
 **Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Exploderer**_  
 ![image](https://user-images.githubusercontent.com/126190439/222803740-186495e1-d9b3-40e4-8b25-be73f6337321.png)  
-
-![image](https://user-images.githubusercontent.com/126190439/222812398-4be7762f-4a50-45e8-92e9-d2f3a6a16b38.png)  
 
 2. Click **Add Reference...**  
 
