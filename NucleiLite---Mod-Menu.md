@@ -73,9 +73,11 @@ We can absolutely go ahead and download the different libraries required to work
 
 ![image](https://user-images.githubusercontent.com/126190439/222800450-5b3f0fbf-ea38-48a2-a949-f677754ae1ef.png)  
 
-3. A new window will appear to the right, select your projects name, in my case I've called my mod **NucleiLite**, then hit **Install** - click **OK** and **Accept** to the pop-up windows about making changes to **Visual Studio** if they appear.  
+3. A new window will appear to the right, select your projects name, in my case I've called my mod **NucleiLite**, then hit **Install**  
 
-![image](https://user-images.githubusercontent.com/126190439/222802152-bc3247c8-a86c-4c97-837f-1c2e1a150b7c.png)  
+**Note**: _Click **OK** and **Accept** to the pop-up windows about making changes to **Visual Studio** if they appear._  
+
+![image](https://user-images.githubusercontent.com/126190439/227003926-e55356d9-f7c4-444d-9aa7-7ee5afc8aba6.png)  
 
 4. Close the **NuGet - Solution** tab  
 
