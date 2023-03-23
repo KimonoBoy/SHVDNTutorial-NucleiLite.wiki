@@ -190,7 +190,7 @@ Every time we make changes to our **code** and we want to **update** the **game*
 
 3. **Paste** the **copied** files to your **scripts** folder  
 
-4. **Reload()** the **scripts** through the **Console**  
+4. **Reload()** the **scripts** through the **Console**_  
 
 **Note**: _You can see how to **Reload()** scripts in this section [Reloading Scripts](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script#reloading-scripts)  
 
