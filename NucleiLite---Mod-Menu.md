@@ -117,7 +117,7 @@ Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available t
 
 ![image](https://user-images.githubusercontent.com/126190439/227246968-58149872-9a63-489f-88cb-07db6550cfd2.png)  
 
-## Creating a new File
+## Adding a new File to your Project
 1. In your **Solution Explorer** - **Right-Click** your **Project** (in my case **NucleiLite**) and **select** **Add** -> **New Item...**  
 
 **Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Exploderer**_  
@@ -137,7 +137,7 @@ Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available t
 ## Our First **.dll**-compiled Script  
 Let's **create** a simple **compiled** **.dll** **script** that displays the following **Hello Compiled Script** 
 
-1. **Open** your **Class1.cs** file. (We don't care about the Class name for now)
+1. **Open** your newly created file (in my case **Main.cs**). 
 
 2. **Copy** and **Paste** the following  
 
@@ -146,11 +146,11 @@ using System.Windows.Forms;
 using GTA;
 using GTA.UI;
 
-namespace Nuclei
+namespace NucleiLite
 {
-    public class Class1 : Script
+    public class Main : Script
     {
-        public Class1()
+        public Main()
         {
             KeyDown += OnKeyDown;
         }
