@@ -168,9 +168,4 @@ Every time we make changes to our **code** and we want to **update** the **game*
 
 5. Hit **T** and you should see the following  
 
-![image](https://user-images.githubusercontent.com/126190439/227011074-9f8f12dd-855f-465e-b9b5-a54a347e9475.png)
-
-
-## Introducing LemonUI
-
-### Creating our First LemonUI Menu
+![image](https://user-images.githubusercontent.com/126190439/227011074-9f8f12dd-855f-465e-b9b5-a54a347e9475.png)  
