@@ -88,7 +88,7 @@ namespace NucleiLite
 
 6. **Build** your **script** (**CTRL + SHIFT + B**)  
 
-**Note**: _If you haven't set up a **[Post-Build Event]()** or followed the [First .DLL Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#our-first-dll-compiled-script) on how to **Build** and **Locate** your **script** please do so._  
+**Note**: _If you haven't set up a **[Post-Build Event](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#post-build-events)** or followed the [First .DLL Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#our-first-dll-compiled-script) on how to **Build** and **Locate** your **script** please do so._  
 
 7. **Reload()** in the **Console** (or hit **Reload**-Key), press **F5** and you should see the following **Menu** appear  
 
