@@ -63,15 +63,10 @@ namespace NucleiLite
 
         public Main()
         {
-            CreateMainMenu();
+            menuPool.Add(mainMenu);
 
             KeyDown += OnKeyDown;
             Tick += OnTick;
-        }
-
-        private void CreateMainMenu()
-        {
-            menuPool.Add(mainMenu);
         }
 
         private void OnTick(object sender, EventArgs e)
@@ -99,4 +94,72 @@ namespace NucleiLite
 
 ![image](https://user-images.githubusercontent.com/126190439/227376339-816ad3b9-393a-46b2-8122-6e0fe8107f87.png)  
 
+### Code Breakdown - Simplified
+Just like we did our single **scripts** from previously, let's break this down  
 
+```C#
+using LemonUI;
+using LemonUI.Menus;
+```
+
+We've added two new **using**-statements, these are a part of the new **library** we've implemented (**LemonUI**). This **Library** is used for creating **UI Elements** in our case **Menus**  
+
+```C#
+namespace NucleiLite
+```
+
+A **namespace** can be considered a way to group files together - **LemonUI** is a **namespace**, **LemonUI.Menus** is another **namespace**, so if we were to use our **NucleiLite** and its functionality in another project, we would reference the **namespace**  
+
+```C#
+ObjectPool menuPool = new ObjectPool();
+```
+
+An **ObjectPool** is used to **store** and **manage** a "collection" of **objects** in our case a "collection" of **Menus**  
+
+```C#
+NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
+```
+
+The **LemonUI** and its associated libraries provides us with a bunch of different **UI Elements**, **NativeMenu** is one of those **elements** and is the **Menu** itself - we can define as many **menus** as we like, and later we'll be adding **SubMenus** to our **Menus**  
+
+```C#
+        public Main()
+        {
+            menuPool.Add(mainMenu);
+
+            KeyDown += OnKeyDown;
+            Tick += OnTick;
+        }
+```
+
+We're interrested in the following  
+
+```C#
+menuPool.Add(mainMenu);
+```
+
+Remember how our **ObjectPool** named **menuPool** is like our "collection" of **menus** - this call **adds** our **mainMenu** item to that "collection"  
+
+```C#
+        private void OnTick(object sender, EventArgs e)
+        {
+            menuPool.Process();
+        }
+```  
+
+In order for our **menu** to be updated and represented properly, we **Process** all of our **objects** inside our **ObjectPool** every frame  
+
+```C#
+        private void OnKeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.F5)
+            {
+                mainMenu.Visible = !mainMenu.Visible;
+                
+            }
+        }
+```
+
+The **F5**-key **Toggles** our **mainMenu** **on** and **off**  
+
+### Code Breakdown - Advanced
