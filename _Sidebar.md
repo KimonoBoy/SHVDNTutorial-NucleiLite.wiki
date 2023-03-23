@@ -76,7 +76,7 @@
     * [Integrating LemonUI]()  
   * [Our First **.dll**-script]()  
 #### Developing our Mod Menu
-* [Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu)  
+* [Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu)  
 * [Creating a Menu using LemonUI]()  
   * [Implementing Fix Player Script]()
     * [The Code]()  
