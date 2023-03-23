@@ -59,19 +59,18 @@ public class HelloGTAV : Script
 
 2. **Save** the file and tab back in to **GTA V**  
 
-3. Once in **GTA V** hit the **F4** key and wait for the **ScriptHookVDotNet Console** to appear  
+### Reloading Scripts
+
+1. Once in **GTA V** hit the **F4** key and wait for the **ScriptHookVDotNet Console** to appear  
 
 ![image](https://user-images.githubusercontent.com/126190439/225154702-ae8e46bb-206a-4207-8047-0d7705cea0d0.png)  
 
-4. **Type** out exactly the following: _Reload()_ and hit **Enter**  
+2. **Type** out exactly the following: _Reload()_ and hit **Enter**  
 
 ![image](https://user-images.githubusercontent.com/126190439/225154866-d322a5cd-6c23-4b8a-83b2-57cd917bdec3.png)  
 
-5. **Press** the **L** key, and you should see the following Notification in game  
+3. **Press** the **L** key, and you should see the following Notification in game  
 
 ![image](https://user-images.githubusercontent.com/126190439/225155055-32ff4bf9-c8d4-4e62-b53b-9bb5e25a9fed.png)
 
 Congratulations, you've made your first **Script** for **GTA V**!
-
-
-
