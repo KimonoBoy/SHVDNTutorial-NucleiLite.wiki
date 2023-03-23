@@ -3,6 +3,10 @@ We have generated some **scripts** using a **Rich Text Editor**. While these **s
 ## Introduction to LemonUI
 Let me introduce you to **LemonUI**, which is a **framework** or **library** used to design various **UI elements**. These components consist of **menus** and their corresponding **items**. **LemonUI** was created by **Lemon** and is based on **Guad's NativeMenu**. It **simplifies** the process of designing **menus** and gives them a modern appearance as it provides the same **style** that the **GTA V** uses for **menus**.
 
+Below is an example of the **Menu** we'll be creating together  
+
+
+
 ## Creating our Menu using LemonUI
 Let's **create** a **menu** that does absolutely nothing, except for **Toggling** **visible** and **not visible**
 
