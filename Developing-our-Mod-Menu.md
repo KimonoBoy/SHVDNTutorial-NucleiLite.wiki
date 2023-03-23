@@ -63,7 +63,6 @@ namespace NucleiLite
 
         public Main()
         {
-            // Main Menu
             CreateMainMenu();
 
             KeyDown += OnKeyDown;
