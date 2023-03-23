@@ -45,7 +45,7 @@ In **Visual Studio** we **create** **Projects** rather than singular **.cs** fil
 
 ![image](https://user-images.githubusercontent.com/126190439/227001726-1653da7f-25d2-43a9-afaa-370ceb04170e.png)  
 
-## Adding a Reference (**System.Windows.Forms**)  
+### Adding a Reference (**System.Windows.Forms**)  
 1. **Right-Click** **References** in the **Solution Explorer** under your Project (**NucleiLite**)  
 
 ![image](https://user-images.githubusercontent.com/126190439/227007616-7229a849-4c1f-4f05-b190-e8bc8705cc16.png)  
@@ -61,10 +61,10 @@ In **Visual Studio** we **create** **Projects** rather than singular **.cs** fil
 
 You've now successfully added **System.Windows.Forms** to your **References**  
 
-## NuGet - Package Manager
+### NuGet - Package Manager
 We can absolutely go ahead and download the different libraries required to work with **GTA V** directly from **GitHub** or w/e release page available, but **Visual Studio** has a **built-in** feature called **NuGet - Package Manager** this is an online collection of the latest release **libraries**, so we'll be using this instead, it's much easier to maintain and update. 
 
-### Integrating ScriptHookVDotNet
+#### Integrating ScriptHookVDotNet
 1. Select **Tools** -> **NuGet Package Manager** -> **Manage NuGet Packages for Solution...**  
 
 ![image](https://user-images.githubusercontent.com/126190439/222800028-537d104c-0b78-4e13-b91d-a7af33e49521.png)  
@@ -91,7 +91,7 @@ We can absolutely go ahead and download the different libraries required to work
 
 ![image](https://user-images.githubusercontent.com/126190439/222803740-186495e1-d9b3-40e4-8b25-be73f6337321.png)  
 
-### Integrating LemonUI  
+#### Integrating LemonUI  
 Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available through **NuGet** as well!  
 
 1. **Open** the **NuGet - Package Manager** again - **Tools** -> **NuGet Package Manager** -> **Manage NuGet Packages for Solution...**
@@ -110,7 +110,7 @@ Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available t
 
 ![image](https://user-images.githubusercontent.com/126190439/227005494-e1d76a8c-1e65-4079-bf66-ce43f05a61ba.png)
 
-## Deleting a File
+### Deleting a File
 1. In your **Solution Explorer** - **Delete** the **Class1.cs** file by **Right-Clicking** the file -> **Delete** or **Select** the file and hit **Del**-key  
 
 ![image](https://user-images.githubusercontent.com/126190439/227246968-58149872-9a63-489f-88cb-07db6550cfd2.png)  
@@ -118,7 +118,7 @@ Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available t
 **Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Explorer**_  
 ![image](https://user-images.githubusercontent.com/126190439/222803740-186495e1-d9b3-40e4-8b25-be73f6337321.png)  
 
-## Adding a new File to your Project
+### Adding a new File to your Project
 1. In your **Solution Explorer** - **Right-Click** your **Project** (in my case **NucleiLite**) and **select** **Add** -> **New Item...**  
 
 ![image](https://user-images.githubusercontent.com/126190439/227247594-dc68cb15-145d-42ca-9ceb-bfa3ad798b8c.png)  
