@@ -113,16 +113,18 @@ Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available t
 ## Deleting a File
 1. In your **Solution Explorer** - **Delete** the **Class1.cs** file by **Right-Clicking** the file -> **Delete** or **Select** the file and hit **Del**-key  
 
-**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Explorer**_  
-
 ![image](https://user-images.githubusercontent.com/126190439/227246968-58149872-9a63-489f-88cb-07db6550cfd2.png)  
+
+**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Explorer**_  
+![image](https://user-images.githubusercontent.com/126190439/222803740-186495e1-d9b3-40e4-8b25-be73f6337321.png)  
 
 ## Adding a new File to your Project
 1. In your **Solution Explorer** - **Right-Click** your **Project** (in my case **NucleiLite**) and **select** **Add** -> **New Item...**  
 
-**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Explorer**_  
-
 ![image](https://user-images.githubusercontent.com/126190439/227247594-dc68cb15-145d-42ca-9ceb-bfa3ad798b8c.png)  
+
+**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Explorer**_  
+![image](https://user-images.githubusercontent.com/126190439/222803740-186495e1-d9b3-40e4-8b25-be73f6337321.png)  
 
 2. In the Window that appears - **Select** the **Class**-item, give it a **name** (in my case **Main.cs**) and click **Add**  
 
