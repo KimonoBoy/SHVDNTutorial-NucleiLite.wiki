@@ -5,7 +5,23 @@ Let me introduce you to **LemonUI**, which is a **framework** or **library** use
 
 Below is an example of the **Menu** we'll be creating together  
 
+**Main Menu**  
 
+![image](https://user-images.githubusercontent.com/126190439/227274757-ba55706c-91c0-4924-b10a-3252388e75ec.png)  
+
+**Player Menu**  
+
+![image](https://user-images.githubusercontent.com/126190439/227274857-4125ae87-0777-4ad5-84b9-d693df22db92.png)  
+
+**Vehicle Spawner Menu**  
+
+![image](https://user-images.githubusercontent.com/126190439/227274981-b1e3580e-5e1d-4e9a-bb3b-10c1582caf4b.png)  
+
+**Weapons Menu**  
+
+![image](https://user-images.githubusercontent.com/126190439/227275064-602229dd-8cfe-4b14-9334-8ebccd4e2e4d.png)  
+
+In the full **Nuclei - Mod** we'll elaborate on all the concepts learned so far and **create** a complete **Mod Menu** - each **script** and thought-process will be covered. You can see the full mod at [Nuclei](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) and its [Nuclei - Wiki](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki)  
 
 ## Creating our Menu using LemonUI
 Let's **create** a **menu** that does absolutely nothing, except for **Toggling** **visible** and **not visible**
