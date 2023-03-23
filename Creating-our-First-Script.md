@@ -73,4 +73,24 @@ public class HelloGTAV : Script
 
 ![image](https://user-images.githubusercontent.com/126190439/225155055-32ff4bf9-c8d4-4e62-b53b-9bb5e25a9fed.png)
 
-Congratulations, you've made your first **Script** for **GTA V**!
+Congratulations, you've made your first **Script** for **GTA V**!  
+
+### Setting a HotKey for Reloading Scripts
+In your **Grand Theft Auto V**-folder where your **ScriptHookVDotNet.dll** is located, there is also another file - this is a **ScriptHookVDotNet.ini** file which is a **configuration**-file.  
+
+1. **Open** the **ScriptHookVDotNet.ini** file  
+
+2. **Copy** and **Paste** the following to the file  
+
+```
+ReloadKey=Insert 
+ConsoleKey=F4 
+```
+
+Your file should look like the following  
+
+![image](https://user-images.githubusercontent.com/126190439/227267936-377ba9d4-62dd-48ab-8f8c-0a8adf73f9f0.png)  
+
+**Note**: _You can replace the **Insert** key with any other key you'd like - you can see the list of keys at [Keys Enum](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?redirectedfrom=MSDN&view=windowsdesktop-7.0)_  
+
+3. **Save** the file and the next time you want to **Reload()** you can simply press the **key** provided in the **.ini**  
