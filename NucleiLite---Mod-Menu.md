@@ -110,7 +110,7 @@ Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available t
 
 ![image](https://user-images.githubusercontent.com/126190439/227005494-e1d76a8c-1e65-4079-bf66-ce43f05a61ba.png)
 
-### Deleting a File
+### Deleting a File from your Project
 1. In your **Solution Explorer** - **Delete** the **Class1.cs** file by **Right-Clicking** the file -> **Delete** or **Select** the file and hit **Del**-key  
 
 ![image](https://user-images.githubusercontent.com/126190439/227246968-58149872-9a63-489f-88cb-07db6550cfd2.png)  
