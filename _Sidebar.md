@@ -74,7 +74,11 @@
   * [NuGet - Package Manager]()  
     * [Integrating ScriptHookVDotNet]()  
     * [Integrating LemonUI]()  
+  * [Creating a new File]()  
   * [Our First **.dll**-script]()  
+  * [Visual Studio Tips and Tricks]()  
+    * [Features]()  
+    * [Post-Build Events]()  
 #### Developing our Mod Menu
 * [Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu)  
 * [Creating a Menu using LemonUI]()  
