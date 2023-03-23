@@ -75,7 +75,7 @@ Congratulations, you've made your first **Script** for **GTA V**!
 
 ### Reloading Scripts
 
-1. Once in **GTA V** hit the **F4** key and wait for the **ScriptHookVDotNet Console** to appear  
+1. In **GTA V** hit the **F4** key and wait for the **ScriptHookVDotNet Console** to appear  
 
 ![image](https://user-images.githubusercontent.com/126190439/225154702-ae8e46bb-206a-4207-8047-0d7705cea0d0.png)  
 
