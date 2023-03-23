@@ -6,7 +6,7 @@ Let me introduce you to **LemonUI**, which is a **framework** or **library** use
 ## Creating our Menu using LemonUI
 Let's **create** a **menu** that does absolutely nothing, except for **Toggling** **visible** and **not visible**
 
-1. In your **Solution Explorer** - **Delete** the **Class1.cs** file - **Right-Click** the file -> **Delete** or **Select** the file and hit **Del**-key  
+1. In your **Solution Explorer** - **Delete** the **Class1.cs** file by **Right-Clicking** the file -> **Delete** or **Select** the file and hit **Del**-key  
 
 ![image](https://user-images.githubusercontent.com/126190439/227246968-58149872-9a63-489f-88cb-07db6550cfd2.png)  
 
