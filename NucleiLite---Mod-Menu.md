@@ -197,3 +197,32 @@ Every time we make changes to our **code** and we want to **update** the **game*
 5. Hit **T** and you should see the following  
 
 ![image](https://user-images.githubusercontent.com/126190439/227011074-9f8f12dd-855f-465e-b9b5-a54a347e9475.png)  
+
+## Visual Studio Tips and Tricks
+
+### Features
+
+### Post-Build Events
+Once you've builded your **script** the first time and **copied** all files from your **Debug** folder over to your **scripts** folder, you can set-up something called **Post-Build Events**. **Post-Build Events** are something that happens after a project is successfully compiled - what we'll use this for is to **Copy** our **.dll** file to our **scripts** folder automatically  
+
+1. **Right-Click** your **Project** in **Visual Studio** and select **Properties**  
+
+![image](https://user-images.githubusercontent.com/126190439/227383129-7f209dc2-666c-4d5a-99f6-3f668861ceaa.png)  
+
+2. A new Window appears - **Select** the tab **Build Events** (see image in next step)  
+
+3. In the **Post-Build Events**-section **Paste** in the following  
+
+```
+COPY "$(TargetPath)" "C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto V\scripts"
+```
+
+**Note**: _Change the **path** in the second double-quotes to the **path** of your **scripts** folder_  
+
+![image](https://user-images.githubusercontent.com/126190439/227383462-addf4489-885d-4237-a82f-ee0b58c57de3.png)  
+
+4. **Save** the file (**CTRL + S**)  
+
+Now whenever you successfully **Build** your **Project** a **copy** of the compiled **.dll**-script is automatically **added** to your **scripts** folder.
+
+ 
