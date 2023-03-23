@@ -87,9 +87,9 @@
     * [Post-Build Events]()  
 #### Developing our Mod Menu
 * [Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu)  
-* [Creating a Menu using LemonUI]()  
-  * [Code Breakdown - Simplified]()  
-  * [Code Breakdown - Advanced]()  
+* [Creating a Menu using LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu#creating-our-menu-using-lemonui)  
+  * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu#code-breakdown---simplified)  
+  * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu#code-breakdown---advanced)  
   * [Implementing Fix Player Script]()
     * [The Code]()  
       * [Breakdown]()  
