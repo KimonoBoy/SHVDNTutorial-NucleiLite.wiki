@@ -50,7 +50,7 @@ In **Visual Studio** we **create** **Projects** rather than singular **.cs** fil
 
 ![image](https://user-images.githubusercontent.com/126190439/227007616-7229a849-4c1f-4f05-b190-e8bc8705cc16.png)  
 
-**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Exploderer**_  
+**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Explorer**_  
 ![image](https://user-images.githubusercontent.com/126190439/222803740-186495e1-d9b3-40e4-8b25-be73f6337321.png)  
 
 2. Click **Add Reference...**  
@@ -87,7 +87,7 @@ We can absolutely go ahead and download the different libraries required to work
 
 ![image](https://user-images.githubusercontent.com/126190439/227004383-d1093eac-b9f7-4bfe-83f6-4b1ee7b82924.png)
 
-**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Exploderer**_  
+**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Explorer**_  
 
 ![image](https://user-images.githubusercontent.com/126190439/222803740-186495e1-d9b3-40e4-8b25-be73f6337321.png)  
 
@@ -113,14 +113,14 @@ Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available t
 ## Deleting a File
 1. In your **Solution Explorer** - **Delete** the **Class1.cs** file by **Right-Clicking** the file -> **Delete** or **Select** the file and hit **Del**-key  
 
-**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Exploderer**_  
+**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Explorer**_  
 
 ![image](https://user-images.githubusercontent.com/126190439/227246968-58149872-9a63-489f-88cb-07db6550cfd2.png)  
 
 ## Adding a new File to your Project
 1. In your **Solution Explorer** - **Right-Click** your **Project** (in my case **NucleiLite**) and **select** **Add** -> **New Item...**  
 
-**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Exploderer**_  
+**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Explorer**_  
 
 ![image](https://user-images.githubusercontent.com/126190439/227247594-dc68cb15-145d-42ca-9ceb-bfa3ad798b8c.png)  
 
