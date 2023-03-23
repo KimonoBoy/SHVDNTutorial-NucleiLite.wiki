@@ -110,6 +110,30 @@ Just like we did **ScriptHookVDotNet**, the **LemonUI**-framework is available t
 
 ![image](https://user-images.githubusercontent.com/126190439/227005494-e1d76a8c-1e65-4079-bf66-ce43f05a61ba.png)
 
+## Deleting a File
+1. In your **Solution Explorer** - **Delete** the **Class1.cs** file by **Right-Clicking** the file -> **Delete** or **Select** the file and hit **Del**-key  
+
+**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Exploderer**_  
+
+![image](https://user-images.githubusercontent.com/126190439/227246968-58149872-9a63-489f-88cb-07db6550cfd2.png)  
+
+## Creating a new File
+1. In your **Solution Explorer** - **Right-Click** your **Project** (in my case **NucleiLite**) and **select** **Add** -> **New Item...**  
+
+**Note**: _If you accidentally closed your **Solution Explorer** you can open it again by going to **View > Solution Exploderer**_  
+
+![image](https://user-images.githubusercontent.com/126190439/227247594-dc68cb15-145d-42ca-9ceb-bfa3ad798b8c.png)  
+
+2. In the Window that appears - **Select** the **Class**-item, give it a **name** (in my case **Main.cs**) and click **Add**  
+
+![image](https://user-images.githubusercontent.com/126190439/227248153-3b097405-5a12-454f-93fc-d97dd32cd199.png)
+
+**Note**: _You can name it whatever you like, I like to name my entry points of an application **Main**, hinting that this is the **root**_  
+
+3. You should now see the following  
+
+![image](https://user-images.githubusercontent.com/126190439/227248597-34b49541-73f7-470f-a3d3-85dbfea1a534.png)  
+
 ## Our First **.dll**-compiled Script  
 Let's **create** a simple **compiled** **.dll** **script** that displays the following **Hello Compiled Script** 
 
