@@ -137,7 +137,7 @@ Returns the Weapon object that represents the player's current weapon, and Ammo 
 
 By setting the Ammo property to the value of the MaxAmmo property, the code ensures that the player's current weapon is fully loaded with its maximum capacity of ammunition.  
 
-**Note**: _We could access each weapon without equipping them and then saying **current**, we'll cover that later._  
+**Note**: _We could access each weapon without equipping them by referencing the **index** of the **weapon**, we'll cover that later._  
 
 ## Conclusion
 We've made a **WeaponScript** that **Gives** the **Player** all **Weapons** - we've also learned about **loops**, **arrays** and **enums**  
