@@ -88,6 +88,8 @@
 #### Developing our Mod Menu
 * [Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu)  
 * [Creating a Menu using LemonUI]()  
+  * [Code Breakdown - Simplified]()  
+  * [Code Breakdown - Advanced]()  
   * [Implementing Fix Player Script]()
     * [The Code]()  
       * [Breakdown]()  
