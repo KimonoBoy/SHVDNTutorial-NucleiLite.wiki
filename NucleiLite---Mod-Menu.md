@@ -227,3 +227,6 @@ COPY "$(TargetPath)" "C:\Program Files (x86)\Steam\steamapps\common\Grand Theft 
 Now whenever you successfully **Build** your **Project** a **copy** of the compiled **.dll**-script is automatically **added** to your **scripts** folder.
 
 ### Features
+Here are some of the cool features of **Visual Studio** - I'll **update** this section from time to time  
+
+#### 
