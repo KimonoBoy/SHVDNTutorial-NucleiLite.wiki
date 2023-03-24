@@ -85,10 +85,9 @@
   * [Visual Studio Tips and Tricks](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#visual-studio-tips-and-tricks)  
     * [Post-Build Events](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#post-build-events)  
     * [Features](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#features)  
+      * [Quick Actions]()  
       * [Documentation]()  
       * [Auto-Completion]()  
-      * [Suggestions]()  
-      * [Refactoring]()  
 
 #### Developing our Mod Menu
 * [Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu)  
