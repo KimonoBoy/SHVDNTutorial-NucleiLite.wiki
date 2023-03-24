@@ -304,3 +304,13 @@ When working with third-party libraries, sometimes no documentation can be found
 ![image](https://user-images.githubusercontent.com/126190439/227654819-28c0543f-b920-4400-8132-0a4ff6f7d62b.png)  
 
 Here you can learn about each class and their methods
+
+Some find it easier to view the classes and their behavior in the **Object Browser**-window  
+
+1. In your **Solution Explorer** - **References** -> **Double-Click** **The Library to Inspect**  
+
+![image](https://user-images.githubusercontent.com/126190439/227655302-4bad8dbd-82c3-49ae-b229-47b9bf7d6e4e.png)  
+
+2. An **Object Browser** appears to the left - **Select** the **Library** and then you can **browse** each **class**  
+
+![image](https://user-images.githubusercontent.com/126190439/227655356-b13a92f6-3220-4e3c-83fb-1a7a8367a485.png)  
