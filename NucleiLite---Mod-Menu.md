@@ -229,4 +229,69 @@ Now whenever you successfully **Build** your **Project** a **copy** of the compi
 ### Features
 Here are some of the cool features of **Visual Studio** - I'll **update** this section from time to time  
 
-#### 
+#### Quick Actions and Refactorings Icon (**light-bulp**)
+
+##### Errors (**red squiggly lines**)
+Let's first have a look at how we can fix or correct current issues/errors 
+
+![image](https://user-images.githubusercontent.com/126190439/227602435-346b2616-2d7a-43cb-a995-cfb4c358d597.png)  
+
+Notice the **red squiggly-line** underneath the **CreateMainMenu()** method inside our **constructor**, to fix this issue  
+
+1. **Hover** your mouse over the part of the code where the **red squiggly-line** is - you'll see the following error
+
+```
+CS0103	The name 'CreateMainMenu' does not exist in the current context
+``` 
+
+2. **Wait** for an **icon** (**light bulb**) to appear 
+
+![image](https://user-images.githubusercontent.com/126190439/227603493-e2d3db04-a143-4a90-b554-1aaf3a5e9ddb.png)  
+
+3. **Click** the **icon** and a new Window appears with ideas for potential fixes  
+
+![image](https://user-images.githubusercontent.com/126190439/227603606-bc757d69-9866-497f-81f9-d4697202deef.png)  
+
+**Note**: _Notice how the suggestion even shows what changes will be made to our code._  
+
+3. In our case, the first **suggestion** seems good enough - **Select** the **Generate method 'CreateMainMenu'**  
+
+![image](https://user-images.githubusercontent.com/126190439/227603991-1d9cd535-b36c-4803-a21a-4b534491ba0c.png)  
+
+Let's try again, this time with **parameters** have a look at the below image  
+
+![image](https://user-images.githubusercontent.com/126190439/227604426-92ad1893-1d9e-4087-9397-bebda55478a6.png)  
+
+1. Once again **Hover** the **red squiggly line** and **click** the **light-bulp icon**  
+
+![image](https://user-images.githubusercontent.com/126190439/227604591-fa476ca2-6ea6-4abb-b3e4-7c7ea4595a15.png)  
+
+2. **Select** the **suggestions**  
+
+![image](https://user-images.githubusercontent.com/126190439/227604829-a6df123e-1e2d-451f-a26f-ac423bc35b81.png)  
+
+**Note**: _You should change the first **parameter** **helloWorld** to something meaningful like **message**_  
+
+Let's try something different
+
+![image](https://user-images.githubusercontent.com/126190439/227605613-e63fa858-df8e-4846-beb3-f51055c71ea0.png)  
+
+Notice the **red squiggly line** beneath the **ObjectPool** - this time instead of **hovering** and **selecting** the **icon** we'll use the **CTRL + .** hotkey. 
+
+1. **Place** your carret at the "word" with the **red squiggly line** underneath  
+
+![image](https://user-images.githubusercontent.com/126190439/227606019-766138ac-7bbf-4056-a34e-f52fa509b0eb.png)  
+
+2. Hit **CTRL + .**  
+
+![image](https://user-images.githubusercontent.com/126190439/227606111-7124914b-ecfe-4982-b830-13a15485faa6.png)  
+
+3. Oh, so we're missing a **using-directive** - hit **Enter**  
+
+![image](https://user-images.githubusercontent.com/126190439/227606283-ca35903f-535a-44e8-8888-9164593a62f2.png)  
+
+
+
+
+
+
