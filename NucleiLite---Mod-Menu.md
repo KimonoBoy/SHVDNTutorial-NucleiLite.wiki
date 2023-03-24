@@ -297,4 +297,4 @@ When working with third-party libraries, sometimes no documentation can be found
 
 1. Hold down **CTRL** and move your **cursor** over an **object type** and the **content** should now become like a **hyperlink**  
 
-![image](https://user-images.githubusercontent.com/126190439/227654477-c0177b40-9f57-4fcc-8937-0f4c809574a5.png)  
+![image](https://user-images.githubusercontent.com/126190439/227654536-91f7fca6-80d0-4ff4-bec2-b9ba0458c055.png)
