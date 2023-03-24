@@ -199,11 +199,12 @@ Every time we make changes to our **code** and we want to **update** the **game*
 ![image](https://user-images.githubusercontent.com/126190439/227011074-9f8f12dd-855f-465e-b9b5-a54a347e9475.png)  
 
 ## Visual Studio Tips and Tricks
-
-### Features
+In this section we'll cover a few things in **Visual Studio** that can increase our productivity and make our life much easier.  
 
 ### Post-Build Events
 Once you've builded your **script** the first time and **copied** all files from your **Debug** folder over to your **scripts** folder, you can set-up something called **Post-Build Events**. **Post-Build Events** are something that happens after a project is successfully compiled - what we'll use this for is to **Copy** our **.dll** file to our **scripts** folder automatically  
+
+**Note**: _Instead of building your **script** and **copying** the files over, you can also download the **LemonUI.SHVDN3.dll** directly and place it in your **scripts** folder manually. You can download it here [LemonUI](https://da.gta5-mods.com/tools/lemonui) or visit the **GitHub** page and download it from here [GitHub - LemonUI](https://github.com/LemonUIbyLemon/LemonUI)_  
 
 1. **Right-Click** your **Project** in **Visual Studio** and select **Properties**  
 
@@ -225,4 +226,4 @@ COPY "$(TargetPath)" "C:\Program Files (x86)\Steam\steamapps\common\Grand Theft 
 
 Now whenever you successfully **Build** your **Project** a **copy** of the compiled **.dll**-script is automatically **added** to your **scripts** folder.
 
- 
+### Features
