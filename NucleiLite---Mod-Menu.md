@@ -297,4 +297,10 @@ When working with third-party libraries, sometimes no documentation can be found
 
 1. Hold down **CTRL** and move your **cursor** over an **object type** and the **content** should now become like a **hyperlink**  
 
-![image](https://user-images.githubusercontent.com/126190439/227654536-91f7fca6-80d0-4ff4-bec2-b9ba0458c055.png)
+![image](https://user-images.githubusercontent.com/126190439/227654536-91f7fca6-80d0-4ff4-bec2-b9ba0458c055.png)  
+
+2. **Click** the **hyperlink** and you should be taken to a **decompiled** version where you can read the **code**  
+
+![image](https://user-images.githubusercontent.com/126190439/227654819-28c0543f-b920-4400-8132-0a4ff6f7d62b.png)  
+
+Here you can learn about each class and their methods
