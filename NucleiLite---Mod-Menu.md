@@ -229,9 +229,9 @@ Now whenever you successfully **Build** your **Project** a **copy** of the compi
 ### Features
 Here are some of the cool features of **Visual Studio** - I'll **update** this section from time to time  
 
-#### Quick Actions and Refactorings Icon (**light-bulp**)
+### Quick Actions and Refactorings Icon (**light-bulp**)
 
-##### Errors (**red squiggly lines**)
+#### Errors (**red squiggly lines**)
 Let's first have a look at how we can fix or correct current issues/errors 
 
 ![image](https://user-images.githubusercontent.com/126190439/227602435-346b2616-2d7a-43cb-a995-cfb4c358d597.png)  
@@ -290,8 +290,4 @@ Notice the **red squiggly line** beneath the **ObjectPool** - this time instead 
 
 ![image](https://user-images.githubusercontent.com/126190439/227606283-ca35903f-535a-44e8-8888-9164593a62f2.png)  
 
-
-
-
-
-
+Use this feature to your advantage, once you master it, you'll love it!  
