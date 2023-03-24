@@ -85,7 +85,7 @@
   * [Visual Studio Tips and Tricks](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#visual-studio-tips-and-tricks)  
     * [Post-Build Events](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#post-build-events)  
     * [Features](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#features)  
-      * [Quick Actions]()  
+      * [Quick Actions](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#quick-actions-and-refactorings-icon-light-bulp)  
       * [Documentation]()  
       * [Auto-Completion]()  
 
