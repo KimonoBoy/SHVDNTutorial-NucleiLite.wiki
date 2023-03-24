@@ -291,3 +291,10 @@ Notice the **red squiggly line** beneath the **ObjectPool** - this time instead 
 ![image](https://user-images.githubusercontent.com/126190439/227606283-ca35903f-535a-44e8-8888-9164593a62f2.png)  
 
 Use this feature to your advantage, once you master it, you'll love it!  
+
+### Documentation
+When working with third-party libraries, sometimes no documentation can be found, but hopefully (and luckily in our case) **LemonUI** is decently documented - we can **decompile** the different **object types** (like **classes**) and view their **content**  
+
+1. Hold down **CTRL** and move your **cursor** over an **object type** and the **content** should now become like a **hyperlink**  
+
+![image](https://user-images.githubusercontent.com/126190439/227654477-c0177b40-9f57-4fcc-8937-0f4c809574a5.png)  
