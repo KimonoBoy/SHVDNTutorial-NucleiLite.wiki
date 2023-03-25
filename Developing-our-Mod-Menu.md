@@ -608,4 +608,46 @@ The **NativeItem constructor** takes **two parameters**:
 
 **string description**: Representing an optional **description** of the **item** that will be **displayed** in a tooltip at the bottom of the **menu** when the **item** is **highlighted**. (In our case **Restores Player's Health and Armor**)  
 
-So when **AddFixPlayer()** is called, a new **NativeItem** instance is **created** with the name **Fix Player** and the description **Restores Player's Health and Armor**. This instance will be used as a **menu item** in the **playerMenu submenu**.
+So when **AddFixPlayer()** is called, a new **NativeItem** instance is **created** with the name **Fix Player** and the description **Restores Player's Health and Armor**. This instance will be used as a **menu item** in the **playerMenu submenu**.  
+
+There are **overloaded** **constructors** defined in the **NativeItem** **class** - an **overloaded** **constructor** is another **constructor** that **creates** the same **item** but with **different** **parameters** (**input**). If we go to the **Documentation** of the **NativeItem**, you'll notice there are three different **constructors**  
+
+```
+public NativeItem(string title)
+            : this(title, string.Empty, string.Empty)
+        {
+        }
+```
+
+This only takes a **Title** and leaves the **Description** and the **AltTitle** blank   
+
+```
+public NativeItem(string title, string description)
+            : this(title, description, string.Empty)
+        {
+        }
+```
+
+This is the one we're currently using. This takes a **Title** and a **Description** and leaves the **AltTitle** blank  
+
+```
+        public NativeItem(string title, string description, string altTitle)
+        {
+            //IL_0001: Unknown result type (might be due to invalid IL or missing references)
+            //IL_0006: Unknown result type (might be due to invalid IL or missing references)
+            //IL_000c: Unknown result type (might be due to invalid IL or missing references)
+            //IL_0011: Unknown result type (might be due to invalid IL or missing references)
+            //IL_0029: Unknown result type (might be due to invalid IL or missing references)
+            //IL_002e: Unknown result type (might be due to invalid IL or missing references)
+            //IL_0044: Unknown result type (might be due to invalid IL or missing references)
+            //IL_0061: Unknown result type (might be due to invalid IL or missing references)
+            this.title = new ScaledText(PointF.Empty, title, 0.345f);
+            Description = description;
+            this.altTitle = new ScaledText(PointF.Empty, altTitle, 0.345f);
+        }
+
+```
+
+This takes a **Title**, a **Description** and an **AltTitle** (**Title** to the right of the **Menu**)  
+
+You can learn more about **Overloaded** **Methods** and **Constructors** at [Constructor Overloading](https://www.geeksforgeeks.org/c-sharp-constructor-overloading/) - pretty much the same concept goes for **Methods**  
