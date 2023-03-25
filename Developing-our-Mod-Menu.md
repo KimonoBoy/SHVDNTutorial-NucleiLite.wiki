@@ -441,5 +441,45 @@ namespace NucleiLite
 2. **Build** and **Reload()** and **test** it  
 
 ### Code Breakdown - Simplified
+A few new things are going on here, and they might seem confusing, but let's give it a try  
+
+```C#
+        private void AddFixPlayer()
+        {
+            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+            itemFixPlayer.Activated += (sender, args) =>
+            {
+                Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+                Game.Player.Character.Armor = Game.Player.MaxArmor;
+            };
+            playerMenu.Add(itemFixPlayer);
+        }
+```
+
+We've defined a new **method** called **AddFixPlayer** that returns nothing
+
+```C#
+NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+```
+
+A **NativeItem** is **created** this item can be **activated** to perform a specific task we'll elaborate on that below  
+
+```C#
+itemFixPlayer.Activated += (sender, args) => { }
+```
+
+We call the **itemFixPlayer** defined just above - the **itemFixPlayer** has an **event** called **Activated**, this **event** is triggered when the user **activates** the item (typically by pressing **Enter**)  
+
+The ```(sender, args) => { }``` is called an **anonymous method** where the ```(sender, args)``` is the **arguments/parameters/inputs** passed in and the ```=> { }``` defines the **task** to be performed, where everything inside the ```{ }``` will be performed, in our case it looks like the following  
+
+```C#
+            itemFixPlayer.Activated += (sender, args) =>
+            {
+                Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+                Game.Player.Character.Armor = Game.Player.MaxArmor;
+            };
+```  
+
+So when the **itemFixPlayer** is **activated** (**Enter** pressed while the item is **Selected**) the **code** within the ```{ }``` is performed - **Setting Health to MaxHealth** and **Setting Armor to MaxArmor**  
 
 ### Code Breakdown - Advanced
