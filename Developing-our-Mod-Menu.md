@@ -486,4 +486,24 @@ The ```(sender, args) => { }``` is called an **anonymous method** where the ```(
 
 So when the **itemFixPlayer** is **activated** (**Enter** pressed while the item is **Selected**) the **code** within the ```{ }``` is performed - **Setting Health to MaxHealth** and **Setting Armor to MaxArmor** and finally a **message** is displayed to the user, informing them about their **Health and Armor** being **restored**  
 
+The above code would be the equivalent to the following  
+
+```C#
+        private void AddFixPlayer()
+        {
+            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+            itemFixPlayer.Activated += FixPlayer;
+            playerMenu.Add(itemFixPlayer);
+        }
+
+        private void FixPlayer(object sender, EventArgs e)
+        {
+            Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+            Game.Player.Character.Armor = Game.Player.MaxArmor;
+            Notification.Show("Health and Armor Restored!");
+        }
+```  
+
+So for now, the **anonymous method** might seem overwhelming, but you'll see in our **Spawn Vehicle Script** why this is way easier than defining **named Methods**  
+
 ### Code Breakdown - Advanced
