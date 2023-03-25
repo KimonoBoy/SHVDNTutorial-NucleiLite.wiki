@@ -315,7 +315,7 @@ Some find it easier to view the classes and their behavior in the **Object Brows
 
 ![image](https://user-images.githubusercontent.com/126190439/227655356-b13a92f6-3220-4e3c-83fb-1a7a8367a485.png)  
 
-### IntelliSense
+### IntelliCode
 IntelliSense suggests members and methods of a particular class or object as you type, along with their parameters and brief descriptions. This can help you write code faster and reduce errors by preventing you from having to remember exact syntax or spelling.
 
 To access IntelliSense in Visual Studio, you can start typing a method name or object and a list of possible members or methods will be displayed in a dropdown list. You can then select the desired member or method from the list, and Visual Studio will automatically complete the code for you, including any required parameters.
