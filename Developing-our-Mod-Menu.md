@@ -518,6 +518,12 @@ The above code would be the equivalent to the following
 
 So for now, the **anonymous method** might seem overwhelming, but you'll see in our **Spawn Vehicle Script** why this is way easier than defining **named Methods**  
 
+```C#
+playerMenu.Add(itemFixPlayer);
+```
+
+Finally, we **add** the new **NativeItem** to it's associated **menu** which is the **playerMenu** in our **case**  
+
 ### Code Breakdown - Advanced
 Let's dive a bit more into what an anonymous method is, and why it's a powerful tool, consider our code  
 
@@ -690,3 +696,9 @@ Inside the **code-block** ```{ }``` the **task** to **restore** the **Player's H
     Notification.Show("Health and Armor Restored!");
 };
 ```
+
+```C#
+playerMenu.Add(itemFixPlayer);
+```
+
+Finally, we **add** the new **NativeItem** to it's associated **menu** which is the **playerMenu** in our **case**  
