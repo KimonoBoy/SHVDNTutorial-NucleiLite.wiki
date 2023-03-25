@@ -217,3 +217,5 @@ private void OnTick(object sender, EventArgs e)
 The **menuPool.Process()** line is called within the OnTick method. This line calls the Process method of the ObjectPool named "menuPool". The Process method updates all of the objects contained in the ObjectPool, including the NativeMenu that was added earlier in the code.
 
 By calling the Process method of the menuPool within the Tick event handler, the menu is updated every game tick. This allows the menu to be responsive and up-to-date with the game state. Overall, using the Tick event and the Process method of the ObjectPool allows for efficient and reliable updating of the menu and its contents.
+
+You can learn more about the **ObjectPool** the **NativeMenu** and any other **objects** associated with **LemonUI** by inspecting the **code** - if you don't know how to, have a look at [Documentation](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#documentation)  
