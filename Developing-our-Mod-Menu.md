@@ -702,3 +702,6 @@ playerMenu.Add(itemFixPlayer);
 ```
 
 Finally, we **add** the new **NativeItem** to it's associated **menu** which is the **playerMenu** in our **case**  
+
+### Conclusion
+We've implemented the **Fix Player Script** we've **created** earlier into our **Menu** - we can now **Restore Health and Armor** simply by selecting the **item** from our **Menu** 
