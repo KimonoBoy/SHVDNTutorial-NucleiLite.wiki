@@ -322,7 +322,7 @@ playerMenu.Add(checkBoxInvincible);
 At last, we **add** the **checkBoxInvincible**-item to our **Player Menu**  
 
 ## Code Breakdown - Advanced
-There is not really much information to give about this code in the **advanced** section that we didn't cover in the **simpliefied** section - so we're just further going to understand the **string-interpolation** part  
+There is not really much information to give about this code in the **advanced** section that we didn't cover in the **simplified** section - so we're just further going to understand the **string-interpolation** part  
 
 ```C#
 Notification.Show($"Invincible: {Game.Player.Character.IsInvincible}");
@@ -341,6 +341,9 @@ String interpolation is easier to read and write than concatenating strings. In 
 
 ![image](https://user-images.githubusercontent.com/126190439/227732544-199b0f58-4855-4076-8b0b-62a9160b3b8e.png)  
 
+You can learn more about it here [String Interpolation](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated)  
+
 In summary, string interpolation is a more concise and readable way to construct dynamic strings in C# than concatenating strings. It also helps prevent errors and injection attacks, making it a safer option.
 
 ## Conclusion  
+We've **implemented** our **Invincible**-script to our **Menu** - we can now set the **Character** **Invincible** or **Not** depending on the **checked**-state of our **NativeCheckboxItem** called **checkBoxInvincible**  
