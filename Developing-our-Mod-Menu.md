@@ -163,3 +163,35 @@ In order for our **menu** to be updated and represented properly, we **Process**
 The **F5**-key **Toggles** our **mainMenu** **on** and **off**  
 
 ### Code Breakdown - Advanced
+Let's understand what's going on here  
+
+```C#
+using LemonUI;
+using LemonUI.Menus;
+```  
+
+These **using-directives** allows us to work with the **LemonUI**-framework.  
+
+```C#
+ObjectPool menuPool = new ObjectPool();
+```  
+
+An **ObjectPool** is a **container** for a **group of objects** that can be easily **added** or **removed**. In this code, the **ObjectPool** is being **initialized**  
+
+You can learn more about instantiation (**Creating new**) at [Instance Constructors](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/instance-constructors)  
+
+This **ObjectPool** will be used to manage the **NativeMenu** objects that we'll **create**.  
+
+```C#
+NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
+```  
+
+A **NativeMenu** is the **menu** that is displayed on the player's screen.  
+
+This **initializes** a new **NativeMenu** object named **mainMenu** with a **title** of "NucleiLite" and a **subtitle** of "Main Menu". This menu will be added to the **ObjectPool** with the following  
+
+```C#
+menuPool.Add(mainMenu);
+```  
+
+This adds the mainMenu to the ObjectPool so that it can be easily managed and updated. Overall, the initialization of the ObjectPool and NativeMenu allows for the creation of a customizable menu that can be easily updated and displayed on the player's screen.
