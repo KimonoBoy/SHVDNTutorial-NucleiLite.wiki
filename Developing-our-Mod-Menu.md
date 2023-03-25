@@ -170,28 +170,39 @@ using LemonUI;
 using LemonUI.Menus;
 ```  
 
+```C#
+namespace NucleiLite
+```
+
+In C#, a namespace is a way to organize related code elements and to prevent naming conflicts. The namespace statement declares a scope that contains a set of related C# objects. In this code, the namespace statement is used to group all the classes, methods, and properties within a single namespace named "NucleiLite".
+
+The namespace declaration at the top of the code tells the C# compiler that all the classes and methods within the code belong to the NucleiLite namespace. This is done to ensure that any class or method defined within the namespace is unique and does not conflict with other namespaces or objects defined elsewhere in the program.
+
+Using namespaces also allows developers to organize their code in a more logical and structured way, making it easier to find and understand the different parts of the program.
+
 These **using-directives** allows us to work with the **LemonUI**-framework.  
 
 ```C#
 ObjectPool menuPool = new ObjectPool();
 ```  
 
-An **ObjectPool** is a **container** for a **group of objects** that can be easily **added** or **removed**. In this code, the **ObjectPool** is being **initialized**  
+The ObjectPool class is used to manage the NativeMenu object that is created later in the code. The ObjectPool is a container that holds references to one or more objects that can be added to or removed from the pool as needed. The pool is used to efficiently manage the memory used by the objects and to provide a central location for accessing and manipulating them.  
+
+This above code creates a new instance of the ObjectPool class named "menuPool". Once the ObjectPool is initialized, it can be used to manage any number of objects, including the NativeMenu that is created later in the code.
 
 You can learn more about instantiation (**Creating new**) at [Instance Constructors](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/instance-constructors)  
-
-This **ObjectPool** will be used to manage the **NativeMenu** objects that we'll **create**.  
 
 ```C#
 NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
 ```  
 
-A **NativeMenu** is the **menu** that is displayed on the player's screen.  
+A new NativeMenu object is created called "mainMenu" with a title of "NucleiLite" and a subtitle of "Main Menu". The NativeMenu is an object that can be displayed on the player's screen and can contain a variety of different menu items.
 
-This **initializes** a new **NativeMenu** object named **mainMenu** with a **title** of "NucleiLite" and a **subtitle** of "Main Menu". This menu will be added to the **ObjectPool** with the following  
 
 ```C#
 menuPool.Add(mainMenu);
 ```  
 
-This adds the mainMenu to the ObjectPool so that it can be easily managed and updated. Overall, the initialization of the ObjectPool and NativeMenu allows for the creation of a customizable menu that can be easily updated and displayed on the player's screen.
+Once the NativeMenu is created, it is added to the ObjectPool so that it can be easily managed and updated. The above code **adds** the mainMenu object to the ObjectPool named "menuPool". By adding the NativeMenu to the ObjectPool, the menu can be easily accessed and updated by the code. This allows for a more efficient and organized approach to managing the menu and its contents.
+
+Overall, creating a NativeMenu and adding it to the ObjectPool allows for the creation of a customizable menu that can be easily managed and updated.
