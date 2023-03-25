@@ -239,4 +239,81 @@ namespace NucleiLite
 
 ![image](https://user-images.githubusercontent.com/126190439/227730478-9ef2a6f1-ac56-4320-83e7-90facd0185f7.png)  
 
-  
+## Code Breakdown - Simplified
+Let's break our implementation down  
+
+```C#
+            // Invincible
+            NativeCheckboxItem checkBoxInvincible = new NativeCheckboxItem("Invincible", "Your character can no longer die.");
+            checkBoxInvincible.CheckboxChanged += (sender, args) =>
+            {
+                Game.Player.Character.IsInvincible = checkBoxInvincible.Checked;
+                Notification.Show($"Invincible: {Game.Player.Character.IsInvincible}");
+            };
+            playerMenu.Add(checkBoxInvincible);
+```
+
+```C#
+NativeCheckboxItem checkBoxInvincible = new NativeCheckboxItem("Invincible", "Your character can no longer die.");
+```
+
+We **create** a new **NativeCheckboxItem** which is part of the **LemonUI**-library. We give it a **Title** and a **Description**  
+
+```C#
+checkBoxInvincible.CheckboxChanged += (sender, args) =>
+````
+
+Like we did with our **itemFixPlayer**-script we assign an **anonymous method** to our **CheckboxChanged**-event. This **event** is a part of the **NativeCheckboxItem** and is **called** everytime the **checkBoxInvincible** changes its **checked**-state  
+
+```
+            {
+                Game.Player.Character.IsInvincible = checkBoxInvincible.Checked;
+                Notification.Show($"Invincible: {Game.Player.Character.IsInvincible}");
+            };
+```  
+
+We then set the **Game.Player.Character.IsInvincible** to the same value as the **checkBoxInvincible.Checked**-state is. So if the **checkbox** is **checked** the **IsInvincible** becomes **true** and if its **unchecked** it becomes **false**, we also call the **Notification.Show()**-method to display to the user the **current**-state of the **IsInvincible**  
+
+There is also something new going on in our **Notification.Show()**-method, that is this part  
+
+```C#
+$"Invincible: {Game.Player.Character.IsInvincible}"
+```  
+
+This is called **string-interpolation** - look at the **advanced** section for a better understanding, for now just now that this is the equivalent of saying the following  
+
+```C#
+Notification.Show("IsInvincible: " + Game.Player.Character.IsInvincible.ToString());
+```
+
+But it's much more easy to read. **string-interpolation** is defined by the **$**-sign infront of the **string** you want to **interpolate** - to give you a better idea of the power of this, consider the below code  
+
+```C#
+string firstName = "Kimono";
+string lastName = "Boy";
+int age = 25;
+bool hasPets = true;
+
+Notification.Show("First Name: " + firstName + "\nLast Name: " + lastName + "\nAge: " + age.ToString() + "\nHas Pets?: " + hasPets.ToString());
+```
+
+![image](https://user-images.githubusercontent.com/126190439/227732023-437a31a7-bc35-4b9d-b3d0-f109cf16feb2.png)  
+
+With **string-interpolation** we can get the same result, but with a much simpler code  
+
+```C#
+string firstName = "Kimono";
+string lastName = "Boy";
+int age = 25;
+bool hasPets = true;
+
+Notification.Show($"First Name: {firstName}\nLast Name: {lastName}\nAge: {age}\nHas Pets?: {hasPets}");
+```
+
+![image](https://user-images.githubusercontent.com/126190439/227732091-db58f80a-65ec-487b-83f0-cdccda93c6f0.png)  
+
+**Note**: _"\n" is an escape character and is how we write **new lines**_  
+
+## Code Breakdown - Advanced
+
+## Conclusion  
