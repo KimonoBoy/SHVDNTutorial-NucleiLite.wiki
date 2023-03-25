@@ -655,3 +655,28 @@ This is the one we're currently using. This takes a **Title** and a **Descriptio
 This takes a **Title**, a **Description** and an **AltTitle** (**Title** to the right of the **Menu**)  
 
 You can learn more about **Overloaded** **Methods** and **Constructors** at [Constructor Overloading](https://www.geeksforgeeks.org/c-sharp-constructor-overloading/) - pretty much the same concept goes for **Methods**  
+
+```C#
+itemFixPlayer.Activated += (sender, args) =>
+{
+    Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+    Game.Player.Character.Armor = Game.Player.MaxArmor;
+    Notification.Show("Health and Armor Restored!");
+};
+```  
+
+After **creating** the **itemFixPlayer** instance, we use that **variable** and **add** an **event handler** for the **item's Activated event** using the **+=** operator. The **Activated event** is raised when the user **selects** the **item** and hits **Enter** in the **menu**.  
+
+The **event handler** is defined using a **lambda expression**, which is a concise way of defining an **anonymous method**. The **lambda expression** takes **two parameters** (**inputs**), **sender** and **args**, the **sender** represents the **object** that **raised** the **event** and the **args** parameter represents any additional information or data related to the event that is being raised.  
+
+You can learn more about **Lambda Expressions** at [Lambda Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions) and more about **Anonymous Methods** at [Anonymous Methods](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/delegates-with-named-vs-anonymous-methods)  
+
+Inside the **code-block** ```{ }``` the **task** to **restore** the **Player's Health and Armor** is defined  
+
+```C#
+{
+    Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+    Game.Player.Character.Armor = Game.Player.MaxArmor;
+    Notification.Show("Health and Armor Restored!");
+};
+```
