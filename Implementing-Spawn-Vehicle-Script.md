@@ -90,7 +90,7 @@ namespace NucleiLite
         {
             foreach(VehicleHash vehicleHash in Enum.GetValues(typeof(VehicleHash)))
             {
-                var itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a: {vehicleHash} right in front of you!");
+                var itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a {vehicleHash} right in front of you!");
                 itemSpawnVehicle.Activated += (sender, args) =>
                 {
                     var character = Game.Player.Character;
@@ -140,3 +140,13 @@ namespace NucleiLite
 2. **Build** and **Reload()**  
 
 3. Go to your **Vehicle Spawner Menu** and **select** any **Vehicle** and hit **Enter**  
+
+![image](https://user-images.githubusercontent.com/126190439/227743254-80e71839-c784-4bed-abee-3d76eedce3bf.png)  
+
+**Note**: _The Spawner Menu in the game features all the vehicles available, making it a cumbersome task to locate your preferred vehicle. However, this is a deliberate decision to maintain the simplicity of NucleiLite's code. To discover ways to alleviate this issue, refer to the [Nuclei - Wiki](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki)_  
+
+## Code Breakdown - Simplified
+
+## Code Breakdown - Advanced
+
+## Conclusion
