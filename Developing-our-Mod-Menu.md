@@ -206,3 +206,14 @@ menuPool.Add(mainMenu);
 Once the NativeMenu is created, it is added to the ObjectPool so that it can be easily managed and updated. The above code **adds** the mainMenu object to the ObjectPool named "menuPool". By adding the NativeMenu to the ObjectPool, the menu can be easily accessed and updated by the code. This allows for a more efficient and organized approach to managing the menu and its contents.
 
 Overall, creating a NativeMenu and adding it to the ObjectPool allows for the creation of a customizable menu that can be easily managed and updated.
+
+```C#
+private void OnTick(object sender, EventArgs e)
+{
+    menuPool.Process();
+}
+```  
+
+The **menuPool.Process()** line is called within the OnTick method. This line calls the Process method of the ObjectPool named "menuPool". The Process method updates all of the objects contained in the ObjectPool, including the NativeMenu that was added earlier in the code.
+
+By calling the Process method of the menuPool within the Tick event handler, the menu is updated every game tick. This allows the menu to be responsive and up-to-date with the game state. Overall, using the Tick event and the Process method of the ObjectPool allows for efficient and reliable updating of the menu and its contents.
