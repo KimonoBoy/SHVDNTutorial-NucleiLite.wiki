@@ -612,7 +612,7 @@ So when **AddFixPlayer()** is called, a new **NativeItem** instance is **created
 
 There are **overloaded** **constructors** defined in the **NativeItem** **class** - an **overloaded** **constructor** is another **constructor** that **creates** the same **item** but with **different** **parameters** (**input**). If we go to the **Documentation** of the **NativeItem**, you'll notice there are three different **constructors**  
 
-```
+```C#
 public NativeItem(string title)
             : this(title, string.Empty, string.Empty)
         {
@@ -621,7 +621,7 @@ public NativeItem(string title)
 
 This only takes a **Title** and leaves the **Description** and the **AltTitle** blank   
 
-```
+```C#
 public NativeItem(string title, string description)
             : this(title, description, string.Empty)
         {
@@ -630,7 +630,7 @@ public NativeItem(string title, string description)
 
 This is the one we're currently using. This takes a **Title** and a **Description** and leaves the **AltTitle** blank  
 
-```
+```C#
         public NativeItem(string title, string description, string altTitle)
         {
             //IL_0001: Unknown result type (might be due to invalid IL or missing references)
