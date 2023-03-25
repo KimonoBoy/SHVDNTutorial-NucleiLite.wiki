@@ -178,7 +178,9 @@ The namespace declaration at the top of the code tells the C# compiler that all 
 
 Using namespaces also allows developers to organize their code in a more logical and structured way, making it easier to find and understand the different parts of the program.
 
-These **using-directives** allows us to work with the **LemonUI**-framework.  
+These **using-directives** allows us to work with the **LemonUI**-framework. 
+
+Once again, you can learn more about [namespaces and using-directives](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/namespaces)  
 
 ```C#
 ObjectPool menuPool = new ObjectPool();
