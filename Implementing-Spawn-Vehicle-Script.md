@@ -146,6 +146,41 @@ namespace NucleiLite
 **Note**: _The Spawner Menu in the game features all the vehicles available, making it a cumbersome task to locate your preferred vehicle. However, this is a deliberate decision to maintain the simplicity of NucleiLite's code. To discover ways to alleviate this issue, refer to the [Nuclei - Wiki](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki)_  
 
 ## Code Breakdown - Simplified
+Just like in our **scripting**-section, the **Spawn Vehicle Menu** is a bit more **complicated** than what we've **created** so far, but I believe in you!
+
+```C#
+        private void CreateVehicleSpawnerMenu()
+        {
+            foreach(VehicleHash vehicleHash in Enum.GetValues(typeof(VehicleHash)))
+            {
+                var itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a {vehicleHash} right in front of you!");
+                itemSpawnVehicle.Activated += (sender, args) =>
+                {
+                    var character = Game.Player.Character;
+
+                    var vehicleModel = new Model(vehicleHash);
+                    vehicleModel.Request();
+
+                    var vehicle = World.CreateVehicle(vehicleModel, character.Position + character.ForwardVector * 3.0f, character.Heading + 90.0f);
+
+                    vehicleModel.MarkAsNoLongerNeeded();
+
+                    Notification.Show($"Vehicle: {Vehicle.GetModelDisplayName(vehicleModel)} has been spawned!");
+                };
+                vehicleSpawnerMenu.Add(itemSpawnVehicle);
+            }
+        }
+```  
+
+Inside our **CreateVehicleSpawnerMenu()**-method we define a **loop** - we've glanced at **loops** in the **Give All Weapons Script**-simplified version and covered it somewhat more in-depth in the advanced section, however have a look at the below  
+
+```C#
+foreach(VehicleHash vehicleHash in Enum.GetValues(typeof(VehicleHash)))
+```
+
+Let's try to phrase it in a simple and human-readable manner: Take all **VehicleHashes** in the **collection** of all **VehicleHashes** and go through them one by one, for-each one you find do the following:  
+
+**Create** a new **NativeItem** with the **Title** of the **VehicleHash** (e.g. **Annihilator**), give it a **Description** that matches the **VehicleHash**, set an **activated**-event for-each of them, when this **event** is triggered **create** a new **model** from the **vehicleHash**, from the **model** **create** the **Vehicle** by the **World.CreateVehicle()**-method **three** units away from the **Player** with the **Vehicle** facing with the **driver-seat** towards the **Player**, once spawned **clear** the **vehicleModel** from **resources**, finally **display** a **message** to the **Player** about the **Vehicle** being **spawned**, then **add** the **itemSpawnVehicle** to the **vehicleSpawnerMenu**  
 
 ## Code Breakdown - Advanced
 
