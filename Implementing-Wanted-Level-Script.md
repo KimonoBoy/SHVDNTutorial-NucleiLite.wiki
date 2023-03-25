@@ -109,3 +109,8 @@ namespace NucleiLite
 
 ![image](https://user-images.githubusercontent.com/126190439/227733041-17e11279-a540-4eb9-b3e1-3898941e2258.png)  
  
+## Code Breakdown - Simplified
+
+## Code Breakdown - Advanced
+
+## Conclusion
