@@ -314,3 +314,52 @@ Some find it easier to view the classes and their behavior in the **Object Brows
 2. An **Object Browser** appears to the left - **Select** the **Library** and then you can **browse** each **class**  
 
 ![image](https://user-images.githubusercontent.com/126190439/227655356-b13a92f6-3220-4e3c-83fb-1a7a8367a485.png)  
+
+### IntelliSense
+IntelliSense suggests members and methods of a particular class or object as you type, along with their parameters and brief descriptions. This can help you write code faster and reduce errors by preventing you from having to remember exact syntax or spelling.
+
+To access IntelliSense in Visual Studio, you can start typing a method name or object and a list of possible members or methods will be displayed in a dropdown list. You can then select the desired member or method from the list, and Visual Studio will automatically complete the code for you, including any required parameters.
+
+IntelliSense is a powerful tool for developers that can save a lot of time and help ensure that code is written correctly.
+
+See the **Examples** below  
+
+#### Code Completion
+In the below **image** i've added three **menus** to our **menuPool** as I enter a new line, **Visual Studio** knows that I have four **menus** and since I've added the other three it automatically suggests to add the fourth  
+
+![image](https://user-images.githubusercontent.com/126190439/227727259-71165c7f-0da1-4b49-8bad-d6330c77406d.png)  
+
+Use the **Tab** on your **KeyBoard** to insert the entire line of code.  
+
+#### Code Suggestions
+As you begin to **type** in **Visual Studio**, the **IDE** will pop-up a small **menu** with available **methods, classes, w/e** you might need see the example below  
+
+![image](https://user-images.githubusercontent.com/126190439/227727369-af94c7be-dbad-472e-b63d-5fa9d2df51ed.png)  
+
+Here you can see all the valid **methods** associated with that **object** - in this case all the valid **methods, properties, events, etc** associated with the **ObjectPool** class  
+
+You can **specify** what type you're looking for, e.g. does the **lightning-bolt** represent **events** - if you select it, all the valid **events** of that **object** is displayed  
+
+![image](https://user-images.githubusercontent.com/126190439/227727467-f2474cbc-9cc9-41b8-bfe2-531638dc706e.png)  
+
+You can also see information about each subject - what it returns, what parameter it expects, what it does, etc  
+
+![image](https://user-images.githubusercontent.com/126190439/227727567-e59fdc94-0aaf-4aba-86a2-1656b25241b9.png)  
+
+By clicking the **up** and **down** arrow you can specify which **overloaded** **method** you wish to use  
+
+![image](https://user-images.githubusercontent.com/126190439/227727655-1d0d5d51-b7e0-4d1f-a37d-e0a47428f427.png)  
+
+![image](https://user-images.githubusercontent.com/126190439/227727674-6dc0faa7-6754-4175-9907-ea074a636583.png)  
+
+You'll even see what **parameter** (**input**) you're currently working on  
+
+![image](https://user-images.githubusercontent.com/126190439/227727723-a4f07110-91c8-4c5e-b9aa-8ec1e44b1f41.png)  
+
+If you're using something that does not have a **Documentation**-implementation, you can still get a hint from the **return**-type as to what input is expected  
+
+![image](https://user-images.githubusercontent.com/126190439/227727812-4e613708-e668-49ca-8ba2-9d143ba4d9d8.png)  
+
+The above takes a **string**-message and a **float**-posX and **float**-posY, probably indicating where on the **screen** to **display** this message.
+
+
