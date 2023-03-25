@@ -118,10 +118,6 @@ So when the **itemFixPlayer** is **activated** (**Enter** pressed while the item
 The above code would be the equivalent to the following  
 
 ```C#
-            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
-            itemFixPlayer.Activated += FixPlayer;
-            playerMenu.Add(itemFixPlayer);
-
         private void FixPlayer(object sender, EventArgs e)
         {
             Game.Player.Character.Health = Game.Player.Character.MaxHealth;
@@ -129,6 +125,12 @@ The above code would be the equivalent to the following
             Notification.Show("Health and Armor Restored!");
         }
 ```  
+
+Creating the **event**-method and then **assigning** the **.activated** to that **method** instead, like so    
+
+```C#
+itemFixPlayer.Activated += FixPlayer;
+```
 
 So for now, the **anonymous method** might seem overwhelming, but you'll see in our **Spawn Vehicle Script** why this is way easier than defining **named Methods**  
 
@@ -160,14 +162,6 @@ namespace NucleiLite
 
         public Main()
         {
-            CreateMenus();
-
-            KeyDown += OnKeyDown;
-            Tick += OnTick;
-        }
-
-        private void CreateMenus()
-        {
             mainMenu.AddSubMenu(playerMenu);
             mainMenu.AddSubMenu(vehicleSpawnerMenu);
             mainMenu.AddSubMenu(weaponsMenu);
@@ -176,6 +170,18 @@ namespace NucleiLite
             menuPool.Add(playerMenu);
             menuPool.Add(vehicleSpawnerMenu);
             menuPool.Add(weaponsMenu);
+
+            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+            itemFixPlayer.Activated += (sender, args) =>
+            {
+                Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+                Game.Player.Character.Armor = Game.Player.MaxArmor;
+                Notification.Show("Health and Armor Restored!");
+            };
+            playerMenu.Add(itemFixPlayer);
+
+            KeyDown += OnKeyDown;
+            Tick += OnTick;
         }
 
         private void OnTick(object sender, EventArgs e)
