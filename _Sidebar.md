@@ -93,6 +93,8 @@
 * [Creating a Menu using LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu#creating-our-menu-using-lemonui)  
   * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu#code-breakdown---simplified)  
   * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu#code-breakdown---advanced)  
+  * [Creating Sub Menus](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu#creating-submenus)  
+    * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu#code-breakdown---simplified-1)  
   * [Implementing Fix Player Script]()
     * [The Code]()  
       * [Breakdown]()  
