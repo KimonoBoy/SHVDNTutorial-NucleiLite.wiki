@@ -313,6 +313,7 @@ Notification.Show($"First Name: {firstName}\nLast Name: {lastName}\nAge: {age}\n
 ![image](https://user-images.githubusercontent.com/126190439/227732091-db58f80a-65ec-487b-83f0-cdccda93c6f0.png)  
 
 **Note**: _"\n" is an escape character and is how we write **new lines**_  
+**Also Note**: _This is with 4 variables only. Imagine larger messages or writing information to a file._  
 
 ## Code Breakdown - Advanced
 
