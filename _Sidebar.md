@@ -102,7 +102,7 @@
     * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Fix-Player-Script#code-breakdown---simplified)  
     * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Fix-Player-Script#code-breakdown---advanced)  
     * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Fix-Player-Script#conclusion)  
-  * [Implementing Invincible Script]()
+  * [Implementing Invincible Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Invincible-Script)
     * [The Code]()  
     * [Code Breakdown - Simplified]()  
     * [Code Breakdown - Advanced]()  
