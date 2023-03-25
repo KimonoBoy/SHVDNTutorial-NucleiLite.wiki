@@ -182,6 +182,8 @@ Let's try to phrase it in a simple and human-readable manner: Take all **Vehicle
 
 **Create** a new **NativeItem** with the **Title** of the **VehicleHash** (e.g. **Annihilator**), give it a **Description** that matches the **VehicleHash**, set an **activated**-event for-each of them, when this **event** is triggered **create** a new **model** from the **vehicleHash**, from the **model** **create** the **Vehicle** by the **World.CreateVehicle()**-method **three** units away from the **Player** with the **Vehicle** facing with the **driver-seat** towards the **Player**, once spawned **clear** the **vehicleModel** from **resources**, finally **display** a **message** to the **Player** about the **Vehicle** being **spawned**, then **add** the **itemSpawnVehicle** to the **vehicleSpawnerMenu**  
 
+See the **Advanced**-section for further information  
+
 ## Code Breakdown - Advanced
 
 ## Conclusion
