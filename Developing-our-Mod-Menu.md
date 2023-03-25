@@ -602,9 +602,13 @@ NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Healt
 
 This line **creates** a new **instance of** the **NativeItem** class, which represents an **item** in a **LemonUI Menu**. This instance is named **itemFixPlayer**.
 
-The **NativeItem constructor** takes **two parameters**:
+The **NativeItem constructor** we're using takes **two parameters**:
 
-**string "title"**: Representing the **text** that will be **displayed** for the **item* in the **menu**. (In our case **Fix Player**)  
+```C#
+public NativeItem(string title, string description)
+```
+
+**string title**: Representing the **text** that will be **displayed** for the **item* in the **menu**. (In our case **Fix Player**)  
 
 **string description**: Representing an optional **description** of the **item** that will be **displayed** in a tooltip at the bottom of the **menu** when the **item** is **highlighted**. (In our case **Restores Player's Health and Armor**)  
 
