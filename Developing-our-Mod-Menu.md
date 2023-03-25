@@ -414,12 +414,11 @@ namespace NucleiLite
             menuPool.Add(mainMenu);
             menuPool.Add(playerMenu);
             menuPool.Add(vehicleSpawnerMenu);
-            menuPool.Add(weaponsMenu);  
+            menuPool.Add(weaponsMenu);
 
-            AddFixPlayerItem();
+            AddFixPlayer();
         }
-
-        private void AddFixPlayerItem()
+        private void AddFixPlayer()
         {
             NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
             itemFixPlayer.Activated += (sender, args) =>
@@ -448,3 +447,9 @@ namespace NucleiLite
     }
 }
 ```
+
+2. **Build** and **Reload()** and **test** it  
+
+### Code Breakdown - Simplified
+
+### Code Breakdown - Advanced
