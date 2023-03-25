@@ -79,7 +79,6 @@ namespace NucleiLite
             if (e.KeyCode == Keys.F5)
             {
                 mainMenu.Visible = !mainMenu.Visible;
-                
             }
         }
     }
@@ -155,7 +154,6 @@ In order for our **menu** to be updated and represented properly, we **Process**
             if (e.KeyCode == Keys.F5)
             {
                 mainMenu.Visible = !mainMenu.Visible;
-                
             }
         }
 ```
@@ -267,9 +265,6 @@ namespace NucleiLite
             if (e.KeyCode == Keys.F5)
             {
                 mainMenu.Visible = !mainMenu.Visible;
-
-                GTA.UI.Notification.Show($"Now: {mainMenu.Visible}");
-                
             }
         }
     }
@@ -363,9 +358,6 @@ namespace NucleiLite
             if (e.KeyCode == Keys.F5)
             {
                 mainMenu.Visible = !mainMenu.Visible;
-
-                GTA.UI.Notification.Show($"Now: {mainMenu.Visible}");
-                
             }
         }
     }
@@ -439,9 +431,6 @@ namespace NucleiLite
             if (e.KeyCode == Keys.F5)
             {
                 mainMenu.Visible = !mainMenu.Visible;
-
-                GTA.UI.Notification.Show($"Now: {mainMenu.Visible}");
-                
             }
         }
     }
