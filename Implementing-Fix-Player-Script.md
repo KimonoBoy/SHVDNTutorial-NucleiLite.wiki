@@ -70,85 +70,10 @@ namespace NucleiLite
 
 ![image](https://user-images.githubusercontent.com/126190439/227717094-c84b9748-c9d2-472b-ad57-f19079a8db91.png)  
 
-Alright, before we continue, our code is becoming cluttered, let's clean it up  
-
-1. **Copy** and **Paste** the below code  
-
-```C#
-using System;
-using System.Windows.Forms;
-using GTA;
-using LemonUI;
-using LemonUI.Menus;
-
-namespace NucleiLite
-{
-    public class Main : Script
-    {
-        ObjectPool menuPool = new ObjectPool();
-        NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
-        NativeMenu playerMenu = new NativeMenu("NucleiLite", "Player Menu");
-        NativeMenu vehicleSpawnerMenu = new NativeMenu("NucleiLite", "Vehicle Spawner Menu");
-        NativeMenu weaponsMenu = new NativeMenu("NucleiLite", "Weapons Menu");
-
-        public Main()
-        {
-            CreateMenus();
-
-            KeyDown += OnKeyDown;
-            Tick += OnTick;
-        }
-
-        private void CreateMenus()
-        {
-            mainMenu.AddSubMenu(playerMenu);
-            mainMenu.AddSubMenu(vehicleSpawnerMenu);
-            mainMenu.AddSubMenu(weaponsMenu);
-
-            menuPool.Add(mainMenu);
-            menuPool.Add(playerMenu);
-            menuPool.Add(vehicleSpawnerMenu);
-            menuPool.Add(weaponsMenu);
-
-            AddFixPlayer();
-        }
-
-        private void AddFixPlayer()
-        {
-            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
-            itemFixPlayer.Activated += (sender, args) =>
-            {
-                Game.Player.Character.Health = Game.Player.Character.MaxHealth;
-                Game.Player.Character.Armor = Game.Player.MaxArmor;
-                Notification.Show("Health and Armor Restored!");
-            };
-            playerMenu.Add(itemFixPlayer);
-        }
-
-        private void OnTick(object sender, EventArgs e)
-        {
-            menuPool.Process();
-        }
-
-        private void OnKeyDown(object sender, KeyEventArgs e)
-        {
-            if (e.KeyCode == Keys.F5)
-            {
-                mainMenu.Visible = !mainMenu.Visible;
-            }
-        }
-    }
-}
-```
-
-2. **Build** and **Reload()** and **test** it  
-
 ### Code Breakdown - Simplified
 A few new things are going on here, and they might seem confusing, but let's give it a try  
 
 ```C#
-        private void AddFixPlayer()
-        {
             NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
             itemFixPlayer.Activated += (sender, args) =>
             {
@@ -157,10 +82,7 @@ A few new things are going on here, and they might seem confusing, but let's giv
                 Notification.Show("Health and Armor Restored!");
             };
             playerMenu.Add(itemFixPlayer);
-        }
 ```
-
-We've defined a new **method** called **AddFixPlayer** that returns nothing
 
 ```C#
 NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
@@ -196,12 +118,9 @@ So when the **itemFixPlayer** is **activated** (**Enter** pressed while the item
 The above code would be the equivalent to the following  
 
 ```C#
-        private void AddFixPlayer()
-        {
             NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
             itemFixPlayer.Activated += FixPlayer;
             playerMenu.Add(itemFixPlayer);
-        }
 
         private void FixPlayer(object sender, EventArgs e)
         {
@@ -257,20 +176,6 @@ namespace NucleiLite
             menuPool.Add(playerMenu);
             menuPool.Add(vehicleSpawnerMenu);
             menuPool.Add(weaponsMenu);
-
-            AddFixPlayer();
-        }
-
-        private void AddFixPlayer()
-        {
-            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
-            itemFixPlayer.Activated += (sender, args) =>
-            {
-                Game.Player.Character.Health = Game.Player.Character.MaxHealth;
-                Game.Player.Character.Armor = Game.Player.MaxArmor;
-                Notification.Show("Health and Armor Restored!");
-            };
-            playerMenu.Add(itemFixPlayer);
         }
 
         private void OnTick(object sender, EventArgs e)
@@ -289,11 +194,9 @@ namespace NucleiLite
 }
 ```  
 
-Let's breakdown the **AddFixPlayer()** method  
+Let's break down the new changes  
 
 ```C#
-private void AddFixPlayer()
-{
     NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
     itemFixPlayer.Activated += (sender, args) =>
     {
@@ -302,10 +205,9 @@ private void AddFixPlayer()
         Notification.Show("Health and Armor Restored!");
     };
     playerMenu.Add(itemFixPlayer);
-}
 ```  
 
-The **AddFixPlayer()** **method** adds a new item to the **playerMenu submenu** that will **restore** the **player's health** and **armor** when **activated**. Here's what it does in more detail  
+This **adds** a new **item** to the **playerMenu submenu** that will **restore** the **player's health** and **armor** when **activated**. Here's what it does in more detail  
 
 ```C#
 NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
@@ -322,8 +224,6 @@ public NativeItem(string title, string description)
 **string title**: Representing the **text** that will be **displayed** for the **item* in the **menu**. (In our case **Fix Player**)  
 
 **string description**: Representing an optional **description** of the **item** that will be **displayed** in a tooltip at the bottom of the **menu** when the **item** is **highlighted**. (In our case **Restores Player's Health and Armor**)  
-
-So when **AddFixPlayer()** is called, a new **NativeItem** instance is **created** with the name **Fix Player** and the description **Restores Player's Health and Armor**. This instance will be used as a **menu item** in the **playerMenu submenu**.  
 
 There are **overloaded** **constructors** defined in the **NativeItem** **class** - an **overloaded** **constructor** is another **constructor** that **creates** the same **item** but with **different** **parameters** (**input**). If we go to the **Documentation** of the **NativeItem**, you'll notice there are three different **constructors**  
 
