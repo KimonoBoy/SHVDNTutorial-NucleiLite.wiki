@@ -180,7 +180,7 @@ Using namespaces also allows developers to organize their code in a more logical
 
 These **using-directives** allows us to work with the **LemonUI**-framework. 
 
-Once again, you can learn more about [namespaces and using-directives](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/namespaces)  
+You can learn more about [namespaces](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/namespaces) and [using directives](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/using-directive)  
 
 ```C#
 ObjectPool menuPool = new ObjectPool();
