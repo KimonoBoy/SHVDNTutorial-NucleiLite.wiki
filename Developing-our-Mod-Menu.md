@@ -219,3 +219,232 @@ The **menuPool.Process()** line is called within the OnTick method. This line ca
 By calling the Process method of the menuPool within the Tick event handler, the menu is updated every game tick. This allows the menu to be responsive and up-to-date with the game state. Overall, using the Tick event and the Process method of the ObjectPool allows for efficient and reliable updating of the menu and its contents.
 
 You can learn more about the **ObjectPool** the **NativeMenu** and any other **objects** associated with **LemonUI** by inspecting the **code** - if you don't know how to, have a look at [Documentation](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#documentation)  
+
+## Creating SubMenus
+We'll implement the different **scripts** soon enough, but as shown by the **images** in the beginning of this section, we've divided our **Menu** into smaller categories - **PlayerMenu**, **VehicleSpawner** and **Weapons** so let's create these **SubMenus** first  
+
+1. **Copy** and **Paste** the below code to your **Main.cs** class  
+
+```C#
+using System;
+using System.Windows.Forms;
+using GTA;
+using LemonUI;
+using LemonUI.Menus;
+
+namespace NucleiLite
+{
+    public class Main : Script
+    {
+        ObjectPool menuPool = new ObjectPool();
+        NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
+        NativeMenu playerMenu = new NativeMenu("NucleiLite", "Player Menu");
+        NativeMenu vehicleSpawnerMenu = new NativeMenu("NucleiLite", "Vehicle Spawner Menu");
+        NativeMenu weaponsMenu = new NativeMenu("NucleiLite", "Weapons Menu");
+
+        public Main()
+        {
+            mainMenu.AddSubMenu(playerMenu);
+            mainMenu.AddSubMenu(vehicleSpawnerMenu);
+            mainMenu.AddSubMenu(weaponsMenu);
+
+            menuPool.Add(mainMenu);
+            menuPool.Add(playerMenu);
+            menuPool.Add(vehicleSpawnerMenu);
+            menuPool.Add(weaponsMenu);
+
+            KeyDown += OnKeyDown;
+            Tick += OnTick;
+        }
+
+        private void OnTick(object sender, EventArgs e)
+        {
+            menuPool.Process();
+        }
+
+        private void OnKeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.F5)
+            {
+                mainMenu.Visible = !mainMenu.Visible;
+
+                GTA.UI.Notification.Show($"Now: {mainMenu.Visible}");
+                
+            }
+        }
+    }
+}
+```  
+
+2. **Build** and **Reload()** and you should see the following  
+
+![image](https://user-images.githubusercontent.com/126190439/227709527-2883fe53-646a-44ea-ac53-5ad2f0d78493.png)  
+
+### Code Breakdown - Simplified
+Let's have a look  
+
+```C#
+        NativeMenu playerMenu = new NativeMenu("NucleiLite", "Player Menu");
+        NativeMenu vehicleSpawnerMenu = new NativeMenu("NucleiLite", "Vehicle Spawner Menu");
+        NativeMenu weaponsMenu = new NativeMenu("NucleiLite", "Weapons Menu");
+```  
+
+We've created all the **submenus** just like we did the **mainMenu** - we've set the **title** for all of them to be **NucleiLite** as this is the **Banner** title and should remain the same for all menus.  
+
+```C#
+            mainMenu.AddSubMenu(playerMenu);
+            mainMenu.AddSubMenu(vehicleSpawnerMenu);
+            mainMenu.AddSubMenu(weaponsMenu);
+```  
+
+We use the **AddSubMenu()** method defined in the **NativeMenu** class to **add** a **subMenu** to the **selected** **menu** (it takes another **NativeMenu** as a parameter (input))  
+
+```C#
+            menuPool.Add(mainMenu);
+            menuPool.Add(playerMenu);
+            menuPool.Add(vehicleSpawnerMenu);
+            menuPool.Add(weaponsMenu);
+```
+
+Just like we added the **mainMenu** to the **menuPool** we need to add any other **menu** to the **pool** as well, even the **subMenus**  
+
+## Implementing Fix Player Script
+Now that our menus are set-up and ready to be used, let's create the **Fix Player Script** inside our **Player Menu** - this **script** does the same as the one we **created** together earlier, except its now **activated** by the **menu** rather than a **KeyPress**  
+
+1. **Copy** and **Paste** the below code  
+
+```C#
+using System;
+using System.Windows.Forms;
+using GTA;
+using LemonUI;
+using LemonUI.Menus;
+
+namespace NucleiLite
+{
+    public class Main : Script
+    {
+        ObjectPool menuPool = new ObjectPool();
+        NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
+        NativeMenu playerMenu = new NativeMenu("NucleiLite", "Player Menu");
+        NativeMenu vehicleSpawnerMenu = new NativeMenu("NucleiLite", "Vehicle Spawner Menu");
+        NativeMenu weaponsMenu = new NativeMenu("NucleiLite", "Weapons Menu");
+
+        public Main()
+        {
+            mainMenu.AddSubMenu(playerMenu);
+            mainMenu.AddSubMenu(vehicleSpawnerMenu);
+            mainMenu.AddSubMenu(weaponsMenu);
+
+            menuPool.Add(mainMenu);
+            menuPool.Add(playerMenu);
+            menuPool.Add(vehicleSpawnerMenu);
+            menuPool.Add(weaponsMenu);
+
+            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+            itemFixPlayer.Activated += (sender, args) =>
+            {
+                Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+                Game.Player.Character.Armor = Game.Player.MaxArmor;
+            };
+            playerMenu.Add(itemFixPlayer);
+
+            KeyDown += OnKeyDown;
+            Tick += OnTick;
+        }
+
+        private void OnTick(object sender, EventArgs e)
+        {
+            menuPool.Process();
+        }
+
+        private void OnKeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.F5)
+            {
+                mainMenu.Visible = !mainMenu.Visible;
+
+                GTA.UI.Notification.Show($"Now: {mainMenu.Visible}");
+                
+            }
+        }
+    }
+}
+```  
+
+2. **Build** and **Reload()**, open your **Menu** **F5** and **Select** **Player Menu** and then **select** **Fix Player** and you should see the following  
+
+![image](https://user-images.githubusercontent.com/126190439/227710044-11d9f625-344e-4b3a-9851-538ba903f529.png)  
+
+Alright, before we continue, our code is becoming cluttered, let's clean it up  
+
+1. **Copy** and **Paste** the below code  
+
+```C#
+using System;
+using System.Windows.Forms;
+using GTA;
+using LemonUI;
+using LemonUI.Menus;
+
+namespace NucleiLite
+{
+    public class Main : Script
+    {
+        ObjectPool menuPool = new ObjectPool();
+        NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
+        NativeMenu playerMenu = new NativeMenu("NucleiLite", "Player Menu");
+        NativeMenu vehicleSpawnerMenu = new NativeMenu("NucleiLite", "Vehicle Spawner Menu");
+        NativeMenu weaponsMenu = new NativeMenu("NucleiLite", "Weapons Menu");
+
+        public Main()
+        {
+            CreateMenus();
+
+            KeyDown += OnKeyDown;
+            Tick += OnTick;
+        }
+
+        private void CreateMenus()
+        {
+            mainMenu.AddSubMenu(playerMenu);
+            mainMenu.AddSubMenu(vehicleSpawnerMenu);
+            mainMenu.AddSubMenu(weaponsMenu);
+
+            menuPool.Add(mainMenu);
+            menuPool.Add(playerMenu);
+            menuPool.Add(vehicleSpawnerMenu);
+            menuPool.Add(weaponsMenu);  
+
+            AddFixPlayerItem();
+        }
+
+        private void AddFixPlayerItem()
+        {
+            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+            itemFixPlayer.Activated += (sender, args) =>
+            {
+                Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+                Game.Player.Character.Armor = Game.Player.MaxArmor;
+            };
+            playerMenu.Add(itemFixPlayer);
+        }
+
+        private void OnTick(object sender, EventArgs e)
+        {
+            menuPool.Process();
+        }
+
+        private void OnKeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.F5)
+            {
+                mainMenu.Visible = !mainMenu.Visible;
+
+                GTA.UI.Notification.Show($"Now: {mainMenu.Visible}");
+                
+            }
+        }
+    }
+}
+```
