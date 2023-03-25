@@ -467,6 +467,12 @@ We've defined a new **method** called **AddFixPlayer** that returns nothing
 NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
 ```
 
+The above code is based on the following **constructor** from the **NativeItem** class  
+
+```C#
+public NativeItem(string title, string description)
+```
+
 A **NativeItem** is **created** this item can be **activated** to perform a specific task we'll elaborate on that below  
 
 ```C#
