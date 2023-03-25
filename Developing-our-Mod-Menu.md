@@ -341,6 +341,7 @@ namespace NucleiLite
             {
                 Game.Player.Character.Health = Game.Player.Character.MaxHealth;
                 Game.Player.Character.Armor = Game.Player.MaxArmor;
+                Notification.Show("Health and Armor Restored!");
             };
             playerMenu.Add(itemFixPlayer);
 
@@ -418,6 +419,7 @@ namespace NucleiLite
             {
                 Game.Player.Character.Health = Game.Player.Character.MaxHealth;
                 Game.Player.Character.Armor = Game.Player.MaxArmor;
+                Notification.Show("Health and Armor Restored!");
             };
             playerMenu.Add(itemFixPlayer);
         }
@@ -451,6 +453,7 @@ A few new things are going on here, and they might seem confusing, but let's giv
             {
                 Game.Player.Character.Health = Game.Player.Character.MaxHealth;
                 Game.Player.Character.Armor = Game.Player.MaxArmor;
+                Notification.Show("Health and Armor Restored!");
             };
             playerMenu.Add(itemFixPlayer);
         }
@@ -477,9 +480,10 @@ The ```(sender, args) => { }``` is called an **anonymous method** where the ```(
             {
                 Game.Player.Character.Health = Game.Player.Character.MaxHealth;
                 Game.Player.Character.Armor = Game.Player.MaxArmor;
+                Notification.Show("Health and Armor Restored!");
             };
 ```  
 
-So when the **itemFixPlayer** is **activated** (**Enter** pressed while the item is **Selected**) the **code** within the ```{ }``` is performed - **Setting Health to MaxHealth** and **Setting Armor to MaxArmor**  
+So when the **itemFixPlayer** is **activated** (**Enter** pressed while the item is **Selected**) the **code** within the ```{ }``` is performed - **Setting Health to MaxHealth** and **Setting Armor to MaxArmor** and finally a **message** is displayed to the user, informing them about their **Health and Armor** being **restored**  
 
 ### Code Breakdown - Advanced
