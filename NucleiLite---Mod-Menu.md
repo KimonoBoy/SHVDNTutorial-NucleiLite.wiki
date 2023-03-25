@@ -352,6 +352,8 @@ By clicking the **up** and **down** arrow you can specify which **overloaded** *
 
 ![image](https://user-images.githubusercontent.com/126190439/227727674-6dc0faa7-6754-4175-9907-ea074a636583.png)  
 
+**Note**: _You don't have to specify which **constructor** you're using, **C#** will look for the **constructor** where your **input** matches its specification. So if you're typing ```new NativeItem("Hello World", "A Hello World Item");``` the compiler automatically knows that you're refering to the **constructor** that takes two **arguments** / **parameters** / **inputs**_  
+
 You'll even see what **parameter** (**input**) you're currently working on  
 
 ![image](https://user-images.githubusercontent.com/126190439/227727723-a4f07110-91c8-4c5e-b9aa-8ec1e44b1f41.png)  
