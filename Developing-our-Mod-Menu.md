@@ -308,6 +308,8 @@ Just like we added the **mainMenu** to the **menuPool** we need to add any other
 ## Implementing Fix Player Script
 Now that our menus are set-up and ready to be used, let's create the **Fix Player Script** inside our **Player Menu** - this **script** does the same as the one we **created** together earlier, except its now **activated** by the **menu** rather than a **KeyPress**  
 
+### The Code
+
 1. **Copy** and **Paste** the below code  
 
 ```C#
