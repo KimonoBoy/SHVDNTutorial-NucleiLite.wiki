@@ -315,6 +315,32 @@ Notification.Show($"First Name: {firstName}\nLast Name: {lastName}\nAge: {age}\n
 **Note**: _"\n" is an escape character and is how we write **new lines**_  
 **Also Note**: _This is with 4 variables only. Imagine larger messages or writing information to a file._  
 
+```C#
+playerMenu.Add(checkBoxInvincible);
+```
+
+At last, we **add** the **checkBoxInvincible**-item to our **Player Menu**  
+
 ## Code Breakdown - Advanced
+There is not really much information to give about this code in the **advanced** section that we didn't cover in the **simpliefied** section - so we're just further going to understand the **string-interpolation** part  
+
+```C#
+Notification.Show($"Invincible: {Game.Player.Character.IsInvincible}");
+```
+
+String interpolation is easier to read and write than concatenating strings. In addition, it is less error-prone, since you don't have to worry about getting the order of the values correct or accidentally leaving out a space or other delimiter. It also helps prevent injection attacks by automatically escaping any special characters in the interpolated expressions.
+
+**String interpolation** can even perform **code-logic** and **evaluate** the **result** of an expression, for instance  
+
+```C#
+                int a = 5;
+                int b = 2;
+
+                Notification.Show($"The Value of {a} + {b} is {a + b}");
+```
+
+![image](https://user-images.githubusercontent.com/126190439/227732544-199b0f58-4855-4076-8b0b-62a9160b3b8e.png)  
+
+In summary, string interpolation is a more concise and readable way to construct dynamic strings in C# than concatenating strings. It also helps prevent errors and injection attacks, making it a safer option.
 
 ## Conclusion  
