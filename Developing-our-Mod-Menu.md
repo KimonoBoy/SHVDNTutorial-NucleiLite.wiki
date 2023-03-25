@@ -371,6 +371,10 @@ namespace NucleiLite
 
 ![image](https://user-images.githubusercontent.com/126190439/227710044-11d9f625-344e-4b3a-9851-538ba903f529.png)  
 
+3. **Press** the **Enter** key to **activate** the **script**  
+
+![image](https://user-images.githubusercontent.com/126190439/227717094-c84b9748-c9d2-472b-ad57-f19079a8db91.png)  
+
 Alright, before we continue, our code is becoming cluttered, let's clean it up  
 
 1. **Copy** and **Paste** the below code  
