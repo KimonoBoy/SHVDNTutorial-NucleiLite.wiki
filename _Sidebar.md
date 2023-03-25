@@ -86,8 +86,7 @@
     * [Post-Build Events](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#post-build-events)  
     * [Features](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#features)  
       * [Quick Actions](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#quick-actions-and-refactorings-icon-light-bulp)  
-      * [Documentation]()  
-      * [Auto-Completion]()  
+      * [Documentation](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#documentation)  
 
 #### Developing our Mod Menu
 * [Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu)  
