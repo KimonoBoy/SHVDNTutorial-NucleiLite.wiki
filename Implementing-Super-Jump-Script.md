@@ -163,6 +163,5 @@ canSuperJump = checkBoxSuperJump.Checked;
 
 In order to **Super Jump** we need to call it each frame, so we place it inside our **Tick**-event - if **canSuperJump** is **true** we call the **method** **SetSuperJumpThisFrame()** and if it's not, we do nothing.  
 
-## Code Breakdown - Advanced
-
 ## Conclusion
+We've created a simple **Super Jump**-script, using everything we've learned so far. This one was easy - the next one is harder, be ready!
