@@ -410,6 +410,7 @@ namespace NucleiLite
 
             AddFixPlayer();
         }
+
         private void AddFixPlayer()
         {
             NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
