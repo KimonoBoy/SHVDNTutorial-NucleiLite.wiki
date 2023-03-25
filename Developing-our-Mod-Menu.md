@@ -509,3 +509,103 @@ The above code would be the equivalent to the following
 So for now, the **anonymous method** might seem overwhelming, but you'll see in our **Spawn Vehicle Script** why this is way easier than defining **named Methods**  
 
 ### Code Breakdown - Advanced
+Let's dive a bit more into what an anonymous method is, and why it's a powerful tool, consider our code  
+
+```C#
+using System;
+using System.Windows.Forms;
+using GTA;
+using LemonUI;
+using LemonUI.Menus;
+
+namespace NucleiLite
+{
+    public class Main : Script
+    {
+        ObjectPool menuPool = new ObjectPool();
+        NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
+        NativeMenu playerMenu = new NativeMenu("NucleiLite", "Player Menu");
+        NativeMenu vehicleSpawnerMenu = new NativeMenu("NucleiLite", "Vehicle Spawner Menu");
+        NativeMenu weaponsMenu = new NativeMenu("NucleiLite", "Weapons Menu");
+
+        public Main()
+        {
+            CreateMenus();
+
+            KeyDown += OnKeyDown;
+            Tick += OnTick;
+        }
+
+        private void CreateMenus()
+        {
+            mainMenu.AddSubMenu(playerMenu);
+            mainMenu.AddSubMenu(vehicleSpawnerMenu);
+            mainMenu.AddSubMenu(weaponsMenu);
+
+            menuPool.Add(mainMenu);
+            menuPool.Add(playerMenu);
+            menuPool.Add(vehicleSpawnerMenu);
+            menuPool.Add(weaponsMenu);
+
+            AddFixPlayer();
+        }
+
+        private void AddFixPlayer()
+        {
+            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+            itemFixPlayer.Activated += (sender, args) =>
+            {
+                Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+                Game.Player.Character.Armor = Game.Player.MaxArmor;
+                Notification.Show("Health and Armor Restored!");
+            };
+            playerMenu.Add(itemFixPlayer);
+        }
+
+        private void OnTick(object sender, EventArgs e)
+        {
+            menuPool.Process();
+        }
+
+        private void OnKeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.F5)
+            {
+                mainMenu.Visible = !mainMenu.Visible;
+            }
+        }
+    }
+}
+```  
+
+Let's breakdown the **AddFixPlayer()** method  
+
+```C#
+private void AddFixPlayer()
+{
+    NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+    itemFixPlayer.Activated += (sender, args) =>
+    {
+        Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+        Game.Player.Character.Armor = Game.Player.MaxArmor;
+        Notification.Show("Health and Armor Restored!");
+    };
+    playerMenu.Add(itemFixPlayer);
+}
+```  
+
+The **AddFixPlayer()** **method** adds a new item to the **playerMenu submenu** that will **restore** the **player's health** and **armor** when **activated**. Here's what it does in more detail  
+
+```C#
+NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+```  
+
+This line **creates** a new **instance of** the **NativeItem** class, which represents an **item** in a **LemonUI Menu**. This instance is named **itemFixPlayer**.
+
+The **NativeItem constructor** takes **two parameters**:
+
+**string "title"**: Representing the **text** that will be **displayed** for the **item* in the **menu**. (In our case **Fix Player**)  
+
+**string description**: Representing an optional **description** of the **item** that will be **displayed** in a tooltip at the bottom of the **menu** when the **item** is **highlighted**. (In our case **Restores Player's Health and Armor**)  
+
+So when **AddFixPlayer()** is called, a new **NativeItem** instance is **created** with the name **Fix Player** and the description **Restores Player's Health and Armor**. This instance will be used as a **menu item** in the **playerMenu submenu**.
