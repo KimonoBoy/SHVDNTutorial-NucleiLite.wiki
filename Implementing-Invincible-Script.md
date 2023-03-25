@@ -195,6 +195,80 @@ namespace NucleiLite
             NativeCheckboxItem checkBoxInvincible = new NativeCheckboxItem("Invincible", "Your character can no longer die.");
             checkBoxInvincible.CheckboxChanged += (sender, args) =>
             {
+                Game.Player.Character.IsInvincible = checkBoxInvincible.Checked;
+                Notification.Show($"Invincible: {Game.Player.Character.IsInvincible}");
+            };
+            playerMenu.Add(checkBoxInvincible);
+        }
+
+        private void CreateWeaponsMenu()
+        {
+        }
+
+        private void CreateVehicleSpawnerMenu()
+        {
+        }
+
+        private void AddMenusToPool()
+        {
+            menuPool.Add(mainMenu);
+            menuPool.Add(playerMenu);
+            menuPool.Add(vehicleSpawnerMenu);
+            menuPool.Add(weaponsMenu);
+        }
+
+        private void OnTick(object sender, EventArgs e)
+        {
+            menuPool.Process();
+        }
+
+        private void OnKeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.F5)
+            {
+                mainMenu.Visible = !mainMenu.Visible;                
+            }
+        }
+    }
+}   NativeMenu vehicleSpawnerMenu = new NativeMenu("NucleiLite", "Vehicle Spawner Menu");
+        NativeMenu weaponsMenu = new NativeMenu("NucleiLite", "Weapons Menu");
+
+        public Main()
+        {
+            CreateMainMenu();
+            CreatePlayerMenu();
+            CreateVehicleSpawnerMenu();
+            CreateWeaponsMenu();
+
+            AddMenusToPool();
+
+            KeyDown += OnKeyDown;
+            Tick += OnTick;
+        }
+
+        private void CreateMainMenu()
+        {
+            mainMenu.AddSubMenu(playerMenu);
+            mainMenu.AddSubMenu(vehicleSpawnerMenu);
+            mainMenu.AddSubMenu(weaponsMenu);
+        }
+
+        private void CreatePlayerMenu()
+        {
+            // Fix Player
+            NativeItem itemFixPlayer = new NativeItem("Fix Player", "Restores Player's Health and Armor");
+            itemFixPlayer.Activated += (sender, args) =>
+            {
+                Game.Player.Character.Health = Game.Player.Character.MaxHealth;
+                Game.Player.Character.Armor = Game.Player.MaxArmor;
+                Notification.Show("Health and Armor Restored!");
+            };
+            playerMenu.Add(itemFixPlayer);
+
+            // Invincible
+            NativeCheckboxItem checkBoxInvincible = new NativeCheckboxItem("Invincible", "Your character can no longer die.");
+            checkBoxInvincible.CheckboxChanged += (sender, args) =>
+            {
                 Game.Player.Character.IsInvincible = args.Equals(true);
             };
             playerMenu.Add(checkBoxInvincible);
@@ -232,4 +306,10 @@ namespace NucleiLite
 }
 ```  
 
-2. **Build**, **Reload()**
+2. **Build**, **Reload()** and **Test** the **script** by **checking** the **Invincible**-item  
+
+![image](https://user-images.githubusercontent.com/126190439/227730457-db7538df-d68d-4318-94c6-aa722439cd45.png)  
+
+![image](https://user-images.githubusercontent.com/126190439/227730478-9ef2a6f1-ac56-4320-83e7-90facd0185f7.png)  
+
+  
