@@ -8,5 +8,4 @@ To the right you can see the Table of Contents menu.
 ## ScriptHookVDotNet Documentation
 All the **documentation** for **ScriptHookVDotNet** can be found [here](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/) or at the link on the bottom of each page. (In the **Footer**)
 
-## Note
-This is just a **preliminary draft** and the **Wiki** will be **updated multiple times** before a **final release**.  
+[Next - Installing ScriptHookV](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-ScriptHookV)  
