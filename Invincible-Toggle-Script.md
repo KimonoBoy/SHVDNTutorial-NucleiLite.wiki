@@ -166,4 +166,7 @@ We'll elaborate on the concept of **Data Types** when we get to the concept of *
 I'll link to the following [Data Types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types) at a later time as well. [And this](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types)  
 
 ## Conclusion
-In conclusion, we have **created** a **script** that **toggles** the **invincibility** state of the **player** **character** in the **game**. The **script** **listens** for a specific **key combination** (**Ctrl + I**) and **if pressed**, **toggles** the player **character's** **invincibility** state. The **script** also **displays** a **notification** to the **Player** to **inform** them **if** their **invincibility** state has been turned **on** or **off**. We have also discussed the **code** breakdown, including the use of **keywords**, **data types**, and **if**-statements.
+In conclusion, we have **created** a **script** that **toggles** the **invincibility** state of the **player** **character** in the **game**. The **script** **listens** for a specific **key combination** (**Ctrl + I**) and **if pressed**, **toggles** the player **character's** **invincibility** state. The **script** also **displays** a **notification** to the **Player** to **inform** them **if** their **invincibility** state has been turned **on** or **off**. We have also discussed the **code** breakdown, including the use of **keywords**, **data types**, and **if**-statements.  
+
+[Previous - Fix Player Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Fix-Player-Script)  
+[Next - Wanted Level Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script)  
