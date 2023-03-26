@@ -141,3 +141,6 @@ By setting the **Ammo property** to the **value** of the **MaxAmmo property**, t
 
 ## Conclusion
 We've made a **WeaponScript** that **Gives** the **Player** all **Weapons** - we've also learned about **loops**, **arrays** and **enums**  
+
+[Previous - Spawn Vehicle Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script)  
+[Next - NucleiLite Mod Menu](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu)  
