@@ -235,9 +235,10 @@ You can learn more about [String Interpolation](https://learn.microsoft.com/en-u
 itemSpawnVehicle.Activated += (sender, args) =>
 ```
 
-Create a **lambda expression** to handle the **Activated**-event for each menu item
+Create an **anonymous method** using **lambda-expressions** to handle the **Activated**-event for each menu item
 
 You can learn more about [Lambda Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions)  
+You can also learn more about [Anonymous Methods](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/delegates-with-named-vs-anonymous-methods)  
 
 ```C#
 Ped character = Game.Player.Character;
@@ -269,4 +270,4 @@ Finally, we mark the vehicle model as no longer needed using the "MarkAsNoLonger
 Again, have a look for a more detailed in-depth explanation at [Vehicle Spawner Script - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---advanced)  
 
 ## Conclusion
-The "CreateVehicleSpawnerMenu()" method creates a submenu for spawning vehicles in the game. It loops through all values in the "VehicleHash" enum and creates a new menu item for each vehicle, using a lambda expression to handle the "Activated" event for each item. The lambda expression creates a new instance of the corresponding vehicle at the player's position with a heading of 90 degrees to the player's current heading. The submenu is added to the main menu using the "AddSubMenu" method. Overall, the method creates a dynamic vehicle spawner menu that allows the player to spawn any vehicle in the game.
+The "CreateVehicleSpawnerMenu()" method creates a submenu for spawning vehicles in the game. It loops through all values in the "VehicleHash" enum and creates a new menu item for each vehicle, using an **anonymous method** and **lambda expression** to handle the "Activated" event for each item. The **anonymous method** creates a new instance of the corresponding vehicle at the player's position with a heading of 90 degrees to the player's current heading. The submenu is added to the main menu using the "AddSubMenu" method. Overall, the method creates a dynamic vehicle spawner menu that allows the player to spawn any vehicle in the game.
