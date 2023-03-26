@@ -165,21 +165,21 @@ You can learn more about **namespaces** and **using** statements here  [namespac
 public class FixPlayer : Script
 ```  
 
-In **C#**, a class is a **blueprint** or a **template** that defines the **properties** and **behaviors** of an **object**. It is a fundamental concept of **object-oriented programming** (**OOP**) and is used to create **objects** that can contain **data** and **functionality**.
+In **C#**, a **class** is a **blueprint** or a **template** that defines the **properties** and **behaviors** of an **object**. It is a **fundamental concept** of **object-oriented programming** (**OOP**) and is used to **create** **objects** that can contain **data** and **functionality**.
 
-You can learn more about classes at [Classes](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes) and [Classes, Structs and Records](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/)  
+You can learn more about **classes** at [Classes](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes) and [Classes, Structs and Records](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/)  
 
-The keyword **public** in **C#** is an **access modifier** that specifies that the **class** is accessible from any code in the application. Other common **access modifiers** include **private** and **protected**, which restrict the accessibility of the class to only certain parts of the code.
+The **keyword** **public** in **C#** is an **access modifier** that specifies that the **class** is **accessible** from **any code** in the **application**. Other common **access modifiers** include **private** and **protected**, which **restrict** the **accessibility** of the **class** to only **certain parts** of the **code**.
 
-In short: _Access modifiers defines what each class can access. The **private** only allows access from within the **class** of which the **method** or **property** is defined. The protected keyword allows access for all classes inherting from this class and the class itself. Public allows access from everywhere._  
+**In short**: _**Access modifiers** defines what each **class** can **access**. The **private** only allows **access** from within the **class** of which the **method** or **property** is **defined**. The **protected keyword** allows **access** for all **classes** that **inherits** from this **class** and the **class itself**. **Public** allows **access** from **everywhere**._  
 
 You can learn more about access modifiers at [Access Modifiers](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)  
 
-The **:** operator in the code is used to indicate **inheritance**. In this case, the class **FixPlayer** is inheriting from the base class **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script** class, in addition to any **properties** or **methods** that it defines itself. 
+The **: operator** in the **code** is used to indicate **inheritance**. In this case, the **class FixPlayer** is **inheriting** from the **base class** - **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script class**, in addition to any **properties** or **methods** that it defines itself. 
 
 You can learn more about **Inheritance** at [Inheritance](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/inheritance)  
 
-**Script** is a **class** in the **ScriptHookVDotNet** library, which provides scripting capabilities for the **Grand Theft Auto V** game. By inheriting from the **Script class**, the **FixPlayer** class can use the functionality provided by the **ScriptHookVDotNet** library to modify the behavior of the **game**.  
+**Script** is a **class** in the **ScriptHookVDotNet library**, which provides **scripting capabilities** for the **Grand Theft Auto V Game**. By **inheriting** from the **Script class**, the **FixPlayer class** can use the **functionality** provided by the **ScriptHookVDotNet library** to **modify** the **behavior** of the **game**.  
 
 ***
 
@@ -194,11 +194,11 @@ This is the **constructor method** of the **FixPlayer class**. A **constructor**
 
 You can read more about **constructors** at [Constructors](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors)  
 
-In this case, the **constructor method** is adding an **event handler** called **OnKeyDown** to the **KeyDown event**. The **KeyDown event** is **triggered** when a keyboard **key** is **pressed down** in the game.
+In this case, the **constructor method** is **adding** an **event handler** called **OnKeyDown** to the **KeyDown event**. The **KeyDown event** is **triggered** when a **key** is **pressed down** in the **game**.
 
-The **+=** operator is used to **add** the **OnKeyDown method** as a **listener** to this **event**. [Operators](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
+The **+= operator** is used to **add** the **OnKeyDown method** as a **listener** to this **event**. [Operators](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
 
-This means that when the **KeyDown event** is **triggered**, the **OnKeyDown method** will be called.  
+This means that when the **KeyDown event** is **triggered**, the **OnKeyDown method** will be **called**.  
 
 You can learn more about **events** and **event listeners** at [Events](https://learn.microsoft.com/en-us/dotnet/csharp/events-overview)  
 
@@ -216,17 +216,17 @@ You can learn more about **events** and **event listeners** at [Events](https://
     }
 ```  
 
-The **OnKeyDown method** is an **event handler** that is called when the **KeyDown event** is **triggered**. It takes two arguments: an **object** called **sender** and a **KeyEventArgs** **object** called **e**.
+The **OnKeyDown method** is an **event handler** that is called when the **KeyDown event** is **triggered**. It takes **two arguments**: an **object** called **sender** and a **KeyEventArgs** **object** called **e**.
 
 Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and the **Control key** were **pressed simultaneously**. **If** this condition is **true**, the player's character's **health** and **armor** are **restored** to their **maximum values**.
 
 You can learn more about the if-statement at [If statement](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/statements#1282-the-if-statement)  
 
-The **Game.Player.Character.Health** and **Game.Player.Character.Armor** statements are setting the player's character's **health** and **armor** to their **maximum values**, which are **retrieved** from the **Game.Player.Character.MaxHealth** and **Game.Player.MaxArmor properties**, respectively.
+The **Game.Player.Character.Health** and **Game.Player.Character.Armor** statements are setting the **health** and **armor**, of the **Character** currently being played by the **Player**, to their **maximum values**, which are **retrieved** from the **Game.Player.Character.MaxHealth** and **Game.Player.MaxArmor properties**, respectively.
 
-Finally, the **Notification.Show()** method is used to display a **message** on the **screen**, letting the player know that their **health** and **armor** have been **restored**.
+Finally, the **Notification.Show()** method is used to **display** a **message** on the **screen**, letting the **Player** know that their **health** and **armor** have been **restored**.
 
-In summary, the **FixPlayer** **class** is designed to **modify** the behavior of the **Grand Theft Auto V** game by **restoring** the player's character's **health** and **armor** when a certain **key combination** is **pressed**. It does this by using the **ScriptHookVDotNet** **library** and the **KeyDown event** to trigger the **OnKeyDown method**, which in turn **restores** the character's **health** and **armor** and **displays** a **notification** on the screen.
+**To summarize**: The **FixPlayer** **class** is designed to **modify** the **behavior** of the **Grand Theft Auto V** game by **restoring** the **Player Character's** **health** and **armor** when a certain **key combination** is **pressed**. It does this by using the **ScriptHookVDotNet library** and the **KeyDown event** to **trigger** the **OnKeyDown method**, which in turn **restores** the character's **health** and **armor** and **displays** a **notification** on the **screen**.
 
 ## Conclusion
-In this section, we have created a **script** called **FixPlayer** that allows the player to restore their **health** and **armor** by **pressing** a **button**. We have gone through the **setup** and **testing** process, and also provided a **breakdown** of the **code** for those who are new to **C#** or wish to understand the concepts in more depth. This simple **script** demonstrates the power of **object-oriented programming** and the ability to leverage existing **libraries** and **frameworks** to enhance software applications. With this knowledge, you can create even more **complex** and **robust** **scripts** for **Grand Theft Auto V**.
+In this section, we have **created** a **script** called **FixPlayer** that allows the **Player** to **restore** their **health** and **armor** by **pressing** a **button**. We have gone through the **setup** and **testing** process, and also provided a **breakdown** of the **code** for those who are new to **C#** or wish to understand the concepts in more depth. This simple **script** demonstrates the power of **object-oriented programming** and the ability to leverage existing **libraries** and **frameworks** to **enhance software applications**. With this knowledge, you can create even more **complex** and **robust** **scripts** for **Grand Theft Auto V**.
