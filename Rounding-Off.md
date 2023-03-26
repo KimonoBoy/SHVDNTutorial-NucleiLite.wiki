@@ -11,7 +11,7 @@ If you followed the **Simplified Version** of the **Code Breakdown**-sections, I
 
 #### Ideas for **simple scripts**
 * When you **Spawn** a **Vehicle** put the **Player** in the **Driver-Seat** immediately, if the **checkBoxWarpInSpawned** is **checked**.  
-**Hint**: _The Game.Player.Character has a **SetIntoVehicle**-method_  
+**Hint**: _The **Game.Player.Character** has a **SetIntoVehicle**-method_  
 
 * Make your **Weapon** shoot **Fire-Bullets** or **Explosive-Bullets** if the **feature** is **checked** in the **Menu**   
 **Hint**: _Must be placed inside a **Tick** and is part of the **Game.Player**_  
@@ -20,7 +20,7 @@ If you followed the **Simplified Version** of the **Code Breakdown**-sections, I
 **Hint**: _Call it every **Tick**_  
 
 * Kill all **Nearby Peds** by the **press** of a **weapon**  
-**Hint**: _There is a **World.GetAllPeds()** which returns an **array** of all **Peds** - you must filter out yourself in the **foreach**-loop so you don't die as well - so ensure the **Ped** is not **Game.Player.Character**_  
+**Hint**: _There is a **World.GetAllPeds()** which returns an **array** of all **Peds** - you must filter out yourself in the **foreach**-loop so you don't die as well - so ensure the **ped** is not **Game.Player.Character** the **loop** itself would look like ```foreach(Ped ped in World.GetAllPeds())```_  
 
 When you've fiddled with different **scripts** and got your hands deep in the code - go back and try-out the **Advanced**-section of each **topic**, while this section won't **create new functionality**, it will help you better understand the **core concepts** of **C#** and **scripting** in general.  
 
