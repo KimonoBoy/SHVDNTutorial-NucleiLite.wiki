@@ -1,7 +1,7 @@
-We have generated some **scripts** using a **Rich Text Editor**. While these **scripts** are operational, they are not ideal since they become increasingly challenging to use as we create more of them. This is where **LemonUI** can be beneficial.
+We have generated some **scripts** using a **Rich Text Editor**. While these **scripts** are **operational**, they are **not ideal** since they become **increasingly challenging** to **use** as we **create more** of them. This is where **LemonUI** can be **beneficial**.
 
 ## Introduction to LemonUI
-Let me introduce you to **LemonUI**, which is a **framework** or **library** used to design various **UI elements**. These components consist of **menus** and their corresponding **items**. **LemonUI** was created by **Lemon** and is based on **Guad's NativeMenu**. It **simplifies** the process of designing **menus** and gives them a modern appearance as it provides the same **style** that the **GTA V** uses for **menus**.
+Let me introduce you to **LemonUI**, which is a **framework** or **library** used to design various **UI elements**. These components consist of **menus** and their **corresponding items**. **LemonUI** was created by **Lemon** and is based on **Guad's NativeMenu**. It **simplifies** the process of designing **menus** and gives them a **modern appearance** as it provides the same **style** that the **GTA V** uses for **menus**.
 
 Below is an example of the **Menu** we'll be creating together  
 
@@ -21,7 +21,7 @@ Below is an example of the **Menu** we'll be creating together
 
 ![image](https://user-images.githubusercontent.com/126190439/227275064-602229dd-8cfe-4b14-9334-8ebccd4e2e4d.png)  
 
-In the full **Nuclei - Mod** we'll elaborate on all the concepts learned so far and **create** a complete **Mod Menu** - each **script** and thought-process will be covered. You can see the full mod at [Nuclei](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) and its [Nuclei - Wiki](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki)  
+In the full **Nuclei - Mod** we'll **elaborate** on **all the concepts** learned so far and **create** a complete **Mod Menu** - each **script** and **thought-process** will be **covered**. You can see the full mod at [Nuclei](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) and its [Nuclei - Wiki](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki)  
 
 ## Creating our Menu using LemonUI
 Let's **create** a **menu** that does absolutely nothing, except for **Toggling** **visible** and **not visible**
@@ -119,7 +119,7 @@ An **ObjectPool** is used to **store** and **manage** a "collection" of **object
 NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
 ```
 
-The **LemonUI** and its associated libraries provides us with a bunch of different **UI Elements**, **NativeMenu** is one of those **elements** and is the **Menu** itself - we can define as many **menus** as we like, and later we'll be adding **SubMenus** to our **Menus**  
+The **LemonUI** and its **associated libraries** provides us with a **bunch** of different **UI Elements**, **NativeMenu** is one of those **elements** and is the **Menu** itself - we can define as **many menus** as we like, and later we'll be adding **SubMenus** to our **Menus**  
 
 ```C#
         public Main()
@@ -146,7 +146,7 @@ Remember how our **ObjectPool** named **menuPool** is like our "collection" of *
         }
 ```  
 
-In order for our **menu** to be updated and represented properly, we **Process** all of our **objects** inside our **ObjectPool** every frame  
+In order for our **menu** to be **updated** and **represented properly**, we **Process** all of our **objects** inside our **ObjectPool** every frame  
 
 ```C#
         private void OnKeyDown(object sender, KeyEventArgs e)
@@ -158,7 +158,7 @@ In order for our **menu** to be updated and represented properly, we **Process**
         }
 ```
 
-The **F5**-key **Toggles** our **mainMenu** **on** and **off**  
+The **F5 key** **Toggles** our **mainMenu** **on** and **off**  
 
 ### Code Breakdown - Advanced
 Let's understand what's going on here  
@@ -172,13 +172,13 @@ using LemonUI.Menus;
 namespace NucleiLite
 ```
 
-In C#, a namespace is a way to organize related code elements and to prevent naming conflicts. The namespace statement declares a scope that contains a set of related C# objects. In this code, the namespace statement is used to group all the classes, methods, and properties within a single namespace named "NucleiLite".
+In **C#**, a **namespace** is a way to **organize related code elements** and to **prevent naming conflicts**. The **namespace statement** declares a **scope** that **contains** a set of **related C# objects**. In this **code**, the **namespace statement** is used to **group** all the **classes**, **methods**, and **properties** within a single **namespace** named **NucleiLite**.
 
-The namespace declaration at the top of the code tells the C# compiler that all the classes and methods within the code belong to the NucleiLite namespace. This is done to ensure that any class or method defined within the namespace is unique and does not conflict with other namespaces or objects defined elsewhere in the program.
+The **namespace declaration** at the **top** of the **code** tells the **C# compiler** that **all** the **classes** and **methods** within the code **belong to the NucleiLite namespace**. This is done to **ensure** that **any class** or **method defined** within the **namespace** is **unique** and does **not conflict** with **other namespaces** or **objects defined** elsewhere in the program.
 
-Using namespaces also allows developers to organize their code in a more logical and structured way, making it easier to find and understand the different parts of the program.
+Using **namespaces** also **allows developers** to **organize their code** in a **more logical** and **structured way**, making it **easier** to find and **understand** the **different parts** of the **program**.
 
-These **using-directives** allows us to work with the **LemonUI**-framework. 
+These **using-directives** allows us to work with the **LemonUI framework**. 
 
 You can learn more about [namespaces](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/namespaces) and [using directives](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/using-directive)  
 
@@ -186,9 +186,9 @@ You can learn more about [namespaces](https://learn.microsoft.com/en-us/dotnet/c
 ObjectPool menuPool = new ObjectPool();
 ```  
 
-The ObjectPool class is used to manage the NativeMenu object that is created later in the code. The ObjectPool is a container that holds references to one or more objects that can be added to or removed from the pool as needed. The pool is used to efficiently manage the memory used by the objects and to provide a central location for accessing and manipulating them.  
+The **ObjectPool class** is **used** to **manage** the **NativeMenu object** that is **created** later in the **code**. The **ObjectPool** is a **container** that **holds references** to **one or more objects** that can be **added to** or **removed from** the **pool as needed**. The **pool** is used to **efficiently manage** the **memory used by the objects** and to **provide a central location** for **accessing and manipulating them**.  
 
-This above code creates a new instance of the ObjectPool class named "menuPool". Once the ObjectPool is initialized, it can be used to manage any number of objects, including the NativeMenu that is created later in the code.
+This above **code creates** a **new instance** of the **ObjectPool class** named **menuPool**. Once the **ObjectPool is initialized**, it can be **used** to **manage any number of objects**, **including** the **NativeMenu** that is **created later** in the **code**.
 
 You can learn more about instantiation (**Creating new**) at [Instance Constructors](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/instance-constructors)  
 
@@ -196,16 +196,14 @@ You can learn more about instantiation (**Creating new**) at [Instance Construct
 NativeMenu mainMenu = new NativeMenu("NucleiLite", "Main Menu");
 ```  
 
-A new NativeMenu object is created called "mainMenu" with a title of "NucleiLite" and a subtitle of "Main Menu". The NativeMenu is an object that can be displayed on the player's screen and can contain a variety of different menu items.
+A new **NativeMenu object** is **created** called **mainMenu** with a **title** of **NucleiLite** and a **subTitle** of **Main Menu**. The **NativeMenu** is an **object** that can be **displayed on the player's screen** and can **contain** a **variety** of different **menu items**.
 
 
 ```C#
 menuPool.Add(mainMenu);
 ```  
 
-Once the NativeMenu is created, it is added to the ObjectPool so that it can be easily managed and updated. The above code **adds** the mainMenu object to the ObjectPool named "menuPool". By adding the NativeMenu to the ObjectPool, the menu can be easily accessed and updated by the code. This allows for a more efficient and organized approach to managing the menu and its contents.
-
-Overall, creating a NativeMenu and adding it to the ObjectPool allows for the creation of a customizable menu that can be easily managed and updated.
+Once the **NativeMenu** is **created**, it is **added** to the **ObjectPool** so that it can be **easily managed** and **updated**. The above **code** **adds** the **mainMenu object** to the **ObjectPool** named **menuPool**. By **adding** the **NativeMenu** to the **ObjectPool**, the **menu** can be **easily accessed** and **updated**. This **allows** for a **more efficient** and **organized** approach to **managing the menu** and its contents.
 
 ```C#
 private void OnTick(object sender, EventArgs e)
@@ -214,14 +212,14 @@ private void OnTick(object sender, EventArgs e)
 }
 ```  
 
-The **menuPool.Process()** line is called within the OnTick method. This line calls the Process method of the ObjectPool named "menuPool". The Process method updates all of the objects contained in the ObjectPool, including the NativeMenu that was added earlier in the code.
+The **menuPool.Process()** line is called within the **OnTick method**. This line **calls** the **Process method** of the **ObjectPool class** named **menuPool**. The **Process method updates** all of the **objects contained in the ObjectPool**, **including** the **NativeMenus** that are being **added**.
 
-By calling the Process method of the menuPool within the Tick event handler, the menu is updated every game tick. This allows the menu to be responsive and up-to-date with the game state. Overall, using the Tick event and the Process method of the ObjectPool allows for efficient and reliable updating of the menu and its contents.
+By calling the **Process method** of the **menuPool** within the **Tick event handler**, the **menu** is **updated every game tick**. This **allows** the **menu** to be **responsive** and **up-to-date** with the **game state**. The **Tick event** and the **Process method** allows for **efficient** and **reliable updating** of the **menu**.
 
 You can learn more about the **ObjectPool** the **NativeMenu** and any other **objects** associated with **LemonUI** by inspecting the **code** - if you don't know how to, have a look at [Documentation](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#documentation)  
 
 ## Creating SubMenus
-We'll implement the different **scripts** soon enough, but as shown by the **images** in the beginning of this section, we've divided our **Menu** into smaller categories - **PlayerMenu**, **VehicleSpawner** and **Weapons** so let's create these **SubMenus** first  
+We'll **implement** the different **scripts** soon enough, but as shown by the **images** in the **beginning** of this **section**, we've **divided** our **Menu** into **smaller categories** - **PlayerMenu**, **VehicleSpawner** and **Weapons** so let's create these **SubMenus** first  
 
 1. **Copy** and **Paste** the below code to your **Main.cs** class  
 
@@ -294,7 +292,7 @@ We've created all the **submenus** just like we did the **mainMenu** - we've set
             mainMenu.AddSubMenu(weaponsMenu);
 ```  
 
-We use the **AddSubMenu()** method defined in the **NativeMenu** class to **add** a **subMenu** to the **selected** **menu** (it takes another **NativeMenu** as a parameter (input))  
+We use the **AddSubMenu() method** **defined** in the **NativeMenu class** to **add** a **subMenu** to the **selected** **menu** (it takes another **NativeMenu** as a **parameter** (**input**))  
 
 ```C#
             menuPool.Add(mainMenu);
@@ -303,7 +301,7 @@ We use the **AddSubMenu()** method defined in the **NativeMenu** class to **add*
             menuPool.Add(weaponsMenu);
 ```
 
-Just like we added the **mainMenu** to the **menuPool** we need to add any other **menu** to the **pool** as well, even the **subMenus**  
+Just like we added the **mainMenu** to the **menuPool** we need to **add any other menu** to the **pool** as well, even the **subMenus**  
 
 ## Conclusion
 We've set-up our **Menu** with **Sub Menus**, next we'll be implementing the different **scripts** we've **created** earlier into our **menus**.
