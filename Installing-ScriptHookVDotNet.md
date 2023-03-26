@@ -1,12 +1,12 @@
 # ScriptHookVDotNet
-**ScriptHookVDotNet** is a free and open-source library that was created by **Crosire** to help users develop **Grand Theft Auto V** mods in a more user-friendly manner. The library is built using the popular **.NET Framework** and mods can be created using **C#** programming language.
+**ScriptHookVDotNet** is a **free** and **open-source library** that was created by **Crosire** to help users develop **Grand Theft Auto V mods** in a more **user-friendly manner**. The **library** is built using the popular **.NET Framework** and mods can be created using **C# programming language**.
 
 ## Requirements
 Head over to Crosires GitHub of ScriptHookVDotNet at:  
 
 [ScriptHookVDotNet](https://github.com/crosire/scripthookvdotnet)  
 
-Scroll down to the **Requirements** section and install the necessary dependencies.
+Scroll down to the **Requirements** section and **install** the **necessary dependencies**.
 
 ## Download
 1. **Go** to the releases page of **ScriptHookVDotNet** [here](https://github.com/crosire/scripthookvdotnet/releases).
@@ -25,11 +25,11 @@ Once downloaded, follow the installation process below.
 
 ## Test
 1. **Start** the game (**Story Mode**)  
-2. **Press** the **F4** key.  
+2. **Press** the **F4 key**.  
 
-If you see a console appear, it means that you have installed **ScriptHookVDotNet** successfully.
+If you see a **console** appear, it means that you have **installed ScriptHookVDotNet successfully**.
 
-To close the console hit **F4** again or **Escape**
+To close the **console** hit **F4** again or **Escape**
 
 **Note**: _We'll get rid of the **NativeTrainer** later, for now just ignore it._  
 
