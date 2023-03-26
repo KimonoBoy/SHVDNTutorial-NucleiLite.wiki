@@ -304,4 +304,7 @@ We use the **AddSubMenu() method** **defined** in the **NativeMenu class** to **
 Just like we added the **mainMenu** to the **menuPool** we need to **add any other menu** to the **pool** as well, even the **subMenus**  
 
 ## Conclusion
-We've set-up our **Menu** with **Sub Menus**, next we'll be implementing the different **scripts** we've **created** earlier into our **menus**.
+We've set-up our **Menu** with **Sub Menus**, next we'll be implementing the different **scripts** we've **created** earlier into our **menus**.  
+
+[Previous - NucleiLite Mod Menu](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu)  
+[Next - Implementing Fix Player Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Fix-Player-Script)  
