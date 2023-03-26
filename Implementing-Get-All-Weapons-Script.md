@@ -198,7 +198,11 @@ Go through all **Weapons** in the **collection** of **weapons**
 character.Weapons.Give(weaponHash, 100, false, true);
 ```  
 
-Use the **reference**-variable we created earlier to **access** the **Game.Player.Character**, then the **Weapons** of that **Character** and then we ```C#  Give(WeaponHash weaponHash, int ammoCount, bool equipNow, bool isAmmoLoaded)``` so the **weaponHash** currently being used in our loop, 100 ammo, don't equip it and load the ammunition  
+Use the **reference**-variable we created earlier to **access** the **Game.Player.Character**, then the **Weapons** of that **Character** and then we use the **Method** **Give** which looks like the following  
+```C#
+Give(WeaponHash weaponHash, int ammoCount, bool equipNow, bool isAmmoLoaded)
+```
+so the **weaponHash** currently being used in our loop, 100 ammo, don't equip it and load the ammunition  
 
 ```C#
 character.Weapons[weaponHash].Ammo = character.Weapons[weaponHash].MaxAmmo;
