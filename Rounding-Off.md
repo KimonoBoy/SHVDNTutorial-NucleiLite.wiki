@@ -27,3 +27,19 @@ When you've fiddled with different **scripts** and got your hands deep in the co
 **Note**: _I've created a small hidden section where you can see how I did the above **scripts** - [here](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Hidden-Extra-Scripts)_  
 
 ### I followed the Advanced Version
+If you've followed the **Advanced Version** - well done! Don't feel bad if you didn't quite understand all the **concepts**, the best way to learn is to **get your hands dirty with the code**, meaning **The more you Code, the Better you become**  
+
+Feel free to re-visit some of the sections you didn't quite understand.
+
+If you feel like you got a pretty good knowdledge on the following **topics**     
+
+* Data Types
+* Classes
+* Arrays and Collections
+* Methods
+* Variables
+* Events
+* Operators
+* Visual Studio in General  
+
+Then feel free to **continue** your **Journey** and **Create** a **Complete Mod Menu** following [Nuclei - Complete Mod](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) and its [Wiki](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki)
