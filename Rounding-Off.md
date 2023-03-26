@@ -19,7 +19,7 @@ If you followed the **Simplified Version** of the **Code Breakdown**-sections, I
 * Make a **Never Wanted**-script that can be **checked** in the **Menu** that **automatically** removes the **Wanted Level** of the **Player** if he gets any.  
 **Hint**: _Call it every **Tick**_  
 
-* Kill all **Nearby Peds** by the **press** of a **weapon**  
+* Kill all **Nearby Peds** by the **press** of a **button**  
 **Hint**: _There is a **World.GetAllPeds()** which returns an **array** of all **Peds** - you must filter out yourself in the **foreach**-loop so you don't die as well - so ensure the **ped** is not **Game.Player.Character** the **loop** itself would look like ```foreach(Ped ped in World.GetAllPeds())```_  
 
 When you've fiddled with different **scripts** and got your hands deep in the code - go back and try-out the **Advanced**-section of each **topic**, while this section won't **create new functionality**, it will help you better understand the **core concepts** of **C#** and **scripting** in general.  
