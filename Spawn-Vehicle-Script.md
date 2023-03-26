@@ -282,3 +282,6 @@ To summarize: This **code** allows the **script** to **efficiently manage system
 
 ## Conclusion
 We've created a **VehicleSpawner** **script** that can spawn any **Vehicle** in game, simply by passing in a **VehicleHash** to the **method** creating the **vehicle**  
+
+[Previous - Super Jump Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script)  
+[Next - Give All Weapons Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Give-all-Weapons-Script)  
