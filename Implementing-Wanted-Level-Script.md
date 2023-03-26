@@ -279,4 +279,7 @@ This **constructor** takes in **three parameters/arguments** - a **new object of
 **To Summarize**: **ItemChangedEventArgs<T> class** provides a **template** for **creating an object** that **represents the change of selection of an item**. By using a **type parameter**, this **class** can **work with any data type** specified by the user, making it **versatile** and **reusable**.
 
 ## Conclusion
-In this section we've **Created** a **Wanted Level**-implementation to our **Menu** which allows us to **change** the **Player's Current Wanted Level** to whatever **listItemWantedLevel**-value is set to. We've also talked about **indexing** which we'll be using later.
+In this section we've **Created** a **Wanted Level**-implementation to our **Menu** which allows us to **change** the **Player's Current Wanted Level** to whatever **listItemWantedLevel**-value is set to. We've also talked about **indexing** which we'll be using later.  
+
+[Previous - Implementing Invincible Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Invincible-Script)  
+[Next - Implementing Super Jump Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Super-Jump-Script)  
