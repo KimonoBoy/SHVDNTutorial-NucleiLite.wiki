@@ -28,3 +28,6 @@ This **version** is for **absolute beginners** who just want to have **some succ
 
 * **Code Breakdown - Advanced**  
 This **version** is for people ready to **improve** on their **overall knowledge** of **C#** and **programming in general**. It's **recommended** to have **some knowledge** of the **topics** covered in these sections **before continuing** to the [Nuclei (None-Lite edition)](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei)  
+
+[Previous - Our First Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script)  
+[Next - Fix Player Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Fix-Player-Script)  
