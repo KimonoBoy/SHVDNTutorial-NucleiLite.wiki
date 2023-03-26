@@ -102,7 +102,7 @@ namespace NucleiLite
 
                     vehicleModel.MarkAsNoLongerNeeded();
 
-                    Notification.Show($"Vehicle: {Vehicle.GetModelDisplayName(vehicleModel)} has been spawned!");
+                    Notification.Show($"Vehicle: {vehicleHash} has been spawned!");
                 };
                 vehicleSpawnerMenu.Add(itemSpawnVehicle);
             }
@@ -165,7 +165,7 @@ Just like in our **scripting**-section, the **Spawn Vehicle Menu** is a bit more
 
                     vehicleModel.MarkAsNoLongerNeeded();
 
-                    Notification.Show($"Vehicle: {Vehicle.GetModelDisplayName(vehicleModel)} has been spawned!");
+                    Notification.Show($"Vehicle: {vehicleHash} has been spawned!");
                 };
                 vehicleSpawnerMenu.Add(itemSpawnVehicle);
             }
