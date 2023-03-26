@@ -1,4 +1,4 @@
-We've covered a few different **scripts** such as **Fix Player** and **Invincible** all of which are **scripts** that only needs to be called once. But the **GTA Game Engine** also allows us to call **scripts** every frame - which is roughly 60 times per second. We use something called **Ticks** to perform these kind of tasks. The **advanced** section of this **script** will elaborate on the use of **Ticks**, **variables** and **string**-manipulation  
+We've covered a few different **scripts** such as **Fix Player** and **Invincible** all of which are **scripts** that only needs to be called once. But the **GTA Game Engine** also allows us to call **scripts** every frame - which is roughly 60 times per second. We use something called **Ticks** to perform these kind of tasks. The **advanced** section of this **script** will elaborate on the use of **Ticks**, **variables** and **string-manipulation**  
 
 ## The Code
 
@@ -68,7 +68,7 @@ So we **create** a **variable** that is of type **bool** and the **default** val
     }
 ```
 
-Just like the **KeyDown** is an **event** that is triggered when a **Key** is **Pressed down** the **Tick** is an **event** that is called many times a second - always listening for changes.  
+Just like the **KeyDown** is an **event** that is **triggered** when a **Key** is **Pressed down** the **Tick** is an **event** that is **triggered many times a second** - always **listening** for **changes**.  
 
 ***  
 
@@ -83,7 +83,7 @@ Just like the **KeyDown** is an **event** that is triggered when a **Key** is **
     }
 ```
 
-When the **Player** **presses** the **H** **key** and the **Control** **key** simoultaniously we change the value of the **canSuperJump** **variable** we defined earlier - the **!** to the right-hand side of the equal sign says that we should set the **canSuperJump** variable to whatever **value** it is currently not. 
+When the **Player** **presses** the **H** **key** and the **Control** **key** **simoultaniously** we change the **value** of the **canSuperJump** **variable** we **defined** earlier - the **!** to the **right-hand side** of the **equal sign** says that we should set the **canSuperJump** **variable** to whatever **value** it is **currently not**. 
 
 ***  
 
@@ -104,7 +104,7 @@ When the **Player** **presses** the **H** **key** and the **Control** **key** si
     }
 ```
 
-The **Notification.Show()** takes the tekst **Super Jump:** and **appends** (**adds**) the **value** of the **canSuperJump**-variable to the sentence. The **.ToString()** is used to display the **value** of a **type** as a **string**  
+The **Notification.Show()** takes the **text** - **Super Jump:** and **appends** (**adds**) the **value** of the **canSuperJump variable** to the **sentence**. The **.ToString()** is used to **display** the **value** of a **type** as a **string**  
 
 ***  
 
@@ -118,14 +118,14 @@ The **Notification.Show()** takes the tekst **Super Jump:** and **appends** (**a
     }
 ```
 
-Remember how our **Tick** checks the code inside it roughly 60 times a second? So this **method** is constantly updating - so many times a second we ask **if** **canSuperJump** is **true** and if it is we call the **Game.Player.SetSuperJumpThisFrame();** which allows the **Player** to **Super Jump** that one frame.  
+Remember how our **Tick** checks the **code** inside it roughly **60 times a second**? So this **method** is **constantly updating** - meaning that **many times a second** we ask **if** **canSuperJump** is **true** and **if** it is we call the **Game.Player.SetSuperJumpThisFrame();** which allows the **Player** to **Super Jump** that one frame.  
 
 ## Code Breakdown - Advanced
 ```C#
 bool canSuperJump = false;
 ```  
 
-**Variables** are **core** concepts of almost any programming language. **Variables** allows us to **store** values in one part of our code and re-use them or change their **value** in other parts. **Variables** are also great for helping the overall **code structure** and **readability**, and they make it easier to access **values** multiple times. To **create** a **variable** in **C#** we first specify the **Data Type**, then the **variable**-name and then we assign a **value** to it by the **=** operator - the **value** assigned must always **correspond** to the defined **Data Type**  
+**Variables** are **core concepts** of almost any **programming language**. **Variables** allows us to **store** **values** in **one part** of our **code** and **re-use them** or **change their value** in **other parts**. **Variables** are also great for helping the overall **code structure** and **readability**, and they make it **easier** to **access values** multiple times. To **create** a **variable** in **C#** we first specify the **Data Type**, then the **variable**-name and then we assign a **value** to it by the **=** operator - the **value** assigned must always **correspond** to the defined **Data Type**  
 
 You can learn more about **variables** at [Variables](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/variables) and more about **Simple Data Types** at [Simple Data Types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/types#835-simple-types)  
 
@@ -141,9 +141,9 @@ Later we'll cover more **Complex Data Types** like **classes**
     }
 ```
 
-We've already covered the **KeyDown**-event, so let's focus solely on the **Tick**-event. In **ScriptHookVDotNet**, the **Tick** refers to a **method** that is called once per game tick (which occurs approximately every 16ms).
+We've already covered the **KeyDown event**, so let's focus solely on the **Tick event**. In **ScriptHookVDotNet**, the **Tick** refers to a **method** that is **called once per game tick** (which occurs approximately every 16ms).
 
-The **Tick** **method** is a **method** defined in the **Script class** (from which we **inherit**), which is the **base class** for all **scripts** in **ScriptHookVDotNet**. It is **called** by the game engine **every tick** and is where developers can put code that they want to run continuously, such as checking for input from the player, updating the position of a character or object, or checking for collisions. This means that everything inside the **code block below** runs everything inside it roughly 60 times per second  
+The **Tick** **method** is a **method** defined in the **Script class** (from which we **inherit**), which is the **base class** for all **scripts** in **ScriptHookVDotNet**. It is **called** by the game engine **every tick** and is where developers can put **code** that they want to **run continuously**, such as **checking for input** from the **player**, **updating the position of a character or object**, or **checking for collisions**. This means that everything inside the **code block below** runs everything inside it roughly **60 times per second**  
 
 ```C#
     public void OnTick(object sender, EventArgs e)
