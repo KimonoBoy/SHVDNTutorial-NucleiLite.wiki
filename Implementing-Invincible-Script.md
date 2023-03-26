@@ -348,3 +348,6 @@ You can learn more about it here [String Interpolation](https://learn.microsoft.
 
 ## Conclusion  
 We've **implemented** our **Invincible**-script to our **Menu** - we can now set the **Character** **Invincible** or **Not** depending on the **checked**-state of our **NativeCheckboxItem** called **checkBoxInvincible**  
+
+[Previous - Implementing Fix Player Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Fix-Player-Script)  
+[Next - Implementing Wanted Level Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Wanted-Level-Script)  
