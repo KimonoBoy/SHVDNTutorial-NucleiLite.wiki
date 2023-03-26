@@ -249,3 +249,6 @@ So, **character.Weapons[weaponHash] retrieves** the **Weapon object** that **cor
 
 ## Conclusion
 We've **implemented** our **Give All Weapons Script** to our **Weapons Menu** - the **Give All Weapons**-item gives the **Player** all valid **Weapons** in the **Game** by going through an **Array** that is the entire **WeaponHash**-enum, once the **weapon** has been **added** to the **Player** we access the **Weapon** by using **indexing** and **updating** the **ammoCount** of that **weapon**  
+
+[Previous - Implementing Spawn Vehicle Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Spawn-Vehicle-Script)  
+[Next - Round-Off](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Rounding-Off)   
