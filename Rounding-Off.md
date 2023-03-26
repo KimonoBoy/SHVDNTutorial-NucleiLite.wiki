@@ -4,3 +4,24 @@ If you've made it this far, well done! I'm proud of you! You did amazing!!
 We've **created** a **script** for **Grand Theft Auto V** using **C#**, **ScriptHookV** and **ScriptHookVDotNet** as well as the **LemonUI**-library to **create** associated **menus**. The **mod**, called **NucleiLite**, **adds** a **variety of features** to the **game**, including a **main menu** with **submenus** for **player**, **vehicle spawner**, and **weapon** options. The **player menu** includes options for **fixing the player's health and armor**, **making the player invincible**, **adjusting the player's wanted level**, and **enabling a super jump**. The **weapons menu** allows the player to **gain all weapons with max ammunition**. The **vehicle spawner menu** allows the player to **spawn any vehicle** from the **game** in **front of them**. The **mod** is **activated** by **pressing** the **F5 key** and can be **navigated using the mouse or arrow keys**.  
 
 ## Where to Next?
+Depending on what you did to get to this point, I have a few suggestions for you.
+
+### I followed the Simplified Version
+If you followed the **Simplified Version** of the **Code Breakdown**-sections, I **highly recommend** you try **developing** a few **simple scripts** of your own - and if you encounter hiccups, ask for help on the [GTAForums](https://gtaforums.com/forum/370-gta-v/) or [GTA5-mods](https://forums.gta5-mods.com/category/5/general-modding-discussion)  
+
+#### Ideas for **simple scripts**
+* When you **Spawn** a **Vehicle** put the **Player** in the **Driver-Seat** immediately, if the **checkBoxWarpInSpawned** is **checked**.
+**Hint**: _The Game.Player.Character has a **SetIntoVehicle**-method_  
+
+* Make your **Weapon** shoot **Fire-Bullets** or **Explosive-Bullets** if the **feature** is **checked** in the **Menu**   
+**Hint**: _Must be placed inside a **Tick** and is part of the **Game.Player**_  
+
+* Make a **Never Wanted**-script that can be **checked** in the **Menu** that **automatically** removes the **Wanted Level** of the **Player** if he gets any.  
+**Hint**: _Call it every **Tick**_  
+
+* Kill all **Nearby Peds** by the **press** of a **weapon**  
+**Hint**: _There is a **World.GetAllPeds()** which returns an **array** of all **Peds** - you must filter out yourself in the **foreach**-loop so you don't die as well - so ensure the **Ped** is not **Game.Player.Character**_  
+
+When you've fiddled with different **scripts** and got your hands deep in the code - go back and try-out the **Advanced**-section of each **topic**, while this section won't **create new functionality**, it will help you better understand the **core concepts** of **C#** and **scripting** in general.  
+
+### I followed the Advanced Version
