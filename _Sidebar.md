@@ -119,7 +119,7 @@
     * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Super-Jump-Script#code-breakdown---simplified)  
     * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Super-Jump-Script#conclusion)  
 
-  * [Implementing Spawn Vehicle Script]()
+  * [Implementing Spawn Vehicle Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Spawn-Vehicle-Script)
     * [The Code]()  
     * [Code Breakdown - Simplified]()  
     * [Code Breakdown - Advanced]()  
