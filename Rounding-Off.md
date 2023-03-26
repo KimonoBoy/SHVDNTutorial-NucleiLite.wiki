@@ -10,7 +10,7 @@ Depending on what you did to get to this point, I have a few suggestions for you
 If you followed the **Simplified Version** of the **Code Breakdown**-sections, I **highly recommend** you try **developing** a few **simple scripts** of your own - and if you encounter hiccups, ask for help on the [GTAForums](https://gtaforums.com/forum/370-gta-v/) or [GTA5-mods](https://forums.gta5-mods.com/category/5/general-modding-discussion)  
 
 #### Ideas for **simple scripts**
-* When you **Spawn** a **Vehicle** put the **Player** in the **Driver-Seat** immediately, if the **checkBoxWarpInSpawned** is **checked**.
+* When you **Spawn** a **Vehicle** put the **Player** in the **Driver-Seat** immediately, if the **checkBoxWarpInSpawned** is **checked**.  
 **Hint**: _The Game.Player.Character has a **SetIntoVehicle**-method_  
 
 * Make your **Weapon** shoot **Fire-Bullets** or **Explosive-Bullets** if the **feature** is **checked** in the **Menu**   
