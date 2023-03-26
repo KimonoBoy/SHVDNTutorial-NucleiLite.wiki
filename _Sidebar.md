@@ -121,9 +121,9 @@
 
   * [Implementing Spawn Vehicle Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Spawn-Vehicle-Script)
     * [The Code](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Spawn-Vehicle-Script#the-code)  
-    * [Code Breakdown - Simplified]()  
-    * [Code Breakdown - Advanced]()  
-    * [Conclusion]()  
+    * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Spawn-Vehicle-Script#code-breakdown---simplified)  
+    * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Spawn-Vehicle-Script#code-breakdown---advanced)  
+    * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Spawn-Vehicle-Script#conclusion)  
 
   * [Implementing Give All Weapons Script]()
     * [The Code]()  
