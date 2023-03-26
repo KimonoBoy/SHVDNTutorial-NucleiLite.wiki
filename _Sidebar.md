@@ -132,5 +132,5 @@
     * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Get-All-Weapons-Script#conclusion)  
 
 ## Rounding Off
-* [Conclusion]()  
-* [Where to Next?]()  
+* [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Rounding-Off)  
+* [Where to Next?](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Rounding-Off#where-to-next)  
