@@ -11,7 +11,7 @@ If you followed the **Simplified Version** of the **Code Breakdown**-sections, I
 
 #### Ideas for **simple scripts**
 * When you **Spawn** a **Vehicle** put the **Player** in the **Driver-Seat** immediately, if the **checkBoxWarpInSpawned** is **checked**.  
-**Hint**: _The **Game.Player.Character** has a **SetIntoVehicle**-method_  
+**Hint**: _The **Game.Player.Character** has a **SetIntoVehicle**-method and there is a **VehicleSeat**-enum_  
 
 * Make your **Weapon** shoot **Fire-Bullets** or **Explosive-Bullets** if the **feature** is **checked** in the **Menu**   
 **Hint**: _Must be placed inside a **Tick** and is part of the **Game.Player**_  
