@@ -208,7 +208,7 @@ so the **weaponHash** currently being used in our loop, 100 ammo, don't equip it
 character.Weapons[weaponHash].Ammo = character.Weapons[weaponHash].MaxAmmo;
 ```
 
-Since we don't equip each weapon after we've added them, we can use **indexing** to **access** that specific **weapon** by providing the **weaponHash** inside the **[]** brackets
+Since we don't equip each weapon after we've added them using the **equipNow**-parameter, we can use **indexing** to **access** that specific **weapon** by providing the **weaponHash** inside the **[]** brackets
 
 To summarize: We **loop** through every valid **WeaponHash** in our **Enum of type WeaponHash**, then give the **character** each **weapon** and finally updating the **ammoCount** of the **weapon**  
 
