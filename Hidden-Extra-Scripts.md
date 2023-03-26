@@ -221,4 +221,37 @@ One thing is to adjust the **Wanted Level**, but wouldn't it be nice if we could
 
 ![image](https://user-images.githubusercontent.com/126190439/227780179-60732d6b-4cce-4395-b548-ce772718df7b.png)  
 
+## Kill All Peds
+This is actually quite **simple** - we need a **keypress** and **if** that key is **pressed** - **kill** all **peds**  
+
+### Procedure
+1. In your **OnKeyDown**-method **Copy** and **Paste** the following  
+
+```C#
+        private void OnKeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.F5)
+            {
+                mainMenu.Visible = !mainMenu.Visible;                
+            }
+
+            if (e.KeyCode == Keys.K && e.Control)
+            {
+                int numPeds = 0;
+                foreach(Ped ped in World.GetAllPeds())
+                {
+                    if (ped != Game.Player.Character)
+                    {
+                        ped.Kill();
+                        numPeds++;
+                    }
+                }
+                Notification.Show($"You've killed a total of: {numPeds}");
+            }
+        }
+```  
+
+2. **Press** **CTRL + K** and **boom**  
+
+![image](https://user-images.githubusercontent.com/126190439/227780449-9db3e915-7705-4b78-ba64-727e63984ba8.png)  
 
