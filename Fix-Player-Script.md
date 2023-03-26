@@ -1,6 +1,6 @@
-In this section, we will create a straightforward **Script** that allows the **Player** to restore their **Health** and **Armor** by **pressing** a **button**.
+In this **section**, we will **create** a **straightforward** **Script** that allows the **Player** to **restore** their **Health** and **Armor** by **pressing** a **button**.
 
-**Note**: _While we will briefly go over the **Setup** and **Testing** process again, this will not be done in every **Script** as it remains the same for all updates. Just keep in mind that whenever you add new scripts or modify existing ones, a reload is required._  
+**Note**: _While we will **briefly cover** the **Setup** and **Testing** **process** again, this will **not be done** in **every Script** as it **remains** the **same** for **all updates**. Just **keep in mind** that whenever you **add** new **scripts** or **modify existing ones**, a **reload** is **required**._  
 
 ## Setup
 Just like we did in our **Hello GTA V** **Script** from the previous section, we need to create a new **.cs** file. We'll call this one **FixPlayer.cs**  
