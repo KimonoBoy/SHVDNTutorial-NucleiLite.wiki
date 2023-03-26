@@ -90,15 +90,15 @@ namespace NucleiLite
         {
             foreach(VehicleHash vehicleHash in Enum.GetValues(typeof(VehicleHash)))
             {
-                var itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a {vehicleHash} right in front of you!");
+                NativeItem itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a {vehicleHash} right in front of you!");
                 itemSpawnVehicle.Activated += (sender, args) =>
                 {
-                    var character = Game.Player.Character;
+                    Ped character = Game.Player.Character;
 
-                    var vehicleModel = new Model(vehicleHash);
+                    Model vehicleModel = new Model(vehicleHash);
                     vehicleModel.Request();
 
-                    var vehicle = World.CreateVehicle(vehicleModel, character.Position + character.ForwardVector * 3.0f, character.Heading + 90.0f);
+                    Vehicle vehicle = World.CreateVehicle(vehicleModel, character.Position + character.ForwardVector * 3.0f, character.Heading + 90.0f);
 
                     vehicleModel.MarkAsNoLongerNeeded();
 
@@ -153,15 +153,15 @@ Just like in our **scripting**-section, the **Spawn Vehicle Menu** is a bit more
         {
             foreach(VehicleHash vehicleHash in Enum.GetValues(typeof(VehicleHash)))
             {
-                var itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a {vehicleHash} right in front of you!");
+                NativeItem itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a {vehicleHash} right in front of you!");
                 itemSpawnVehicle.Activated += (sender, args) =>
                 {
-                    var character = Game.Player.Character;
+                    Ped character = Game.Player.Character;
 
-                    var vehicleModel = new Model(vehicleHash);
+                    Model vehicleModel = new Model(vehicleHash);
                     vehicleModel.Request();
 
-                    var vehicle = World.CreateVehicle(vehicleModel, character.Position + character.ForwardVector * 3.0f, character.Heading + 90.0f);
+                    Vehicle vehicle = World.CreateVehicle(vehicleModel, character.Position + character.ForwardVector * 3.0f, character.Heading + 90.0f);
 
                     vehicleModel.MarkAsNoLongerNeeded();
 
@@ -185,5 +185,88 @@ Let's try to phrase it in a simple and human-readable manner: Take all **Vehicle
 See the **Advanced**-section for further information  
 
 ## Code Breakdown - Advanced
+```C#
+        private void CreateVehicleSpawnerMenu()
+        {
+            foreach(VehicleHash vehicleHash in Enum.GetValues(typeof(VehicleHash)))
+            {
+                NativeItem itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a {vehicleHash} right in front of you!");
+                itemSpawnVehicle.Activated += (sender, args) =>
+                {
+                    Ped character = Game.Player.Character;
+
+                    Model vehicleModel = new Model(vehicleHash);
+                    vehicleModel.Request();
+
+                    Vehicle vehicle = World.CreateVehicle(vehicleModel, character.Position + character.ForwardVector * 3.0f, character.Heading + 90.0f);
+
+                    vehicleModel.MarkAsNoLongerNeeded();
+
+                    Notification.Show($"Vehicle: {vehicleHash} has been spawned!");
+                };
+                vehicleSpawnerMenu.Add(itemSpawnVehicle);
+            }
+        }
+```  
+
+We've already covered **loops** in our **[Give All Weapons - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Give-all-Weapons-Script#code-breakdown---advanced)**-section - but let's have a in-depth look at what's going on here  
+
+```C#
+foreach(VehicleHash vehicleHash in Enum.GetValues(typeof(VehicleHash)))
+{
+    // Code here
+}
+```  
+
+The "VehicleHash" enum is a built-in enum in GTA V that represents all available vehicles in the game. We use the "Enum.GetValues" method to retrieve an array of all values in the "VehicleHash" enum, and then loop through each value using a "foreach" loop.
+
+You can learn more about [Enums](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum)  
+You can see the definition of the **Enum.GetValues()**-method [here](https://learn.microsoft.com/en-us/dotnet/api/system.enum.getvalues?view=net-7.0)  
+
+```C#
+NativeItem itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a {vehicleHash} right in front of you!");
+```  
+
+We create a new "NativeItem" instance for each vehicle hash in the "VehicleHash" enum, we set the display text to the name of the vehicle using the "ToString" method of the VehicleHash, and we set the description to "Spawns a [vehicle name] right in front of you!" using **string interpolation**.  
+
+You can learn more about [String Interpolation](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated)  
+
+```C#
+itemSpawnVehicle.Activated += (sender, args) =>
+```
+
+Create a **lambda expression** to handle the **Activated**-event for each menu item
+
+You can learn more about [Lambda Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions)  
+
+```C#
+Ped character = Game.Player.Character;
+```  
+
+Creates a **variable** to hold the **value** of the **Game.Player.Character** where the **Character** represents the **Character** the **Player** is currently playing.  
+
+```C#
+Model vehicleModel = new Model(vehicleHash);
+vehicleModel.Request();
+```  
+
+We create a new instance of the vehicle model using the corresponding vehicle hash, and request the model using the "Request" method to ensure that it's loaded into memory before we attempt to create the vehicle itself.  
+
+We've also covered the **Model**-object and its resources at [Vehicle Spawner Script - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---advanced)  
+
+```C#
+Vehicle vehicle = World.CreateVehicle(vehicleModel, character.Position + character.ForwardVector * 3.0f, character.Heading + 90.0f);
+```
+
+We then create a new instance of the vehicle using the "World.CreateVehicle" method, passing in the vehicle model, the player's position offset by a distance of 3 units in the forward direction (using the "ForwardVector" property of the character), and the player's heading plus 90 degrees (to ensure that the vehicle is spawned facing perpendicular to the player's direction - meaning the **driver-seat** will be right infront of the **Player**).  
+
+```C#
+vehicleModel.MarkAsNoLongerNeeded();
+```
+
+Finally, we mark the vehicle model as no longer needed using the "MarkAsNoLongerNeeded" method, since we're done with it after creating the vehicle. We also display a notification to the player indicating that the vehicle has been spawned.  
+
+Again, have a look for a more detailed in-depth explanation at [Vehicle Spawner Script - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---advanced)  
 
 ## Conclusion
+The "CreateVehicleSpawnerMenu()" method creates a submenu for spawning vehicles in the game. It loops through all values in the "VehicleHash" enum and creates a new menu item for each vehicle, using a lambda expression to handle the "Activated" event for each item. The lambda expression creates a new instance of the corresponding vehicle at the player's position with a heading of 90 degrees to the player's current heading. The submenu is added to the main menu using the "AddSubMenu" method. Overall, the method creates a dynamic vehicle spawner menu that allows the player to spawn any vehicle in the game.
