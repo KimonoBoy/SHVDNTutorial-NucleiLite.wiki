@@ -24,6 +24,6 @@ If you followed the **Simplified Version** of the **Code Breakdown**-sections, I
 
 When you've fiddled with different **scripts** and got your hands deep in the code - go back and try-out the **Advanced**-section of each **topic**, while this section won't **create new functionality**, it will help you better understand the **core concepts** of **C#** and **scripting** in general.  
 
-**Note**: _I've created a small hidden section where you can see how I did the above **scripts** - [here]()_  
+**Note**: _I've created a small hidden section where you can see how I did the above **scripts** - [here](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Hidden-Extra-Scripts)_  
 
 ### I followed the Advanced Version
