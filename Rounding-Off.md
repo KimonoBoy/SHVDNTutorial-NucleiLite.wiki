@@ -42,4 +42,6 @@ If you feel like you got a pretty good knowdledge on the following **topics**
 * Operators
 * Visual Studio in General  
 
-Then feel free to **continue** your **Journey** and **Create** a **Complete Mod Menu** following [Nuclei - Complete Mod](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) and its [Wiki](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki)
+Then feel free to **continue** your **Journey** and **Create** a **Complete Mod Menu** following [Nuclei - Complete Mod](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) and its [Wiki](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki)  
+
+[Previous - Implementing Give All Weapons Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Get-All-Weapons-Script)  
