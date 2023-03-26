@@ -1,4 +1,4 @@
-We've covered a few different **scripts** such as **Fix Player** and **Invincible** all of which are **scripts** that only needs to be called once. But the **GTA Game Engine** also allows us to call **scripts** every frame - which is roughly 60 times per second. We use something called **Ticks** to perform these kind of tasks. The **advanced** section of this **script** will elaborate on the use of **Ticks**, **variables** and **string-manipulation**  
+We've covered a few different **scripts** such as **Fix Player** and **Invincible** all of which are **scripts** that only needs to be called once. But the **GTA Game Engine** also allows us to call **scripts** every frame - which is roughly **60 times per second**. We use something called **Ticks** to perform these kind of tasks. The **advanced** section of this **script** will elaborate on the use of **Ticks**, **variables** and **string-manipulation**  
 
 ## The Code
 
@@ -52,7 +52,7 @@ A few new things are going on here, let's break it down
 ```  
 We assign a **variable** that is of type **bool**  
 
-**Variable**: _A **variable** is a self-defined named storage in memory - a **variable** can store any **value** (even entire classes like **FixPlayer**) and be called for later use. A variable can be re-assigned and changed, unless we explicitly tell it not to (more on readonly and constants later)._  
+**Variable**: _A **variable** is a self-defined named storage in memory - a **variable** can store any **value** (even entire classes like **FixPlayer**) and be called for later use. A variable can be re-assigned and changed, unless we explicitly tell it not to (more on readonly and constants in [Nuclei - Complete Mod](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki))._  
 
 **bool**: _A bool is a **Data Type** that defaults to either **true** or **false**_  
 
