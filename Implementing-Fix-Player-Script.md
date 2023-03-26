@@ -305,4 +305,7 @@ playerMenu.Add(itemFixPlayer);
 Finally, we **add** the new **NativeItem** to it's associated **menu** which is the **playerMenu** in our **case**  
 
 ### Conclusion
-We've implemented the **Fix Player Script** we've **created** earlier into our **Menu** - we can now **Restore Health and Armor** simply by selecting the **item** from our **Menu** 
+We've implemented the **Fix Player Script** we've **created** earlier into our **Menu** - we can now **Restore Health and Armor** simply by selecting the **item** from our **Menu**  
+
+[Previous - Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu)  
+[Next - Implementing Invincible Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Invincible-Script)  
