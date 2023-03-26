@@ -87,7 +87,7 @@ These first few lines of **code** are **importing libraries** that allow the **c
 public class FixPlayer : Script
 ```  
 
-Next, a **class** called **FixPlayer** is created. This **class** inherits from a class called **Script**, which is part of the **ScriptHookVDotNet GTA** library. This means that the **FixPlayer class** can access and use features from the **Script class** to manipulate the **game**.  
+Next, a **class** called **FixPlayer** is **created**. This **class** will **inherit** from a **class** called **Script**, which is part of the **ScriptHookVDotNet library**. This means that the **FixPlayer class** can **access** and **use features** from the **Script class** to **manipulate** the **game**.  
 
 ***
 
@@ -98,9 +98,9 @@ public FixPlayer()
 }
 ```
 
-The **FixPlayer class** has a **constructor** method called **FixPlayer**, which is called when an instance of the **class** is created (when a new **FixPlayer** object is created). Inside this **constructor** method, there is an **event handler** called **KeyDown**.
+The **FixPlayer class** has a **constructor method** called **FixPlayer**, which is called when an **instance** of the **class** is **created** (when a new **FixPlayer object** is **created**). Inside this **constructor method**, there is an **event handler** called **KeyDown**.
 
-An **event** is something that happens - e.g. the user presses a **button**.  
+An **event** is something that **happens** - e.g. the **user presses** a **button**.  
 
 ***
 
@@ -108,7 +108,7 @@ An **event** is something that happens - e.g. the user presses a **button**.
 KeyDown += OnKeyDown;
 ```
 
-The **KeyDown event** is triggered when a keyboard **key** is **pressed down**. The **+=** operator is used to **add** the **OnKeyDown method** as a **listener** to this **event**. This means that when the **KeyDown** event is triggered, the **OnKeyDown method** will be called.  
+The **KeyDown event** is **triggered** when a **key** is **pressed down**. The **+= operator** is used to **add** the **OnKeyDown method** as a **listener** to this **event**. This means that when the **KeyDown event** is **triggered**, the **OnKeyDown method** will be **called**.  
 
 ***
 
@@ -116,7 +116,7 @@ The **KeyDown event** is triggered when a keyboard **key** is **pressed down**. 
 public void OnKeyDown(object sender, KeyEventArgs e)
 ```  
 
-The **OnKeyDown method** takes two arguments (accepts two inputs): an **object** called **sender** and a **KeyEventArgs object** called **e**. The **sender object** is used to **identify** the **source** of the **event**. The **KeyEventArgs object** contains information about the keyboard **key** that was **pressed**.  
+The **OnKeyDown method** takes **two arguments** (accepts **two inputs**): an **object** called **sender** and a **KeyEventArgs object** called **e**. The **sender object** is used to **identify** the **source** of the **event**. The **KeyEventArgs object** **contains information** about the **key** that was **pressed**.  
 
 ***
 
@@ -131,12 +131,12 @@ if (e.KeyCode == Keys.F && e.Control)
 
 **Note**: _You can see a full list of valid **KeyCodes** at [System.Windows.Forms.Keys](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?redirectedfrom=MSDN&view=windowsdesktop-7.0)_  
 
-Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and (**&&**) the **Control key** were **pressed simultaneously**. **If** this condition is **true**, the player's character's **Health** and **Armor** are restored to their maximum values.
+Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and (**&&**) the **Control key** were **pressed simultaneously**. **If** this **condition** is **true**, the **Character** the **Player** is currently **Playing** as has its **Health** and **Armor** **restored** to their **maximum values**.
 
-The **Notification.Show()** method is used to display a **message** on the **screen**, letting the player know that their health and armor have been restored.
+The **Notification.Show()** **method** is used to **display** a **message** on the **screen**, letting the **Player** know that their **health** and **armor** have been **restored**.
 
 ## Code Breakdown - Advanced
-For those of you who wish to learn more about **C#** in general and understand some of the core concepts.
+For those of you who wish to learn more about **C#** in general and understand some of the **core concepts**.
 
 ```C#
 using System;
@@ -145,13 +145,13 @@ using GTA;
 using GTA.UI;
 ```
 
-**C#** is a popular **Object-Oriented Programming** language that is used to develop a wide range of **software applications**. The essence of **Object-Oriented Programming** is that software applications are composed of various smaller **objects** that work together to create a cohesive software experience. 
+**C#** is a popular **Object-Oriented Programming** language that is used to develop a wide range of **software applications**. The essence of **Object-Oriented Programming** is that **software applications** are composed of various smaller **objects** that **work together** to **create** a **cohesive software experience**. 
 
-For instance, in **C#**, you can create **objects** by creating new instances of e.g. the class **FixPlayer.cs** and **HelloGTAV.cs**, **objects** can work together to form a larger software application. These **objects** are usually created using **classes**, which define their **properties** and **behaviors**.  
+For instance, in **C#**, you can **create** **objects** by **creating** **new instances** of e.g. the **class** -  **FixPlayer.cs** and **HelloGTAV.cs**, **objects** can **work together** to **form** a **larger software application**. These **objects** are usually **created** using **classes**, which define their **properties** and **behaviors**.  
 
 You can learn more about **Object-Oriented Programming** at [Object Oriented Programming](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop)  
 
-**Objects** can also rely on other **libraries** or **frameworks** to perform specific functions. For example, the **ScriptHookVDotNet** is a **framework** that provides access to the **Grand Theft Auto V** (**GTA V**) game engine in **C#**. To use this **framework**, you need to add a reference to it in your code using the **using** statement.
+**Objects** can also rely on other **libraries** or **frameworks** to perform specific functions. For example, the **ScriptHookVDotNet** is a **framework** that provides access to the **Grand Theft Auto V** (**GTA V**) game engine in **.NET**. To use this **framework**, you need to **add** a **reference** to it in your **code** using the **using** statement.
 
 By adding a reference to **ScriptHookVDotNet**, your **FixPlayer.cs** **object** can access the **GTA** functionality provided by the **framework**. The **using** statement is, therefore, a powerful feature in **C#** that allows you to leverage the functionality of other **libraries** and **frameworks** to create more robust and efficient software applications.
 
