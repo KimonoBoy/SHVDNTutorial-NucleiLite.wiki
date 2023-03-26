@@ -270,4 +270,7 @@ Finally, we **mark** the **vehicle model** as **no longer needed** using the **M
 Again, have a look for a more detailed in-depth explanation at [Vehicle Spawner Script - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---advanced)  
 
 ## Conclusion
-The **CreateVehicleSpawnerMenu() method** creates a **submenu** for **spawning vehicles**. It **loops through all values** in the **VehicleHash enum** and **creates** a **new menu item for each vehicle**, using an **anonymous method** and **lambda expression** to **handle the Activated event** for each item. The **anonymous method creates a new instance** of the **corresponding vehicle** at the **player's position** with a **heading of 90 degrees** to the **player's current heading**. The **submenu** is **added** to the **main menu** using the **AddSubMenu method**. 
+The **CreateVehicleSpawnerMenu() method** creates a **submenu** for **spawning vehicles**. It **loops through all values** in the **VehicleHash enum** and **creates** a **new menu item for each vehicle**, using an **anonymous method** and **lambda expression** to **handle the Activated event** for each item. The **anonymous method creates a new instance** of the **corresponding vehicle** at the **player's position** with a **heading of 90 degrees** to the **player's current heading**. The **submenu** is **added** to the **main menu** using the **AddSubMenu method**.   
+
+[Previous - Implementing Super Jump Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Super-Jump-Script)  
+[Next - Implementing Give All Weapons Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Get-All-Weapons-Script)  
