@@ -20,7 +20,7 @@ If you followed the **Simplified Version** of the **Code Breakdown**-sections, I
 **Hint**: _Call it every **Tick**_  
 
 * Kill all **Nearby Peds** by the **press** of a **button**  
-**Hint**: _There is a **World.GetAllPeds()** which returns an **array** of all **Peds** - you must filter out yourself in the **foreach**-loop so you don't die as well - so ensure the **ped** is not **Game.Player.Character** the **loop** itself would look like ```foreach(Ped ped in World.GetAllPeds())```_  
+**Hint**: _There is a **World.GetAllPeds()** which returns an **array** of all **Peds** - you must filter out yourself in the **foreach**-loop so you don't die as well - so ensure the **ped** is not **Game.Player.Character** the **loop** itself would look like ```foreach(Ped ped in World.GetAllPeds())```(the **Ped**-class contains a **Kill**-method)_  
 
 When you've fiddled with different **scripts** and got your hands deep in the code - go back and try-out the **Advanced**-section of each **topic**, while this section won't **create new functionality**, it will help you better understand the **core concepts** of **C#** and **scripting** in general.  
 
