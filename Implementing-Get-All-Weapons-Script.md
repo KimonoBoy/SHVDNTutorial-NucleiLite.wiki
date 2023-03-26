@@ -243,7 +243,9 @@ You can learn more about [Arrays and Collections](https://learn.microsoft.com/en
 
 In our case - to retrieve a specific weapon from the WeaponCollection, we use the weapon's unique identifier, which is represented by the weaponHash variable. The weaponHash variable is an instance of the WeaponHash enumeration, which contains a list of all available weapon types in the game.
 
-So, character.Weapons[weaponHash] retrieves the Weapon object that corresponds to the weapon type represented by weaponHash. We can then access properties and methods of this Weapon object to manipulate the weapon's state, for instance - changing the ammunition.
+So, character.Weapons[weaponHash] retrieves the Weapon object that corresponds to the weapon type represented by weaponHash. We can then access properties and methods of this Weapon object to manipulate the weapon's state, for instance - changing the ammunition.  
+
+**Note**: _In order to **access** the **weapon** by the **weaponHash**-indexing the **weapon** has to be a part of the **Player's** current arsenal, that is why we first **Give** the **Weapon** and then **Access** it by the **index**_  
 
 ## Conclusion
 We've **implemented** our **Give All Weapons Script** to our **Weapons Menu** - the **Give All Weapons**-item gives the **Player** all valid **Weapons** in the **Game** by going through an **Array** that is the entire **WeaponHash**-enum, once the **weapon** has been **added** to the **Player** we access the **Weapon** by using **indexing** and **updating** the **ammoCount** of that **weapon**  
