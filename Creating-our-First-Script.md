@@ -1,4 +1,4 @@
-Welcome to the exciting world of Grand Theft Auto V scripting! In this section, we will dive into creating our very first script using ScriptHookVDotNet. We will keep it simple, with no code breakdown, and focus solely on how to create a new script and add it to the game. This will be a great starting point for those who are completely new to scripting and want to see how it's done in a straightforward and easy-to-follow manner. So buckle up, and let's get started on our first script!
+Welcome to the exciting world of **Grand Theft Auto V scripting**! In this section, we will dive into **creating** our very **first script** using **ScriptHookVDotNet**. We will keep it **simple**, with **no code breakdown**, and **focus** solely on how to **create a new script** and **add it to the game**. This will be a **great starting point** for those who are **completely new to scripting** and want to see how it's done in a **straightforward** and **easy-to-follow manner**. So **buckle up**, and let's get **started** on our **first script**!
 
 ## Creating a new Script File (VSCode)
 1. **Open** your **Visual Studio Code**  
