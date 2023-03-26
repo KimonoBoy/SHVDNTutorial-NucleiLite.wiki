@@ -131,6 +131,6 @@
     * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Get-All-Weapons-Script#code-breakdown---advanced)  
     * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Get-All-Weapons-Script#conclusion)  
 
-### Rounding Off
-[Conclusion and Summary]()  
-[Where to Next?]()  
+## Rounding Off
+[Conclusion]()  
+* [Where to Next?]()  
