@@ -115,4 +115,7 @@ The **+=** **operator** is an operator that **adds** whatever **value** at the r
 You can learn more about **Operators** and their functionality at [Operators & Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
 
 ## Conclusion
-In this section we've shortly been introduced to **Methods** and the **or** operator **||**, we've also learned how to **add** values to existing values by the use of the **+=** operator.
+In this section we've shortly been introduced to **Methods** and the **or** operator **||**, we've also learned how to **add** values to existing values by the use of the **+=** operator.  
+
+[Previous - Invincible Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Invincible-Toggle-Script)  
+[Next - Super Jump Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script)  
