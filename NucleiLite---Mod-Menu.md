@@ -365,4 +365,4 @@ If you're using something that does not have a **Documentation**-implementation,
 The above takes a **string**-message and a **float**-posX and **float**-posY, probably indicating where on the **screen** to **display** this message.  
 
 [Previous - Give All Weapons Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Give-all-Weapons-Script)  
-[Next - Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu)  
+[Next - Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu)  
