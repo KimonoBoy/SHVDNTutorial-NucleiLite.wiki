@@ -34,4 +34,7 @@ To close the **console** hit **F4** again or **Escape**
 **Note**: _We'll get rid of the **NativeTrainer** later, for now just ignore it._  
 
 ## Note
-Yes, you do indeed need both **ScriptHookV** and **ScriptHookVDotNet** to start developing **scripts** with **ScriptHookVDotNet** - picture **ScriptHookVDotNet** as an overlay of **ScriptHookV** that allows users to write mods in **.NET (C#, Visual Basics, etc)** rather than in **C++**
+Yes, you do indeed need both **ScriptHookV** and **ScriptHookVDotNet** to start developing **scripts** with **ScriptHookVDotNet** - picture **ScriptHookVDotNet** as an overlay of **ScriptHookV** that allows users to write mods in **.NET (C#, Visual Basics, etc)** rather than in **C++**  
+
+[Previous - Installing ScriptHookVDotNet](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-ScriptHookVDotNet)  
+[Next - Our First Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Creating-our-First-Script)  
