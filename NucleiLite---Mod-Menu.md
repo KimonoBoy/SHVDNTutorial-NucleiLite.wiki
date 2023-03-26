@@ -362,6 +362,7 @@ If you're using something that does not have a **Documentation**-implementation,
 
 ![image](https://user-images.githubusercontent.com/126190439/227727812-4e613708-e668-49ca-8ba2-9d143ba4d9d8.png)  
 
-The above takes a **string**-message and a **float**-posX and **float**-posY, probably indicating where on the **screen** to **display** this message.
+The above takes a **string**-message and a **float**-posX and **float**-posY, probably indicating where on the **screen** to **display** this message.  
 
-
+[Previous - Give All Weapons Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Give-all-Weapons-Script)  
+[Next - Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu)  
