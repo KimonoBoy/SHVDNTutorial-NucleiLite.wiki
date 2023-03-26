@@ -191,3 +191,6 @@ You can learn more about **string**-manipulation and **string**-concatenation at
 
 ## Conclusion
 In this **section** we've been shortly introduced to **variables**, **string concatenation** and **Ticks** - we'll elaborate on all concepts later! We've **created** a **SuperJump** **script** that checks every **Tick** if the **canSuperJump** is **true** and **if** it is **allows** us to **SuperJump**  
+
+[Previous - Wanted Level Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script)  
+[Next - Spawn Vehicle Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script)  
