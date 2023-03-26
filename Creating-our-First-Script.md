@@ -102,3 +102,6 @@ Your file should look like the following
 **Note**: _You can replace the **Insert** key with any other key you'd like - you can see the list of keys at [Keys Enum](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?redirectedfrom=MSDN&view=windowsdesktop-7.0)_  
 
 3. **Save** the file and the next time you want to **Reload()** you can simply press the **key** provided in the **.ini**  
+
+[Previous - Text Editor](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-a-Text-Editor)  
+[Next - Learning C# and ScriptHookVDotNet](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Learning-C%23-and-ScriptHookVDotNet)  
