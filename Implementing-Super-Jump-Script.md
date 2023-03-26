@@ -164,4 +164,7 @@ canSuperJump = checkBoxSuperJump.Checked;
 In order to **Super Jump** we need to call it each frame, so we place it inside our **Tick**-event - if **canSuperJump** is **true** we call the **method** **SetSuperJumpThisFrame()** and if it's not, we do nothing.  
 
 ## Conclusion
-We've created a simple **Super Jump**-script, using everything we've learned so far. This one was easy - the next one is harder, be ready!
+We've created a simple **Super Jump**-script, using everything we've learned so far. This one was easy - the next one is harder, be ready!  
+
+[Previous - Implementing Wanted Level Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Wanted-Level-Script)  
+[Next - Implementing Spawn Vehicle Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Spawn-Vehicle-Script)  
