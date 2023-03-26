@@ -70,7 +70,7 @@ Just like we did before we need to reload our **Scripts**
 Also notice how your **Health** and **Armor** is restored.  
 
 ## Code Breakdown - Simplified
-This is a simple script, yet if you're a newcomer, this might seem overwhelming, not to worry - we'll break it down.
+This is a **simple script**, yet if you're a newcomer, this **might seem overwhelming**, **not to worry** - we'll **break it down**.
 
 ```C#
 using System;
@@ -79,7 +79,7 @@ using GTA;
 using GTA.UI;
 ```  
 
-These first few lines of code are importing **libraries** that allow the code to interact with the game and the user interface.  
+These first few lines of **code** are **importing libraries** that allow the **code** to **interact** with the **game** and the **user interface**.  
 
 ***
 
