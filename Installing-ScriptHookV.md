@@ -27,4 +27,4 @@ To ensure that the **installation was successful**, start **GTA V** and enter **
 
 Once the game has loaded, hit the **F4 key** to bring up the **NativeTrainer**. If the Menu appears the installation was successful.  
 
-[Previous - Introduction](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki)  [Next](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-ScriptHookVDotNet)  
+[Previous - Introduction](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki)  [Next - Installing ScriptHookVDotNet](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Installing-ScriptHookVDotNet)  
