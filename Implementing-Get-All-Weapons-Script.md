@@ -215,6 +215,35 @@ To summarize: We **loop** through every valid **WeaponHash** in our **Enum of ty
 You can see a full list of WeaponHashes at [WeaponHash](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/GTA.WeaponHash.html)  
 
 ## Code Breakdown - Advanced
+If you've read the **Simplified**-version, the only thing we're going to cover in-depth here is the **indexing** part consider the following  
 
+```C#
+                foreach (WeaponHash weaponHash in Enum.GetValues(typeof(WeaponHash)))
+                {
+                    character.Weapons.Give(weaponHash, 100, false, true);
+                    character.Weapons[weaponHash].Ammo = character.Weapons[weaponHash].MaxAmmo;
+                }
+```  
+
+More specifically the below code  
+
+```C#
+character.Weapons[weaponHash].Ammo = character.Weapons[weaponHash].MaxAmmo;
+```  
+
+The syntax character.Weapons[weaponHash] is an example of indexing in C#.
+
+We're using the character object to access the Weapons property, which is a collection of all the weapons that the player currently has in their inventory.
+
+In this case, we're using the [] operator to access a specific element in the character.Weapons collection, based on the weaponHash value. The weaponHash variable is used to determine the index of the weapon that we want to retrieve from the collection.
+
+Indexing is a fundamental feature of arrays and collections in many programming languages, including C#. It allows us to access a specific element in a collection using an index value or key, and perform operations on that element as needed.
+
+You can learn more about [Arrays and Collections](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections) and [Indexing](https://learn.microsoft.com/en-us/dotnet/csharp/tutorials/ranges-indexes)  
+
+In our case - to retrieve a specific weapon from the WeaponCollection, we use the weapon's unique identifier, which is represented by the weaponHash variable. The weaponHash variable is an instance of the WeaponHash enumeration, which contains a list of all available weapon types in the game.
+
+So, character.Weapons[weaponHash] retrieves the Weapon object that corresponds to the weapon type represented by weaponHash. We can then access properties and methods of this Weapon object to manipulate the weapon's state, for instance - changing the ammunition.
 
 ## Conclusion
+We've **implemented** our **Give All Weapons Script** to our **Weapons Menu** - the **Give All Weapons**-item gives the **Player** all valid **Weapons** in the **Game** by going through an **Array** that is the entire **WeaponHash**-enum, once the **weapon** has been **added** to the **Player** we access the **Weapon** by using **indexing** and **updating** the **ammoCount** of that **weapon**  
