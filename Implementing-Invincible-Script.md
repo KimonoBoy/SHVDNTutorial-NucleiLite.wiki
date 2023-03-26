@@ -272,21 +272,21 @@ Like we did with our **itemFixPlayer**-script we assign an **anonymous method** 
             };
 ```  
 
-We then set the **Game.Player.Character.IsInvincible** to the same value as the **checkBoxInvincible.Checked**-state is. So if the **checkbox** is **checked** the **IsInvincible** becomes **true** and if its **unchecked** it becomes **false**, we also call the **Notification.Show()**-method to display to the user the **current**-state of the **IsInvincible**  
+We then set the **Game.Player.Character.IsInvincible** to the same **value** as the **checkBoxInvincible.Checked state** is. So **if** the **checkbox** is **checked** the **IsInvincible** becomes **true** and **if** its **unchecked** it becomes **false**, we also call the **Notification.Show() method** to **display** to the **user** the **current state** of the **IsInvincible**  
 
-There is also something new going on in our **Notification.Show()**-method, that is this part  
+There is also something new going on in our **Notification.Show() method**, that is this part  
 
 ```C#
 $"Invincible: {Game.Player.Character.IsInvincible}"
 ```  
 
-This is called **string-interpolation** - look at the **advanced** section for a better understanding, for now just now that this is the equivalent of saying the following  
+This is called **string interpolation** - look at the **advanced section** for a **better understanding**, for now just know that this is the **equivalent** of saying the following  
 
 ```C#
 Notification.Show("IsInvincible: " + Game.Player.Character.IsInvincible.ToString());
 ```
 
-But it's much more easy to read. **string-interpolation** is defined by the **$**-sign infront of the **string** you want to **interpolate** - to give you a better idea of the power of this, consider the below code  
+But it's much more **easy to read**. **string-interpolation** is **defined** by the **$ sign** infront of the **string** you want to **interpolate** - to give you a **better idea** of the **power** of this, consider the below **code**  
 
 ```C#
 string firstName = "Kimono";
@@ -312,25 +312,26 @@ Notification.Show($"First Name: {firstName}\nLast Name: {lastName}\nAge: {age}\n
 
 ![image](https://user-images.githubusercontent.com/126190439/227732091-db58f80a-65ec-487b-83f0-cdccda93c6f0.png)  
 
-**Note**: _"\n" is an escape character and is how we write **new lines**_  
-**Also Note**: _This is with 4 variables only. Imagine larger messages or writing information to a file._  
+**Note**: _"\n" is an **escape character** and is how we write **new lines**  
+You can learn more about **escape characters** at [String Escape Characters](https://csharpindepth.com/articles/Strings)_  
+**Also Note**: _This is with **4 variables only**. **Imagine larger messages** or **writing** information **to** a **file**._  
 
 ```C#
 playerMenu.Add(checkBoxInvincible);
 ```
 
-At last, we **add** the **checkBoxInvincible**-item to our **Player Menu**  
+At last, we **add** the **checkBoxInvincible item** to our **Player Menu**  
 
 ## Code Breakdown - Advanced
-There is not really much information to give about this code in the **advanced** section that we didn't cover in the **simplified** section - so we're just further going to understand the **string-interpolation** part  
+There is not really much information to give about this code in the **advanced section** that we **didn't cover** in the **simplified section** - so we're just further going to understand the **string interpolation** part  
 
 ```C#
 Notification.Show($"Invincible: {Game.Player.Character.IsInvincible}");
 ```
 
-String interpolation is easier to read and write than concatenating strings. In addition, it is less error-prone, since you don't have to worry about getting the order of the values correct or accidentally leaving out a space or other delimiter. It also helps prevent injection attacks by automatically escaping any special characters in the interpolated expressions.
+**String interpolation** is **easier to read** and **write** than **concatenating strings**. In **addition**, it is **less error-prone**, since you **don't have** to **worry about** getting the **order of the values** correct or **accidentally leaving out a space** or **other delimiter**. It **also helps prevent injection attacks** by **automatically escaping any special characters** in the **interpolated expressions**.
 
-**String interpolation** can even perform **code-logic** and **evaluate** the **result** of an expression, for instance  
+**String interpolation** can even **perform code-logic** and **evaluate** the **result** of an **expression**, for instance  
 
 ```C#
                 int a = 5;
@@ -343,7 +344,7 @@ String interpolation is easier to read and write than concatenating strings. In 
 
 You can learn more about it here [String Interpolation](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated)  
 
-In summary, string interpolation is a more concise and readable way to construct dynamic strings in C# than concatenating strings. It also helps prevent errors and injection attacks, making it a safer option.
+**To summarize**: **string interpolation** is a **more concise** and **readable** way to **construct dynamic strings** in **C#** than concatenating strings. It also **helps prevent errors and injection attacks**, making it a **safer option**.
 
 ## Conclusion  
 We've **implemented** our **Invincible**-script to our **Menu** - we can now set the **Character** **Invincible** or **Not** depending on the **checked**-state of our **NativeCheckboxItem** called **checkBoxInvincible**  
