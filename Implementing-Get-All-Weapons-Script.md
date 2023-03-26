@@ -156,7 +156,7 @@ namespace NucleiLite
 ![image](https://user-images.githubusercontent.com/126190439/227772119-437a9fc9-6cf4-425e-b4df-cbbf6ef95375.png)  
 
 ## Code Breakdown - Simplified
-We've changed our **Give All Weapons**-script a tidy bit - instead of **equipping** each **weapon** and then **adding** the **ammunition** to the **current weapon** we instead use **indexing** to set the **ammunition** - let me explain
+We've changed our **Give All Weapons Script** a **tidy bit** - **instead** of **equipping** each **weapon** and then **adding** the **ammunition** to the **current weapon** we use **indexing** to set the **ammunition** - let me explain
 
 ```C#
         private void CreateWeaponsMenu()
@@ -192,25 +192,25 @@ Ped character = Game.Player.Character;
                 }
 ```
 
-Go through all **Weapons** in the **collection** of **weapons**  
+**Go through all Weapons** in the **collection** of **weapons**  
 
 ```C#
 character.Weapons.Give(weaponHash, 100, false, true);
 ```  
 
-Use the **reference**-variable we created earlier to **access** the **Game.Player.Character**, then the **Weapons** of that **Character** and then we use the **Method** **Give** which looks like the following  
+Use the **reference variable** we created earlier to **access** the **Game.Player.Character**, then the **Weapons** of that **Character** and then we use the **Method** **Give** which looks like the following  
 ```C#
 Give(WeaponHash weaponHash, int ammoCount, bool equipNow, bool isAmmoLoaded)
 ```
-so the **weaponHash** currently being used in our loop, 100 ammo, don't equip it and load the ammunition  
+so the **weaponHash** currently being used in our **loop**, **100 ammo**, **don't equip it** and **load the ammunition**  
 
 ```C#
 character.Weapons[weaponHash].Ammo = character.Weapons[weaponHash].MaxAmmo;
 ```
 
-Since we don't equip each weapon after we've added them using the **equipNow**-parameter, we can use **indexing** to **access** that specific **weapon** by providing the **weaponHash** inside the **[]** brackets
+**Since we don't equip each weapon** after we've added them using the **equipNow parameter**, we can use **indexing** to **access** that **specific weapon** by **providing** the **weaponHash** inside the **[] brackets**
 
-To summarize: We **loop** through every valid **WeaponHash** in our **Enum of type WeaponHash**, then give the **character** each **weapon** and finally updating the **ammoCount** of the **weapon**  
+To summarize: We **loop through every valid WeaponHash** in our **Enum of type WeaponHash**, then give the **character** each **weapon** and **finally updating** the **ammoCount** of the **weapon**  
 
 You can see a full list of WeaponHashes at [WeaponHash](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/GTA.WeaponHash.html)  
 
@@ -231,19 +231,19 @@ More specifically the below code
 character.Weapons[weaponHash].Ammo = character.Weapons[weaponHash].MaxAmmo;
 ```  
 
-The syntax character.Weapons[weaponHash] is an example of indexing in C#.
+The **syntax character.Weapons[weaponHash]** is an **example of indexing** in **C#**.
 
-We're using the character object to access the Weapons property, which is a collection of all the weapons that the player currently has in their inventory.
+We're using the **character object** to **access** the **Weapons property**, which is a **collection of all the weapons** that the player **currently** has **in their inventory**.
 
-In this case, we're using the [] operator to access a specific element in the character.Weapons collection, based on the weaponHash value. The weaponHash variable is used to determine the index of the weapon that we want to retrieve from the collection.
+In this case, we're using the **[] operator** to **access** a **specific element** in the **character.Weapons collection**, **based on the weaponHash value**. The **weaponHash variable** is **used** to **determine the index** of the **weapon** that we want to **retrieve from the collection**.
 
-Indexing is a fundamental feature of arrays and collections in many programming languages, including C#. It allows us to access a specific element in a collection using an index value or key, and perform operations on that element as needed.
+**Indexing** is a **fundamental concept of arrays** and **collections** in **many programming languages**, **including C#**. It **allows** us to **access** a **specific element in a collection** using an **index value** or **key**, and **perform operations** on that **element** as needed.
 
 You can learn more about [Arrays and Collections](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections) and [Indexing](https://learn.microsoft.com/en-us/dotnet/csharp/tutorials/ranges-indexes)  
 
-In our case - to retrieve a specific weapon from the WeaponCollection, we use the weapon's unique identifier, which is represented by the weaponHash variable. The weaponHash variable is an instance of the WeaponHash enumeration, which contains a list of all available weapon types in the game.
+In our case - to **retrieve** a **specific weapon** from the **WeaponCollection**, we **use** the **weapon's unique identifier**, which is **represented** by the **weaponHash variable**. The **weaponHash variable** is an **instance** of the **WeaponHash enumeration**, which **contains** a **list** of **all available weapon types** in the **game**.
 
-So, character.Weapons[weaponHash] retrieves the Weapon object that corresponds to the weapon type represented by weaponHash. We can then access properties and methods of this Weapon object to manipulate the weapon's state, for instance - changing the ammunition.  
+So, **character.Weapons[weaponHash] retrieves** the **Weapon object** that **corresponds to the weapon type represented by weaponHash**. We can then **access properties** and **methods** of this **Weapon object** to **manipulate the weapon's state**, for instance - **changing the ammunition**.  
 
 **Note**: _In order to **access** the **weapon** by the **weaponHash**-indexing the **weapon** has to be a part of the **Player's** current arsenal, that is why we first **Give** the **Weapon** and then **Access** it by the **index**_  
 
