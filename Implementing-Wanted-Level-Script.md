@@ -141,11 +141,15 @@ Saying: **Create** a **NativeListItem** that can **store int values**, here is a
 
 ![image](https://user-images.githubusercontent.com/126190439/227733748-57779c47-f358-488c-be85-bd75c6003017.png)  
 
+***  
+
 ```C#
 listItemWantedLevel.ItemChanged += (sender, args) =>
 ```
 
 The **NativeListItem** has an **event** defined called **ItemChanged** which is an **event** that is **triggered whenever** the **value** of the **ListItem changes**  
+
+***  
 
 ```C#
 Game.Player.WantedLevel = args.Object;
@@ -169,6 +173,8 @@ Game.Player.WantedLevel = listItemWantedLevel.SelectedItem;
 
 That is, setting the **WantedLevel** equal to that of the **SelectedItem** of the **List Item**  
 
+***
+
 ```C#
 playerMenu.Add(listItemWantedLevel);
 ```
@@ -191,6 +197,8 @@ For example, if a **NativeListItem** was **defined for a specific data type**, s
 **Generics** also **provide type-safety**, which means that the **compiler checks** that the **code** is being **used** with the **correct data type**. This **helps** **identify errors** at **compile-time**, which is more **efficient** than **dealing** with potential **bugs** during **runtime**.
 
 You can learn much more about **Generics** at [Generics](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics)  
+
+***
 
 ```C#
 Game.Player.WantedLevel = args.Object;
