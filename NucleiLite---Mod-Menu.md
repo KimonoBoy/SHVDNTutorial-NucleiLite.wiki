@@ -318,6 +318,23 @@ Some find it easier to view the **libraries** and their behavior in the **Object
 
 ![image](https://user-images.githubusercontent.com/126190439/227655356-b13a92f6-3220-4e3c-83fb-1a7a8367a485.png)  
 
+The **Object Browser** consists of **three Windows**  
+
+**Left Window**
+This is where you **select** the **library** you wish to **browse**, **opening** the **library** gives **access** to the **namespaces** and the **namespaces** defines all of the different **classes/structs/records/enums/interfaces/etc**  
+
+![image](https://user-images.githubusercontent.com/126190439/228076592-48e07477-9732-4068-8772-a02afb068f3c.png)  
+ 
+**Upper Right Window**  
+When you've selected an **object** in the **library window** to the **left**, all of its related **methods/properties/events/etc** becomes available in the **Upper Right Window**  
+
+![image](https://user-images.githubusercontent.com/126190439/228076830-189f31c5-d88c-45f4-94bc-dfc0f5540e97.png)  
+
+**Bottom Right Window**
+Select any of the **members** inside the **Upper Right Window** and it's **full documentation** for that **specific member** becomes available in the **Bottom Right Window**  
+
+![image](https://user-images.githubusercontent.com/126190439/228077065-bb4e4a42-c240-40a6-ad5d-d5203220bf05.png)  
+
 ### IntelliCode
 IntelliSense suggests members and methods of a particular class or object as you type, along with their parameters and brief descriptions. This can help you write code faster and reduce errors by preventing you from having to remember exact syntax or spelling.
 
