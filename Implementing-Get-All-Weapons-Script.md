@@ -176,7 +176,7 @@ We've changed our **Give All Weapons Script** a **tidy bit** - **instead** of **
         }
 ``` 
 
-**Creates** one **item** - **Give All Weapons**, when this **item** is **activated** we do the following  
+**Creates** one **item** - **Give All Weapons**, when this **item** is **activated**, do the following
 
 ```C#
 Ped character = Game.Player.Character;
