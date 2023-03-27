@@ -293,8 +293,9 @@ Notice the **red squiggly line** beneath the **ObjectPool** - this time instead 
 Use this feature to your advantage, once you master it, you'll love it!  
 
 ### Documentation
-When working with third-party libraries, sometimes no documentation can be found, but hopefully (and luckily in our case) **LemonUI** is decently documented - we can **decompile** the different **object types** (like **classes**) and view their **content**  
+When working with **third-party libraries**, sometimes no documentation can be found, but hopefully (and luckily in our case) **LemonUI** and **ScriptHookVDotNet** is decently **documented in code** - we can **decompile** the different **object types** (like **classes**) and view their **content**  
 
+#### Go to Definition
 1. Hold down **CTRL** and move your **cursor** over an **object type** and the **content** should now become like a **hyperlink**  
 
 ![image](https://user-images.githubusercontent.com/126190439/227654536-91f7fca6-80d0-4ff4-bec2-b9ba0458c055.png)  
@@ -303,9 +304,11 @@ When working with third-party libraries, sometimes no documentation can be found
 
 ![image](https://user-images.githubusercontent.com/126190439/227654819-28c0543f-b920-4400-8132-0a4ff6f7d62b.png)  
 
-Here you can learn about each class and their methods
+Here you can learn about each class and their methods  
 
-Some find it easier to view the classes and their behavior in the **Object Browser**-window  
+#### Object Browser
+
+Some find it easier to view the **libraries** and their behavior in the **Object Browser**-window  
 
 1. In your **Solution Explorer** - **References** -> **Double-Click** **The Library to Inspect**  
 
