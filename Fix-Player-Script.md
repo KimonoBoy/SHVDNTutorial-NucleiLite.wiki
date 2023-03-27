@@ -224,6 +224,14 @@ You can learn more about **events** and **event listeners** at [Events](https://
     }
 ```  
 
+* **Game**: Is refering to the Game.
+* **Player**: Is refering to the Player (You)
+* **Character**: Is refering to the character the Player (You) is currently playing on. (Also known as the **Ped**)
+* **Health**: The current Health of your character.
+* **MaxHealth**: The maximum Health capacity this character has.
+* **Armor**: The current Armor of your character.
+* **MaxArmor**: The Max Armor of the Player (Max Armor is related to your Player stats, not your current character)
+
 The **OnKeyDown method** is an **event handler** that is called when the **KeyDown event** is **triggered**. It takes **two arguments**: an **object** called **sender** and a **KeyEventArgs** **object** called **e**.
 
 Inside the **OnKeyDown method**, there is an **if statement** that checks whether the **F key** and the **Control key** were **pressed simultaneously**. **If** this condition is **true**, the player's character's **health** and **armor** are **restored** to their **maximum values**.
