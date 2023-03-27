@@ -131,6 +131,8 @@ bool canSuperJump = false;
 
 This **variable** is used to store the state of whether or not the **Player** can **Super Jump** - we need this **variable** as we want to use it in our **Tick**-event  
 
+***
+
 ```C#
             // Super Jump
             NativeCheckboxItem checkBoxSuperJump = new NativeCheckboxItem("Super Jump", "Allows the Player to Jump higher than a building.");
@@ -148,6 +150,8 @@ canSuperJump = checkBoxSuperJump.Checked;
 ```  
 
 **canSuperJump**-value is being set to be equal to that of the **checkBoxSuperJump.Checked**-state  
+
+***
 
 ```C#
         private void OnTick(object sender, EventArgs e)
