@@ -308,7 +308,7 @@ Here you can learn about each class and their methods
 
 #### Object Browser
 
-Some find it easier to view the **libraries** and their behavior in the **Object Browser**-window  
+Some find it easier to view the **libraries** and their behavior in the **Object Browser**-window, the **Object Browser** gives you a full insight in what the **Library** does    
 
 1. In your **Solution Explorer** - **References** -> **Double-Click** **The Library to Inspect**  
 
