@@ -320,7 +320,7 @@ Some find it easier to view the **libraries** and their behavior in the **Object
 
 The **Object Browser** consists of **three Windows**  
 
-**Left Window**
+**Left Window**  
 This is where you **select** the **library** you wish to **browse**, **opening** the **library** gives **access** to the **namespaces** and the **namespaces** defines all of the different **classes/structs/records/enums/interfaces/etc**  
 
 ![image](https://user-images.githubusercontent.com/126190439/228076592-48e07477-9732-4068-8772-a02afb068f3c.png)  
@@ -330,7 +330,7 @@ When you've selected an **object** in the **library window** to the **left**, al
 
 ![image](https://user-images.githubusercontent.com/126190439/228076830-189f31c5-d88c-45f4-94bc-dfc0f5540e97.png)  
 
-**Bottom Right Window**
+**Bottom Right Window**  
 Select any of the **members** inside the **Upper Right Window** and it's **full documentation** for that **specific member** becomes available in the **Bottom Right Window**  
 
 ![image](https://user-images.githubusercontent.com/126190439/228077065-bb4e4a42-c240-40a6-ad5d-d5203220bf05.png)  
