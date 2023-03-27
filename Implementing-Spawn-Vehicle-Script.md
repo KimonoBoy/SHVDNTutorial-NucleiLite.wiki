@@ -223,6 +223,8 @@ The **VehicleHash enum** is a **built-in enum** in **ScriptHookVDotNet** that **
 You can learn more about [Enums](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum)  
 You can see the definition of the **Enum.GetValues()**-method [here](https://learn.microsoft.com/en-us/dotnet/api/system.enum.getvalues?view=net-7.0)  
 
+***  
+
 ```C#
 NativeItem itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a {vehicleHash} right in front of you!");
 ```  
@@ -230,6 +232,8 @@ NativeItem itemSpawnVehicle = new NativeItem(vehicleHash.ToString(), $"Spawns a 
 We create a new **NativeItem instance** for **each vehicle hash** in the **VehicleHash enum**, we set the **display text** to the **name** of the **vehicle** using the **.ToString() method** of the **VehicleHash**, and we set the **description** to **Spawns a [vehicle name] right in front of you!** using **string interpolation**.  
 
 You can learn more about [String Interpolation](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated)  
+
+***  
 
 ```C#
 itemSpawnVehicle.Activated += (sender, args) =>
@@ -240,11 +244,15 @@ Create an **anonymous method** using **lambda-expressions** to handle the **Acti
 You can learn more about [Lambda Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions)  
 You can also learn more about [Anonymous Methods](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/delegates-with-named-vs-anonymous-methods)  
 
+***
+
 ```C#
 Ped character = Game.Player.Character;
 ```  
 
 **Creates** a **variable** to hold the **value** of the **Game.Player.Character** where the **Character** represents the **Character** the **Player** is **currently playing**.  
+
+***
 
 ```C#
 Model vehicleModel = new Model(vehicleHash);
@@ -255,11 +263,15 @@ We **create a new instance** of the **vehicle model** using the **corresponding 
 
 We've also covered the **Model**-object and its resources at [Vehicle Spawner Script - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script#code-breakdown---advanced)  
 
+***
+
 ```C#
 Vehicle vehicle = World.CreateVehicle(vehicleModel, character.Position + character.ForwardVector * 3.0f, character.Heading + 90.0f);
 ```
 
 We then **create a new instance** of the **vehicle** using the **World.CreateVehicle method**, **passing** in the **vehicle model**, the **player's position offset** by a **distance of 3 units in the forward direction** (using the **ForwardVector property** of the **character**), and the **player's heading plus 90 degrees** (to **ensure** that the **vehicle** is **spawned facing perpendicular** to the **player's direction** - meaning the **driver-seat** will be **right infront** of the **Player**).  
+
+***
 
 ```C#
 vehicleModel.MarkAsNoLongerNeeded();
