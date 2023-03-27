@@ -127,7 +127,15 @@ if (e.KeyCode == Keys.F && e.Control)
     Game.Player.Character.Armor = Game.Player.MaxArmor;
     Notification.Show("Health and Armor Restored!");
 }
-```
+```  
+
+* **Game**: Is refering to the Game.
+* **Player**: Is refering to the Player (You)
+* **Character**: Is refering to the character the Player (You) is currently playing on. (Also known as the **Ped**)
+* **Health**: The current Health of your character.
+* **MaxHealth**: The maximum Health capacity this character has.
+* **Armor**: The current Armor of your character.
+* **MaxArmor**: The Max Armor of the Player (Max Armor is related to your Player stats, not your current character)
 
 **Note**: _You can see a full list of valid **KeyCodes** at [System.Windows.Forms.Keys](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?redirectedfrom=MSDN&view=windowsdesktop-7.0)_  
 
