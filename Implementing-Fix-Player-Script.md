@@ -96,6 +96,8 @@ public NativeItem(string title, string description)
 
 A **NativeItem** is **created** this item can be **activated** to perform a specific task we'll elaborate on that below  
 
+***  
+
 ```C#
 itemFixPlayer.Activated += (sender, args) => { }
 ```
@@ -133,6 +135,8 @@ itemFixPlayer.Activated += FixPlayer;
 ```
 
 So for now, the **anonymous method** might seem overwhelming, but you'll see in our **Spawn Vehicle Script** why this is way easier than defining **named Methods**  
+
+***
 
 ```C#
 playerMenu.Add(itemFixPlayer);
@@ -273,6 +277,8 @@ This takes a **Title**, a **Description** and an **AltTitle** (**Title** to the 
 
 You can learn more about **Overloaded** **Methods** and **Constructors** at [Constructor Overloading](https://www.geeksforgeeks.org/c-sharp-constructor-overloading/) - pretty much the same concept goes for **Methods**  
 
+***
+
 ```C#
 itemFixPlayer.Activated += (sender, args) =>
 {
@@ -296,7 +302,9 @@ Inside the **code-block** ```{ }``` the **task** to **restore** the **Player's H
     Game.Player.Character.Armor = Game.Player.MaxArmor;
     Notification.Show("Health and Armor Restored!");
 };
-```
+```  
+
+***
 
 ```C#
 playerMenu.Add(itemFixPlayer);
