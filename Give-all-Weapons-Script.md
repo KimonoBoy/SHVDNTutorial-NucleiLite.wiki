@@ -94,7 +94,9 @@ To summarize: _We've created a **loop** that goes through all valid **WeaponHash
 public void GiveAllWeapons()
 ```
 
-This declares a **public method** named **GiveAllWeapons**, which takes **no parameters** and **returns** **void** (**nothing**).
+This declares a **public method** named **GiveAllWeapons**, which takes **no parameters** and **returns** **void** (**nothing**).  
+
+***
 
 ```C#
 foreach (WeaponHash weaponHash in Enum.GetValues(typeof(WeaponHash)))
@@ -112,9 +114,12 @@ You can learn more about **Enums** at [Enums](https://learn.microsoft.com/en-us/
 
 You can learn more about **Arrays and Collections** at [Arrays[]](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/arrays/single-dimensional-arrays) and [Arrays and Collections](https://learn.microsoft.com/en-us/dotnet/api/system.collections?view=net-7.0)  
 
+***
+
 ```C#
 Game.Player.Character.Weapons.Give(weaponHash, 100, true, true)
-```
+```  
+
 **Gives** the **player's character** the **specified weapon**, with **100 rounds of ammunition** and **immediately equips** the **weapon**.
 
 The **Give method** is **declared** [here](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v2/GTA.WeaponCollection.Give.html) and looks like the following ```public Weapon Give(WeaponHash hash, int ammoCount, bool equipNow, bool isAmmoLoaded)```  
@@ -127,7 +132,9 @@ The **weaponHash variable represents** the **current weapon** that is **being gi
 Game.Player.Character.Weapons.Current.Ammo = Game.Player.Character.Weapons.Current.MaxAmmo
 ```
 
-Sets the **current ammunition** of the **player's current weapon** to its **maximum capacity**.
+Sets the **current ammunition** of the **player's current weapon** to its **maximum capacity**.  
+
+***
 
 ```C#
 Game.Player.Character.Weapons.Current
@@ -137,7 +144,7 @@ Returns the **Weapon** that **represents** the **player's current weapon**, and 
 
 By setting the **Ammo property** to the **value** of the **MaxAmmo property**, the **code ensures** that the **player's current weapon** is **fully loaded** with its **maximum capacity of ammunition**.  
 
-**Note**: _We could access each weapon **without equipping them**, by **referencing** the **index** of the **weapon**, we'll cover that later._  
+**Note**: _We could access each weapon **without equipping them**, by **referencing** the **index** of the **weapon**, we'll cover **indexing** later._  
 
 ## Conclusion
 We've made a **WeaponScript** that **Gives** the **Player** all **Weapons** - we've also learned about **loops**, **arrays** and **enums**  
