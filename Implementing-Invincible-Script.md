@@ -259,6 +259,8 @@ NativeCheckboxItem checkBoxInvincible = new NativeCheckboxItem("Invincible", "Yo
 
 We **create** a new **NativeCheckboxItem** which is part of the **LemonUI**-library. We give it a **Title** and a **Description**  
 
+***  
+
 ```C#
 checkBoxInvincible.CheckboxChanged += (sender, args) =>
 ````
