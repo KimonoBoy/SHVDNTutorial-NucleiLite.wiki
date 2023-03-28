@@ -378,11 +378,11 @@ You'll even see what **parameter** (**input**) you're currently working on
 
 ![image](https://user-images.githubusercontent.com/126190439/227727723-a4f07110-91c8-4c5e-b9aa-8ec1e44b1f41.png)  
 
-If you're using something that does not have a **Documentation**-implementation, you can still get a hint from the **return**-type as to what input is expected  
+If you're using something that does not have a **Documentation**-implementation, you can still get a hint from the **parameter** as to what input is expected  
 
 ![image](https://user-images.githubusercontent.com/126190439/227727812-4e613708-e668-49ca-8ba2-9d143ba4d9d8.png)  
 
-The above takes a **string**-message and a **float**-posX and **float**-posY, probably indicating where on the **screen** to **display** this message.  
+The above takes a **string message**, a **float posX** and **float posY**, probably indicating **where** on the **screen** to **display** this **message**.  
 
 [Previous - Give All Weapons Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Give-all-Weapons-Script)  
 [Next - Introduction to LemonUI](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Developing-our-Mod-Menu)  
