@@ -55,7 +55,7 @@
   * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#code-breakdown---simplified)  
   * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#code-breakdown---advanced)  
     * [Methods](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#methods)  
-    * [Expressions](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#expressions)  
+    * [Operators and Expressions](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#operators--expressions)  
   * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#conclusion)  
 * [Super Jump Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script)  
   * [The Code](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script#the-code)  
