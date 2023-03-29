@@ -95,6 +95,8 @@ You can have as many **else if** in succession as you'd like - this code does th
 ## Code Breakdown - Advanced
 Let's have a look at the new things going on here  
 
+### Methods
+
 ```C#
     public void AddOneStar()
     {
@@ -106,9 +108,11 @@ The **AddOneStar()** and the **RemoveOneStar()** are **methods** that accepts ze
 
 **Methods** also need some **access modifier** specified, this determines if the **method** should only be available to the **class** of which the **method** resides or if it should be accessible from somewhere else. In our case we specified our **method** as **public**, meaning the **access level** is **public** for everyone calling this **class**  
 
-The ```void``` **keyword** specifies that the **method** returns nothing. We'll learn more about return values later.  
+The ```void``` **keyword** specifies that the **method** returns nothing. We'll learn more about **return values** later.  
 
 You can learn more about **methods** at [Methods](https://learn.microsoft.com/en-us/dotnet/csharp/methods)  
+
+### More about Addition Assignment Operator
 
 The **+=** **operator** is an operator that **adds** whatever **value** at the right-hand side of the **equal** sign to the left-hand side of the **equal** sign - for instance  ```1 += 5``` would result to **6**  
 
