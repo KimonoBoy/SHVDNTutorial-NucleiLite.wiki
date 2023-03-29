@@ -114,7 +114,27 @@ You can learn more about **methods** at [Methods](https://learn.microsoft.com/en
 
 ### Operators & Expressions
 
-The **+=** **operator** is an operator that **adds** whatever **value** at the right-hand side of the **equal** sign to the left-hand side of the **equal** sign - for instance  ```1 += 5``` would result to **6**  
+In **C#**, an **expression** is a **combination of values**, **variables**, **operators** and **method calls** that **evaluates** to a **single value**. **Expressions** can be used to **compute values**, **make decisions**, and **perform a variety of other operations** in a program. Consider the below code:  
+
+```C#
+int x = 5;           // assignment expression
+int y = 7;
+int z = x + y * 2;   // arithmetic expression
+bool isGreaterThan = x > y;  // comparison expression
+string greeting = "Hello, " + name;  // string concatenation expression
+```  
+
+In the **first line**, ```int x = 5;``` is an example of an **assignment expression**. It **assigns the value 5** to the **variable x**.
+
+In the **third line**, ```int z = x + y * 2;``` is an example of an **arithmetic expression**. It **uses the + and * operators** to **perform addition** and **multiplication**, respectively, and **assigns the resulting value** to the **variable z**.
+
+In the **fourth line**, ```bool isGreaterThan = x > y;``` is an example of a **comparison expression**. It **uses the > operator** to **compare** the **value of x** to the **value of y**, and **assigns the resulting boolean value** to the **variable isGreaterThan**.
+
+In the **fifth line**, ```string greeting = "Hello, " + name;``` is an example of a **string concatenation expression**. It **combines the string "Hello, "** with the **value of the variable name**, and **assigns the resulting string** to the **variable greeting**.
+
+**Expressions** are an **important** part of **C# programming**, as they **allow you to perform complex computations** and **make decisions based on the results** of those computations.
+
+The **+=** **operator** is an operator that **adds** whatever **value** at the **right-hand** side of the **equal** sign to the **left-hand** side of the **equal** sign - for instance  ```1 += 5``` would result to **6**  
 
 You can learn more about **operators** and **expressions** and their functionality at [Operators & Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
 
