@@ -93,7 +93,7 @@ namespace NucleiLite
 
 **Note**: _If you haven't set up a **[Post-Build Event](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#post-build-events)** or followed the [First .DLL Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#our-first-dll-compiled-script) on how to **Build** and **Locate** your **script** please do so._  
 
-### Test
+### Displaying the Menu
 
 1. **Reload()** in the **Console** (or hit **Reload**-Key)  
 
