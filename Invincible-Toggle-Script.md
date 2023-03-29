@@ -144,11 +144,13 @@ public class PlayerInvincible : Script
 }
 ```  
 
+### Keywords
+
 The **using**, **if**, **else**, **public**, **class**, **false/true** and **void** are all considered **keywords** - **keywords** are built-in and are reserved, meaning that you cannot use them as e.g. **method names**, each **keyword** serves a specific purpose.  
 
 You can learn more about **Keywords** and their purpose at [Keywords](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/)  
 
-***
+### Data Types
 
 ```C#
                 Game.Player.Character.IsInvincible = true;
