@@ -119,7 +119,7 @@
     * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Wanted-Level-Script#code-breakdown---simplified)  
     * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Wanted-Level-Script#code-breakdown---advanced)  
     * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Wanted-Level-Script#conclusion)  
-  * [Implementing Super Jump Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Super-Jump-Script)
+  * [Implementing Super Jump Script (NativeCheckboxItem and Tick)](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Super-Jump-Script)
     * [The Code](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Super-Jump-Script#the-code)  
     * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Super-Jump-Script#code-breakdown---simplified)  
     * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Implementing-Super-Jump-Script#conclusion)  
