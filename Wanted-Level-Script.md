@@ -112,11 +112,11 @@ The ```void``` **keyword** specifies that the **method** returns nothing. We'll 
 
 You can learn more about **methods** at [Methods](https://learn.microsoft.com/en-us/dotnet/csharp/methods)  
 
-### More about Addition Assignment Operator
+### Operators & Expressions
 
 The **+=** **operator** is an operator that **adds** whatever **value** at the right-hand side of the **equal** sign to the left-hand side of the **equal** sign - for instance  ```1 += 5``` would result to **6**  
 
-You can learn more about **Operators** and their functionality at [Operators & Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
+You can learn more about **operators** and **expressions** and their functionality at [Operators & Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
 
 ## Conclusion
 In this section we've shortly been introduced to **Methods** and the **or** operator **||**, we've also learned how to **add** values to existing values by the use of the **+=** operator.  
