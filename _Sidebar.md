@@ -61,6 +61,10 @@
   * [The Code](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script#the-code)  
   * [Code Breakdown - Simplified](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script#code-breakdown---simplified)  
   * [Code Breakdown - Advanced](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#code-breakdown---advanced)  
+    * [Variables](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script#variables)  
+    * [Ticks](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script#ticks)  
+    * [! (Not Operator)](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script#-not-operator)  
+    * [String Concatenation](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Super-Jump-Script#string-concatenation)  
   * [Conclusion](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Wanted-Level-Script#conclusion)  
 
 * [Spawn Vehicle Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/Spawn-Vehicle-Script)  
