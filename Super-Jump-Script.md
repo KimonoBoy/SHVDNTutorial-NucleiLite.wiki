@@ -120,7 +120,11 @@ The **Notification.Show()** takes the **text** - **Super Jump:** and **appends**
 
 Remember how our **Tick** checks the **code** inside it roughly **60 times a second**? So this **method** is **constantly updating** - meaning that **many times a second** we ask **if** **canSuperJump** is **true** and **if** it is we call the **Game.Player.SetSuperJumpThisFrame();** which allows the **Player** to **Super Jump** that one frame.  
 
-## Code Breakdown - Advanced
+## Code Breakdown - Advanced  
+Let's introduce some new concepts in this section  
+
+### Variables
+
 ```C#
 bool canSuperJump = false;
 ```  
@@ -131,7 +135,7 @@ You can learn more about **variables** at [Variables](https://learn.microsoft.co
 
 Later we'll cover more **Complex Data Types** like **classes**  
 
-***  
+### Ticks
 
 ```C#
     public SuperJump()
@@ -155,7 +159,7 @@ The **Tick** **method** is a **method** defined in the **Script class** (from wh
     }
 ```
 
-***  
+### ! (Not Operator)
 
 ```C#
     public void OnKeyDown(object sender, KeyEventArgs e)
@@ -172,7 +176,7 @@ When the **Player** **presses** the **H** **key** and the **Control** **key** si
 
 You can learn more about the **not operator (!)** and **operators** in general at [Operators](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
 
-***   
+### String Concatenation  
 
 ```C#
 Notification.Show("Super Jump: " + canSuperJump.ToString());
