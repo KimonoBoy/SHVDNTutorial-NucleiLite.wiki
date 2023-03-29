@@ -93,7 +93,7 @@ These two new **using**-statements are required to work with **GTA-positions** (
 public void SpawnVehicle(VehicleHash vehicleHash)
 ```
 
-We've created a new **method** that accepts **one argument** (**input**), the **input** is of **Data Type** **VehicleHash** - the **VehicleHash** determines which **Vehicle** to be **spawned** - you can see a full list of all available **VehicleHashes** at [VehicleHashes SHVDN3](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/GTA.VehicleHash.html)  
+We've created a new **method** that accepts **one argument** (**input**), the **input** is of **Data Type** **VehicleHash** - the **VehicleHash** determines which **Vehicle** to be **spawned** - you can see a full list of all available **VehicleHashes** at [VehicleHashes](https://github.com/crosire/scripthookvdotnet/blob/main/source/scripting_v3/GTA/Entities/Vehicles/VehicleHash.cs)  
 
 ***  
 
@@ -137,7 +137,7 @@ vehicleModel.MarkAsNoLongerNeeded();
 
 Once the **vehicle** is **spawned**, we don't need the **model** in **memory** anymore, so we **remove** it with the **MarkAsNoLongerNeeded() method**. This is **always** a **good practice** to **perform** on any **models** you **create** - for the **three vehicle** we've **spawned** it doesn't really matter, but if we're to **create many** more **models**, the **Game Engine** can **quickly** be **overwhelmed** if we don't **remove** the **resources from memory** when they are **no longer needed**.  
 
-You're probably **wondering how** you're **supposed to know** all the different **features** of **ScriptHookVDotNet**, but don't worry, there is an actual **complete documentation** found at [ScriptHookVDotNet Documentation](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/index.html) - here you can see a complete list of what's possible with **ScriptHookVDotNet** and which **libraries** to use.  
+You're probably **wondering how** you're **supposed to know** all the different **features** of **ScriptHookVDotNet**, but don't worry, we'll cover how to find the available documentation later!  
 
 ## Code Breakdown - Advanced
 Let's make a better understanding of what's actually going on here  
