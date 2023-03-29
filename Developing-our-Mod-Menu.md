@@ -24,7 +24,9 @@ Below is an example of the **Menu** we'll be creating together
 In the full **Nuclei - Mod** we'll **elaborate** on **all the concepts** learned so far and **create** a complete **Mod Menu** - each **script** and **thought-process** will be **covered**. You can see the full mod at [Nuclei](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei) and its [Nuclei - Wiki](https://github.com/KimonoBoy/SHVDNTutorial-Nuclei/wiki)  
 
 ## Creating our Menu using LemonUI
-Let's **create** a **menu** that does absolutely nothing, except for **Toggling** **visible** and **not visible**
+Let's **create** a **menu** that does absolutely nothing, except for **Toggling** **visible** and **not visible**  
+
+### Creating a new Class
 
 1. In your **Solution Explorer** - **Delete** the **Class1.cs** file by **Right-Clicking** the file -> **Delete** or **Select** the file and hit **Del**-key  
 
