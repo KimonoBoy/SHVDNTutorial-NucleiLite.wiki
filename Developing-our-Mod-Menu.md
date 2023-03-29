@@ -44,7 +44,9 @@ Let's **create** a **menu** that does absolutely nothing, except for **Toggling*
 
 ![image](https://user-images.githubusercontent.com/126190439/227248597-34b49541-73f7-470f-a3d3-85dbfea1a534.png)  
 
-5. **Copy** and **Paste** the below code to your newly created file  
+### The Code
+
+1. **Copy** and **Paste** the below code to your newly created file  
 
 ```C#
 using System;
@@ -85,7 +87,7 @@ namespace NucleiLite
 }
 ```  
 
-6. **Build** your **script** (**CTRL + SHIFT + B**)  
+2. **Build** your **script** (**CTRL + SHIFT + B**)  
 
 **Note**: _If you haven't set up a **[Post-Build Event](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#post-build-events)** or followed the [First .DLL Script](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#our-first-dll-compiled-script) on how to **Build** and **Locate** your **script** please do so._  
 
