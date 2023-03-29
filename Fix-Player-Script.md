@@ -194,9 +194,11 @@ You can learn more about access modifiers at [Access Modifiers](https://learn.mi
 
 The **: operator** in the **code** is used to indicate **inheritance**. In this case, the **class FixPlayer** is **inheriting** from the **base class** - **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script class**, in addition to any **properties** or **methods** that it defines itself. 
 
-You can learn more about **Inheritance** at [Inheritance](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/inheritance)  
+Basically with **Inheritance** we're saying: _Whatever the **class** we **inherit** from can do, this **class** can do the same as well as whatever this **class** defines itself._  
 
 **Script** is a **class** in the **ScriptHookVDotNet library**, which provides **scripting capabilities** for the **Grand Theft Auto V Game**. By **inheriting** from the **Script class**, the **FixPlayer class** can use the **functionality** provided by the **ScriptHookVDotNet library** to **modify** the **behavior** of the **game**.  
+
+You can learn more about **Inheritance** at [Inheritance](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/inheritance)  
 
 ### Constructors
 
