@@ -6,7 +6,9 @@ The **NucleiLite** mod is a **simplified version** of the [Nuclei](https://githu
 To the right you can see the Table of Contents menu.
 
 ## ScriptHookVDotNet Documentation
-An **outdated** version of the **documentation** for **ScriptHookVDotNet** [here](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/) or at the link on the bottom of each page. (In the **Footer**)
+An **outdated** version of the **documentation** for **ScriptHookVDotNet** [here](https://nitanmarcel.github.io/scripthookvdotnet/scripting_v3/)  
+
+- If you're not at the **Mod Menu Part** of the **Wiki Guide**, use the **above** - else follow the **link** below
 
 You're probably better off going to the [Object Browser](https://github.com/KimonoBoy/SHVDNTutorial-NucleiLite/wiki/NucleiLite---Mod-Menu#object-browser) part of this **Wiki**  
 
