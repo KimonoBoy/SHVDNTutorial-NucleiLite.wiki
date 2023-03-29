@@ -31,7 +31,7 @@ If you've followed the **Advanced Version** - well done! Don't feel bad if you d
 
 Feel free to re-visit some of the sections you didn't quite understand.
 
-If you feel like you got a pretty good knowdledge on the following **topics**     
+If you feel like you got a pretty good knowledge on the following **topics**     
 
 * Data Types
 * Classes
