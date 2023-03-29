@@ -190,7 +190,7 @@ The **keyword** **public** in **C#** is an **access modifier** that specifies th
 
 You can learn more about access modifiers at [Access Modifiers](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)  
 
-### Inheritance Operator
+### Inheritance
 
 The **: operator** in the **code** is used to indicate **inheritance**. In this case, the **class FixPlayer** is **inheriting** from the **base class** - **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script class**, in addition to any **properties** or **methods** that it defines itself. 
 
