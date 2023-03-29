@@ -116,11 +116,13 @@ You can learn more about **methods** at [Methods](https://learn.microsoft.com/en
 
 ### Operators & Expressions
 
-In **C#**, an **expression** is a **combination of values**, **variables**, **operators** and **method calls** that **evaluates** to a **single value**. **Expressions** can be used to **compute values**, **make decisions**, and **perform a variety of other operations** in a program. Consider the below code:  
+In **C#**, an **expression** is a **combination of values**, **variables**, **operators** and **method calls** that **evaluates** to a **single value**. **Expressions** can be used to **compute values**, **make decisions**, and **perform a variety of other operations** in a program.  
+
+Consider the below example:  
 
 ```C#
 int x = 5;           // assignment expression
-int y = 7;
+int y = 7;           // assignment expression
 int z = x + y * 2;   // arithmetic expression
 bool isGreaterThan = x > y;  // comparison expression
 string greeting = "Hello, " + name;  // string concatenation expression
