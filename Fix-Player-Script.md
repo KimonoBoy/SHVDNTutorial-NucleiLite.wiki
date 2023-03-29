@@ -146,7 +146,16 @@ Inside the **OnKeyDown method**, there is an **if statement** that checks whethe
 The **Notification.Show()** **method** is used to **display** a **message** on the **screen**, letting the **Player** know that their **health** and **armor** have been **restored**.
 
 ## Code Breakdown - Advanced
-For those of you who wish to learn more about **C#** in general and understand some of the **core concepts**.
+For those of you who wish to learn more about **C#** in general and understand some of the **core concepts**.  
+
+### Object Oriented Programming
+**C#** is a popular **Object-Oriented Programming** language that is used to develop a wide range of **software applications**. The essence of **Object-Oriented Programming** is that **software applications** are composed of various smaller **objects** that **work together** to **create** a **cohesive software experience**. 
+
+For instance, in **C#**, you can **create** **objects** by **creating** **new instances** of e.g. the **class** -  **FixPlayer.cs** and **HelloGTAV.cs**, **objects** can **work together** to **form** a **larger software application**. These **objects** are usually **created** using **classes**, which define their **properties** and **behaviors**.  
+
+You can learn more about **Object-Oriented Programming** at [Object Oriented Programming](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop)  
+
+### Using Directives and Namespaces
 
 ```C#
 using System;
@@ -154,12 +163,6 @@ using System.Windows.Forms;
 using GTA;
 using GTA.UI;
 ```
-
-**C#** is a popular **Object-Oriented Programming** language that is used to develop a wide range of **software applications**. The essence of **Object-Oriented Programming** is that **software applications** are composed of various smaller **objects** that **work together** to **create** a **cohesive software experience**. 
-
-For instance, in **C#**, you can **create** **objects** by **creating** **new instances** of e.g. the **class** -  **FixPlayer.cs** and **HelloGTAV.cs**, **objects** can **work together** to **form** a **larger software application**. These **objects** are usually **created** using **classes**, which define their **properties** and **behaviors**.  
-
-You can learn more about **Object-Oriented Programming** at [Object Oriented Programming](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop)  
 
 **Objects** can also rely on other **libraries** or **frameworks** to perform specific functions. For example, the **ScriptHookVDotNet** is a **framework** that provides access to the **Grand Theft Auto V** (**GTA V**) game engine in **.NET**. To use this **framework**, you need to **add** a **reference** to it in your **code** using the **using** statement.
 
@@ -169,7 +172,7 @@ By adding a reference to **ScriptHookVDotNet**, your **FixPlayer.cs** **object**
 
 You can learn more about **namespaces** and **using** statements here  [namespaces & using directives](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/using-directive)  
 
-***
+### Classes
 
 ```C#
 public class FixPlayer : Script
@@ -179,11 +182,15 @@ In **C#**, a **class** is a **blueprint** or a **template** that defines the **p
 
 You can learn more about **classes** at [Classes](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes) and [Classes, Structs and Records](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/)  
 
+### Access Modifiers
+
 The **keyword** **public** in **C#** is an **access modifier** that specifies that the **class** is **accessible** from **any code** in the **application**. Other common **access modifiers** include **private** and **protected**, which **restrict** the **accessibility** of the **class** to only **certain parts** of the **code**.
 
 **In short**: _**Access modifiers** defines what each **class** can **access**. The **private** only allows **access** from within the **class** of which the **method** or **property** is **defined**. The **protected keyword** allows **access** for all **classes** that **inherits** from this **class** and the **class itself**. **Public** allows **access** from **everywhere**._  
 
 You can learn more about access modifiers at [Access Modifiers](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)  
+
+### Inheritance Operator
 
 The **: operator** in the **code** is used to indicate **inheritance**. In this case, the **class FixPlayer** is **inheriting** from the **base class** - **Script**. This means that **FixPlayer** can use any **properties** or **methods** defined in the **Script class**, in addition to any **properties** or **methods** that it defines itself. 
 
@@ -191,7 +198,7 @@ You can learn more about **Inheritance** at [Inheritance](https://learn.microsof
 
 **Script** is a **class** in the **ScriptHookVDotNet library**, which provides **scripting capabilities** for the **Grand Theft Auto V Game**. By **inheriting** from the **Script class**, the **FixPlayer class** can use the **functionality** provided by the **ScriptHookVDotNet library** to **modify** the **behavior** of the **game**.  
 
-***
+### Constructors
 
 ```C#
     public FixPlayer()
@@ -204,15 +211,17 @@ This is the **constructor method** of the **FixPlayer class**. A **constructor**
 
 You can read more about **constructors** at [Constructors](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors)  
 
+### Events
+
 In this case, the **constructor method** is **adding** an **event handler** called **OnKeyDown** to the **KeyDown event**. The **KeyDown event** is **triggered** when a **key** is **pressed down** in the **game**.
 
-The **+= operator** is used to **add** the **OnKeyDown method** as a **listener** to this **event**. [Operators](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
+The **+= operator** is used to **add** the **OnKeyDown method** as a **listener** to this **event**. The **+= operator** is also known as a **addition assignment operator**, you can learn more about operators at [Operators](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)  
 
 This means that when the **KeyDown event** is **triggered**, the **OnKeyDown method** will be **called**.  
 
 You can learn more about **events** and **event listeners** at [Events](https://learn.microsoft.com/en-us/dotnet/csharp/events-overview)  
 
-***
+### If-statement
 
 ```C#
   public void OnKeyDown(object sender, KeyEventArgs e)
